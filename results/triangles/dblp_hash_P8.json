@@ -1,0 +1,19 @@
+{
+ "dataset": "dblp",
+ "P": 8,
+ "partitioner": "hash",
+ "triangles_exact": 2224385.0,
+ "triangles_estimated": 2102628.0441305256,
+ "total_rel_error": 0.05473735700855493,
+ "node_median_rel_error": 0.29056735728647604,
+ "node_mean_abs_cc_error": 0.2624478340148926,
+ "nodes_exact_fraction": 0.37260943610445313,
+ "spearman_cc": 0.47622936398010873,
+ "spearman_order": 0.7030512153586185,
+ "ghost_pair_fraction": 0.745693116566546,
+ "cut_fraction": 0.8480425120920193,
+ "halo_bytes_exact_mode": 24915072,
+ "store_bytes": 27201760,
+ "secs_exact_single_machine": 0.8864157499992871,
+ "secs_estimate_partitions_sequential": 0.8526052079978399
+}

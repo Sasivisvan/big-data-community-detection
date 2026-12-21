@@ -16,3 +16,4 @@ spark-warehouse/
 third_party/
 *.egg-info/
 results/logs/download.log
+node_modules/

@@ -23,32 +23,37 @@ import scipy.sparse as sp
 
 
 # ----------------------------------------------------------------------------- helpers
-def _membership_matrix(cover, node_index: dict | None, n_nodes: int | None):
-    """Return a CSR (n_nodes x n_comms) boolean membership matrix."""
-    rows, cols = [], []
-    for j, comm in enumerate(cover):
-        comm = np.unique(np.asarray(comm, dtype=np.int64))
-        if node_index is not None:
-            comm = np.fromiter((node_index[v] for v in comm if v in node_index), dtype=np.int64)
-        rows.append(comm)
-        cols.append(np.full(len(comm), j, dtype=np.int64))
-    r = np.concatenate(rows) if rows else np.empty(0, np.int64)
-    c = np.concatenate(cols) if cols else np.empty(0, np.int64)
-    m = sp.csr_matrix((np.ones(len(r), dtype=np.float64), (r, c)), shape=(n_nodes, len(cover)))
-    m.data[:] = 1.0  # duplicates collapse to 1
+def _flatten(cover):
+    """-> (nodes, comm_index) of all memberships (vectorised representation)."""
+    cover = [np.asarray(c, dtype=np.int64).ravel() for c in cover]
+    if not cover:
+        return np.empty(0, np.int64), np.empty(0, np.int64)
+    lens = np.fromiter((len(c) for c in cover), dtype=np.int64, count=len(cover))
+    return np.concatenate(cover), np.repeat(np.arange(len(cover), dtype=np.int64), lens)
+
+
+def _membership_matrix(nodes, comm, n_nodes, n_comms):
+    """CSR (n_nodes x n_comms) 0/1 membership matrix (duplicates collapse)."""
+    m = sp.csr_matrix((np.ones(len(nodes)), (nodes, comm)), shape=(n_nodes, n_comms))
+    m.sum_duplicates()
+    m.data[:] = 1.0
     return m
 
 
 def restrict_cover(cover, universe):
     """Keep only nodes in ``universe`` and drop communities that become empty
     (standard protocol when comparing against SNAP top-5000 ground truth)."""
+    nodes, comm = _flatten(cover)
+    if len(nodes) == 0:
+        return []
     universe = np.unique(np.asarray(universe, dtype=np.int64))
-    out = []
-    for comm in cover:
-        c = np.intersect1d(np.asarray(comm, dtype=np.int64), universe, assume_unique=False)
-        if len(c):
-            out.append(c)
-    return out
+    pos = np.searchsorted(universe, nodes)
+    keep = (pos < len(universe)) & (universe[np.minimum(pos, len(universe) - 1)] == nodes)
+    nodes, comm = nodes[keep], comm[keep]
+    if len(nodes) == 0:
+        return []
+    cuts = np.flatnonzero(np.diff(comm)) + 1
+    return [np.unique(c) for c in np.split(nodes, cuts)]
 
 
 def _h(w, n):
@@ -95,26 +100,20 @@ def onmi(cover_x, cover_y, universe=None) -> OnmiResult:
     ``universe``: node ids defining N. Defaults to the union of nodes in both covers
     (this is what McDaid's reference ``onmi`` tool does).
     """
-    cover_x = [np.asarray(c, dtype=np.int64) for c in cover_x if len(c)]
-    cover_y = [np.asarray(c, dtype=np.int64) for c in cover_y if len(c)]
+    cover_x = [np.unique(np.asarray(c, dtype=np.int64)) for c in cover_x if len(c)]
+    cover_y = [np.unique(np.asarray(c, dtype=np.int64)) for c in cover_y if len(c)]
     if not cover_x or not cover_y:
         return OnmiResult(0.0, 0.0)
     if universe is None:
         universe = np.unique(np.concatenate(cover_x + cover_y))
     universe = np.unique(np.asarray(universe, dtype=np.int64))
     n = float(len(universe))
-    # map node ids to 0..n-1 via searchsorted (fast, no dict)
-    def remap(cover):
-        out = []
-        for c in cover:
-            c = np.unique(c)
-            pos = np.searchsorted(universe, c)
-            ok = (pos < len(universe)) & (universe[np.minimum(pos, len(universe) - 1)] == c)
-            out.append(pos[ok])
-        return out
-    cx, cy = remap(cover_x), remap(cover_y)
-    mx = _membership_matrix(cx, None, int(n))
-    my = _membership_matrix(cy, None, int(n))
+    def mat(cover):
+        nodes, comm = _flatten(cover)
+        pos = np.searchsorted(universe, nodes)
+        ok = (pos < len(universe)) & (universe[np.minimum(pos, len(universe) - 1)] == nodes)
+        return _membership_matrix(pos[ok], comm[ok], int(n), len(cover))
+    mx, my = mat(cover_x), mat(cover_y)
     sizes_x = np.asarray(mx.sum(axis=0)).ravel()
     sizes_y = np.asarray(my.sum(axis=0)).ravel()
     inter = (mx.T @ my).tocsr()
@@ -132,14 +131,15 @@ def onmi(cover_x, cover_y, universe=None) -> OnmiResult:
 
 def avg_f1(detected, truth) -> dict:
     """Average F1 (Yang & Leskovec): mean of best-match F1 in both directions."""
-    detected = [np.unique(np.asarray(c, dtype=np.int64)) for c in detected if len(c)]
-    truth = [np.unique(np.asarray(c, dtype=np.int64)) for c in truth if len(c)]
+    detected = [np.asarray(c, dtype=np.int64) for c in detected if len(c)]
+    truth = [np.asarray(c, dtype=np.int64) for c in truth if len(c)]
     if not detected or not truth:
         return {"f1": 0.0, "f1_truth_to_detected": 0.0, "f1_detected_to_truth": 0.0}
     universe = np.unique(np.concatenate(detected + truth))
-    remap = lambda cov: [np.searchsorted(universe, c) for c in cov]
-    md = _membership_matrix(remap(detected), None, len(universe))
-    mt = _membership_matrix(remap(truth), None, len(universe))
+    nd, cd = _flatten(detected)
+    nt, ct = _flatten(truth)
+    md = _membership_matrix(np.searchsorted(universe, nd), cd, len(universe), len(detected))
+    mt = _membership_matrix(np.searchsorted(universe, nt), ct, len(universe), len(truth))
     sd = np.asarray(md.sum(axis=0)).ravel()
     st = np.asarray(mt.sum(axis=0)).ravel()
     inter = (mt.T @ md).tocoo()  # truth x detected

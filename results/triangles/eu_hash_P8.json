@@ -1,0 +1,19 @@
+{
+ "dataset": "eu",
+ "P": 8,
+ "partitioner": "hash",
+ "triangles_exact": 105461.0,
+ "triangles_estimated": 106171.04725089694,
+ "total_rel_error": 0.006732794596077645,
+ "node_median_rel_error": 0.16602778909556545,
+ "node_mean_abs_cc_error": 0.12408797442913055,
+ "nodes_exact_fraction": 0.1308316430020284,
+ "spearman_cc": 0.5563723030308076,
+ "spearman_order": 0.673127242115083,
+ "ghost_pair_fraction": 0.7520232992116401,
+ "cut_fraction": 0.8602465139442231,
+ "halo_bytes_exact_mode": 712744,
+ "store_bytes": 214452,
+ "secs_exact_single_machine": 0.8580439580036909,
+ "secs_estimate_partitions_sequential": 0.8437583749982878
+}

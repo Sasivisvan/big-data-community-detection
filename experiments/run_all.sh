@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # Reproduce every experiment of the BD-34 paper (sequential: timings must not overlap).
-#   experiments/run_all.sh [phase ...]     phases: data small lj orkut   (default: all)
+#   experiments/run_all.sh [phase ...]     phases: data small orkut lj lfbig   (default: all)
 # Logs: results/logs/run_all.log ; each command's output in results/logs/<step>.log
 set -uo pipefail
 cd "$(dirname "$0")/.."
 source .venv/bin/activate
 mkdir -p results/logs
 LOG=results/logs/run_all.log
-PHASES=${*:-"data small lj orkut"}
+PHASES=${*:-"data small orkut lj lfbig"}
 
 step() {  # step <name> <command...>   (skips if results/logs/<name>.ok exists)
   local name=$1; shift
@@ -47,7 +47,7 @@ if [[ $PHASES == *small* ]]; then
     step loc_${d}      $B run --engine local --dataset $d --P 8 --rounds $R --tag local_ldg_P8_R${R}_estimate
     step locx_${d}     $B run --engine local --dataset $d --P 8 --rounds $R --triangles exact --tag local_ldg_P8_R${R}_exact
     step loco_${d}     $B run --engine local --dataset $d --P 8 --rounds $R --triangles oracle --tag local_ldg_P8_R${R}_oracle
-    step sp_${d}       $RUN --dataset $d --master "local[4]" --P 8 --rounds $R
+    step sp_${d}       $RUN --dataset $d --master "local[4]" --P 8 --rounds 16
   done
   for d in amazon dblp; do for R in 1 4 64 256; do
     step rs_${d}_$R $B run --engine local --dataset $d --P 8 --rounds $R --tag local_ldg_P8_R${R}_estimate
@@ -70,7 +70,6 @@ if [[ $PHASES == *lj* ]]; then
   step sp_lj_P4   $RUN --dataset lj --master "local[4]" --P 4 --rounds 16
   step sp_lj_P16  $RUN --dataset lj --master "local[4]" --P 16 --rounds 16
   for R in 4 64; do step rs_lj_$R $B run --engine local --dataset lj --P 8 --rounds $R --tag local_ldg_P8_R${R}_estimate; done
-  step lf_lj $B lazyfox --dataset lj --threads 8 --rounds 16
 fi
 
 if [[ $PHASES == *orkut* ]]; then
@@ -82,6 +81,10 @@ if [[ $PHASES == *orkut* ]]; then
   step part_orkut_hash8 $B partition --dataset orkut --P 8 --partitioner hash
   step trih_orkut python experiments/triangle_accuracy.py --dataset orkut --P 8 --partitioner hash
   step sp_orkut_hash $RUN --dataset orkut --master "local[4]" --P 8 --partitioner hash --rounds 16
+fi
+
+if [[ $PHASES == *lfbig* ]]; then   # official LazyFox on the large graphs (hours)
+  step lf_lj    $B lazyfox --dataset lj --threads 8 --rounds 16
   step lf_orkut $B lazyfox --dataset orkut --threads 8 --rounds 16
 fi
 echo "[$(date +%H:%M:%S)] all done" >> $LOG

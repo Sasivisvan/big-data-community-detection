@@ -1,0 +1,56 @@
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+[triangles] 1.3s  cc=0.3924
+[init] 0.0s  sweeps=76 communities=390 WCC^=126.75
+[iter 0] 2.3s WCC^=320.65 rel=1.5299 moves=699 (copy 660 transfer 36 leave 3) msgs=0.5MB comms=206
+[iter 1] 2.4s WCC^=510.81 rel=0.5930 moves=628 (copy 524 transfer 43 leave 61) msgs=0.8MB comms=206
+[iter 2] 2.9s WCC^=680.60 rel=0.3324 moves=540 (copy 457 transfer 34 leave 49) msgs=1.0MB comms=206
+[iter 3] 2.7s WCC^=824.23 rel=0.2110 moves=451 (copy 377 transfer 34 leave 40) msgs=1.2MB comms=206
+[iter 4] 2.4s WCC^=934.16 rel=0.1334 moves=407 (copy 321 transfer 34 leave 52) msgs=1.5MB comms=206
+[iter 5] 2.4s WCC^=1009.97 rel=0.0812 moves=340 (copy 271 transfer 19 leave 50) msgs=1.6MB comms=206
+[iter 6] 2.5s WCC^=1075.64 rel=0.0650 moves=337 (copy 279 transfer 14 leave 44) msgs=2.0MB comms=206
+[iter 7] 2.6s WCC^=1151.84 rel=0.0708 moves=341 (copy 287 transfer 20 leave 34) msgs=2.4MB comms=206
+[iter 8] 2.7s WCC^=1212.64 rel=0.0528 moves=321 (copy 260 transfer 17 leave 44) msgs=2.6MB comms=206
+[iter 9] 2.7s WCC^=1271.48 rel=0.0485 moves=303 (copy 247 transfer 13 leave 43) msgs=2.9MB comms=206
+[iter 10] 2.8s WCC^=1316.19 rel=0.0352 moves=258 (copy 221 transfer 10 leave 27) msgs=2.8MB comms=206
+[iter 11] 2.8s WCC^=1366.38 rel=0.0381 moves=275 (copy 228 transfer 10 leave 37) msgs=3.3MB comms=206
+[iter 12] 2.8s WCC^=1406.45 rel=0.0293 moves=226 (copy 181 transfer 10 leave 35) msgs=3.2MB comms=206
+[iter 13] 2.8s WCC^=1432.42 rel=0.0185 moves=184 (copy 133 transfer 7 leave 44) msgs=2.5MB comms=206
+[iter 14] 2.8s WCC^=1471.45 rel=0.0272 moves=199 (copy 139 transfer 14 leave 46) msgs=2.8MB comms=206
+[iter 15] 2.9s WCC^=1505.35 rel=0.0230 moves=208 (copy 151 transfer 17 leave 40) msgs=3.3MB comms=206
+[iter 16] 2.9s WCC^=1532.54 rel=0.0181 moves=172 (copy 145 transfer 4 leave 23) msgs=3.1MB comms=206
+[iter 17] 3.1s WCC^=1554.71 rel=0.0145 moves=159 (copy 147 transfer 3 leave 9) msgs=3.5MB comms=206
+[iter 18] 2.9s WCC^=1573.02 rel=0.0118 moves=138 (copy 119 transfer 0 leave 19) msgs=3.3MB comms=206
+[iter 19] 3.0s WCC^=1586.91 rel=0.0088 moves=131 (copy 110 transfer 2 leave 19) msgs=3.2MB comms=206
+{
+ "tag": "local_ldg_P8_R986_estimate",
+ "dataset": "eu",
+ "total_secs": 56.03986150000128,
+ "communities": 206,
+ "size_mean": 25.92233009708738,
+ "size_median": 10.5,
+ "size_max": 135,
+ "covered_nodes": 716,
+ "memberships_per_covered_node": 7.4581005586592175,
+ "overlapping_nodes": 582,
+ "coverage": 0.7261663286004056,
+ "truth_communities": 42,
+ "truth_size_mean": 23.476190476190474,
+ "truth_size_median": 14.0,
+ "truth_size_max": 107,
+ "truth_covered_nodes": 986,
+ "truth_memberships_per_covered_node": 1.0,
+ "truth_overlapping_nodes": 0,
+ "onmi_max": 0.17073230806309567,
+ "onmi_lfk": 0.21630892853010353,
+ "f1": 0.4341017973280176,
+ "f1_truth_to_detected": 0.44865232457615345,
+ "f1_detected_to_truth": 0.4195512700798818,
+ "detected_after_restriction": 206,
+ "agreement_with_lazyfox": {
+  "onmi_max": 0.9342636049093367,
+  "onmi_lfk": 0.9211032987196648,
+  "f1": 0.9468969206960699
+ },
+ "lazyfox_reference": "lazyfox_q1_t1.cmty.dense.txt"
+}

@@ -1,0 +1,23 @@
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/graph.py:76: NumbaWarning: Cannot cache compiled function "_count_forward" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+{
+ "dataset": "dblp",
+ "P": 8,
+ "partitioner": "ldg",
+ "triangles_exact": 2224385.0,
+ "triangles_estimated": 2133765.4832623363,
+ "total_rel_error": 0.040739133170590434,
+ "node_median_rel_error": 0.0,
+ "node_mean_abs_cc_error": 0.016360199078917503,
+ "nodes_exact_fraction": 0.789031159328876,
+ "spearman_cc": 0.9839244162868909,
+ "spearman_order": 0.9934655795957883,
+ "ghost_pair_fraction": 0.20490531860292754,
+ "cut_fraction": 0.2698449135413472,
+ "halo_bytes_exact_mode": 6969448,
+ "store_bytes": 19326784,
+ "secs_exact_single_machine": 0.9012291670005652,
+ "secs_estimate_partitions_sequential": 0.864455041999463
+}

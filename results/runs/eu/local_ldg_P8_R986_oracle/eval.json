@@ -1,0 +1,32 @@
+{
+ "tag": "local_ldg_P8_R986_oracle",
+ "dataset": "eu",
+ "total_secs": 57.988122457994905,
+ "communities": 213,
+ "size_mean": 25.657276995305164,
+ "size_median": 11.0,
+ "size_max": 135,
+ "covered_nodes": 706,
+ "memberships_per_covered_node": 7.740793201133145,
+ "overlapping_nodes": 580,
+ "coverage": 0.716024340770791,
+ "truth_communities": 42,
+ "truth_size_mean": 23.476190476190474,
+ "truth_size_median": 14.0,
+ "truth_size_max": 107,
+ "truth_covered_nodes": 986,
+ "truth_memberships_per_covered_node": 1.0,
+ "truth_overlapping_nodes": 0,
+ "onmi_max": 0.17408900348916748,
+ "onmi_lfk": 0.22019041346530877,
+ "f1": 0.4396528120628216,
+ "f1_truth_to_detected": 0.44987919303557483,
+ "f1_detected_to_truth": 0.4294264310900684,
+ "detected_after_restriction": 213,
+ "agreement_with_lazyfox": {
+  "onmi_max": 1.0,
+  "onmi_lfk": 1.0,
+  "f1": 1.0
+ },
+ "lazyfox_reference": "lazyfox_q1_t1.cmty.dense.txt"
+}

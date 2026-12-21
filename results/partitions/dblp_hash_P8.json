@@ -1,0 +1,19 @@
+{
+ "P": 8,
+ "edges": 1049866,
+ "cut_edges": 890331,
+ "cut_fraction": 0.8480425120920193,
+ "node_balance": 1.0003784533871578,
+ "edge_balance": 1.01032703221173,
+ "ghosts_total": 932732,
+ "replication_factor": 3.9416298725873595,
+ "boundary_nodes": 308448,
+ "halo_ghost_ghost_entries": 6228768,
+ "halo_bytes_int32": 24915072,
+ "csr_secs": 0.3627091250018566,
+ "partition_secs": 0.0011792499935836531,
+ "store_secs": 0.2580855410051299,
+ "store_bytes": 27201760,
+ "dataset": "dblp",
+ "partitioner": "hash"
+}

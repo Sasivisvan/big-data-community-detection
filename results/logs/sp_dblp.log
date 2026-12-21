@@ -1,0 +1,36 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/21 23:34:48 WARN Utils: Your hostname, Venkaatesans-MacBook-Air.local, resolves to a loopback address: 127.0.0.1; using 11.12.5.94 instead (on interface en0)
+26/12/21 23:34:48 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/Users/venkaatesanc/spark/python/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/12/21 23:34:49 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/21 23:34:49 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in standalone/kubernetes and LOCAL_DIRS in YARN).
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+26/12/21 23:34:59 WARN PythonRDD: RDD 5 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:00 WARN PythonRDD: RDD 15 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:01 WARN PythonRDD: RDD 25 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:02 WARN PythonRDD: RDD 35 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:03 WARN PythonRDD: RDD 45 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:03 WARN PythonRDD: RDD 55 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:04 WARN PythonRDD: RDD 65 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:05 WARN PythonRDD: RDD 75 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:05 WARN PythonRDD: RDD 85 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:06 WARN PythonRDD: RDD 95 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:07 WARN PythonRDD: RDD 105 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:08 WARN PythonRDD: RDD 115 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:09 WARN PythonRDD: RDD 125 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:10 WARN PythonRDD: RDD 135 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:10 WARN PythonRDD: RDD 145 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:11 WARN PythonRDD: RDD 155 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/21 23:35:11 WARN PythonRDD: RDD 165 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting

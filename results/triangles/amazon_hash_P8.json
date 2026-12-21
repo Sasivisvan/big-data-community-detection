@@ -1,0 +1,19 @@
+{
+ "dataset": "amazon",
+ "P": 8,
+ "partitioner": "hash",
+ "triangles_exact": 667129.0,
+ "triangles_estimated": 572446.0443892512,
+ "total_rel_error": 0.1419260077297627,
+ "node_median_rel_error": 0.4,
+ "node_mean_abs_cc_error": 0.22570784389972687,
+ "nodes_exact_fraction": 0.1810382156284809,
+ "spearman_cc": 0.43516089842707656,
+ "spearman_order": 0.5584963611583901,
+ "ghost_pair_fraction": 0.7642813621479327,
+ "cut_fraction": 0.873710404893981,
+ "halo_bytes_exact_mode": 15383272,
+ "store_bytes": 28199444,
+ "secs_exact_single_machine": 0.8935877909971168,
+ "secs_estimate_partitions_sequential": 0.8705752500027302
+}

@@ -1,0 +1,23 @@
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/graph.py:76: NumbaWarning: Cannot cache compiled function "_count_forward" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+{
+ "dataset": "amazon",
+ "P": 8,
+ "partitioner": "ldg",
+ "triangles_exact": 667129.0,
+ "triangles_estimated": 646431.4939059113,
+ "total_rel_error": 0.031024743481528495,
+ "node_median_rel_error": 0.0,
+ "node_mean_abs_cc_error": 0.02169991284608841,
+ "nodes_exact_fraction": 0.7779838321940614,
+ "spearman_cc": 0.9661605856558222,
+ "spearman_order": 0.9763276619085732,
+ "ghost_pair_fraction": 0.14920418868138896,
+ "cut_fraction": 0.21511180811170444,
+ "halo_bytes_exact_mode": 2290584,
+ "store_bytes": 18392300,
+ "secs_exact_single_machine": 0.8988955000022543,
+ "secs_estimate_partitions_sequential": 0.8590761670056963
+}

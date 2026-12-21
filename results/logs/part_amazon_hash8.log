@@ -1,0 +1,19 @@
+{
+ "P": 8,
+ "edges": 925872,
+ "cut_edges": 808944,
+ "cut_fraction": 0.873710404893981,
+ "node_balance": 1.0000507670300989,
+ "edge_balance": 1.005599046088444,
+ "ghosts_total": 1062969,
+ "replication_factor": 4.174339953951318,
+ "boundary_nodes": 330915,
+ "halo_ghost_ghost_entries": 3845818,
+ "halo_bytes_int32": 15383272,
+ "csr_secs": 0.3689218340005027,
+ "partition_secs": 0.0013528330018743873,
+ "store_secs": 0.29722437499731313,
+ "store_bytes": 28199444,
+ "dataset": "amazon",
+ "partitioner": "hash"
+}

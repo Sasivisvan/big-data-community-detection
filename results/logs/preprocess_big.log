@@ -1,1 +1,21 @@
 === lj Mon Dec 21 22:53:53 IST 2026
+{
+ "name": "lj",
+ "n": 3997962,
+ "m": 34681189,
+ "raw_edge_lines": 34681189,
+ "engine": "spark",
+ "spark_secs": 176.26,
+ "source": "/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/data/raw/com-lj.ungraph.txt.gz"
+}
+=== orkut Mon Dec 21 22:56:57 IST 2026
+{
+ "name": "orkut",
+ "n": 3072441,
+ "m": 117185083,
+ "raw_edge_lines": 117185083,
+ "engine": "spark",
+ "spark_secs": 522.8,
+ "source": "/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/data/raw/com-orkut.ungraph.txt.gz"
+}
+DONE

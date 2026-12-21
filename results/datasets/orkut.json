@@ -1,0 +1,28 @@
+{
+ "dataset": "orkut",
+ "url": "https://snap.stanford.edu/data/com-Orkut.html",
+ "n": 3072441,
+ "m": 117185083,
+ "raw_edge_lines": 117185083,
+ "avg_degree": 76.28142118921079,
+ "max_degree": 33313,
+ "triangles": 627584181,
+ "avg_cc": 0.16660690307617188,
+ "exact_triangle_secs_single_machine": 17.43635154200456,
+ "preprocess": {
+  "name": "orkut",
+  "n": 3072441,
+  "m": 117185083,
+  "raw_edge_lines": 117185083,
+  "engine": "spark",
+  "spark_secs": 522.8,
+  "source": "/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/data/raw/com-orkut.ungraph.txt.gz"
+ },
+ "truth_communities": 5000,
+ "truth_size_mean": 215.7152,
+ "truth_size_median": 115.0,
+ "truth_size_max": 4785,
+ "truth_covered_nodes": 731514,
+ "truth_memberships_per_covered_node": 1.4744434146168084,
+ "truth_overlapping_nodes": 237229
+}

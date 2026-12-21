@@ -1,0 +1,19 @@
+{
+ "P": 8,
+ "edges": 16064,
+ "cut_edges": 13819,
+ "cut_fraction": 0.8602465139442231,
+ "node_balance": 1.0304259634888437,
+ "edge_balance": 1.1875,
+ "ghosts_total": 5179,
+ "replication_factor": 6.252535496957404,
+ "boundary_nodes": 978,
+ "halo_ghost_ghost_entries": 178186,
+ "halo_bytes_int32": 712744,
+ "csr_secs": 0.33264325000345707,
+ "partition_secs": 7.654199725948274e-05,
+ "store_secs": 0.016073000006144866,
+ "store_bytes": 214452,
+ "dataset": "eu",
+ "partitioner": "hash"
+}

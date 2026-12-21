@@ -1,0 +1,28 @@
+{
+ "dataset": "dblp",
+ "url": "https://snap.stanford.edu/data/com-DBLP.html",
+ "n": 317080,
+ "m": 1049866,
+ "raw_edge_lines": 1049866,
+ "avg_degree": 6.622089062697111,
+ "max_degree": 343,
+ "triangles": 2224385,
+ "avg_cc": 0.6324307918548584,
+ "exact_triangle_secs_single_machine": 0.858283166999172,
+ "preprocess": {
+  "name": "dblp",
+  "n": 317080,
+  "m": 1049866,
+  "raw_edge_lines": 1049866,
+  "engine": "spark",
+  "spark_secs": 15.62,
+  "source": "data/raw/com-dblp.ungraph.txt.gz"
+ },
+ "truth_communities": 5000,
+ "truth_size_mean": 22.4456,
+ "truth_size_median": 8.0,
+ "truth_size_max": 7556,
+ "truth_covered_nodes": 93432,
+ "truth_memberships_per_covered_node": 1.201173045637469,
+ "truth_overlapping_nodes": 13897
+}

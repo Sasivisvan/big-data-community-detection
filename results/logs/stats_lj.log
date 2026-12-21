@@ -1,0 +1,30 @@
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/graph.py:76: NumbaWarning: Cannot cache compiled function "_count_forward" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+{
+ "dataset": "lj",
+ "url": "https://snap.stanford.edu/data/com-LiveJournal.html",
+ "n": 3997962,
+ "m": 34681189,
+ "raw_edge_lines": 34681189,
+ "avg_degree": 17.349434036641668,
+ "max_degree": 14815,
+ "triangles": 177820130,
+ "avg_cc": 0.28427302837371826,
+ "exact_triangle_secs_single_machine": 3.633528667000064,
+ "preprocess": {
+  "name": "lj",
+  "n": 3997962,
+  "m": 34681189,
+  "raw_edge_lines": 34681189,
+  "engine": "spark",
+  "spark_secs": 176.26,
+  "source": "/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/data/raw/com-lj.ungraph.txt.gz"
+ },
+ "truth_communities": 5000,
+ "truth_size_mean": 27.8024,
+ "truth_size_median": 16.0,
+ "truth_size_max": 1441,
+ "truth_covered_nodes": 84438,
+ "truth_memberships_per_covered_node": 1.6463203770814088,
+ "truth_overlapping_nodes": 31450
+}

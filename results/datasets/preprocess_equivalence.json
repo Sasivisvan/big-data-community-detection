@@ -1,0 +1,23 @@
+{
+ "dblp": {
+  "identical_edges": true,
+  "identical_ids": true,
+  "spark_secs": 15.62,
+  "n": 317080,
+  "m": 1049866
+ },
+ "amazon": {
+  "identical_edges": true,
+  "identical_ids": true,
+  "spark_secs": 9.35,
+  "n": 334863,
+  "m": 925872
+ },
+ "eu": {
+  "identical_edges": true,
+  "identical_ids": true,
+  "spark_secs": 3.74,
+  "n": 986,
+  "m": 16064
+ }
+}

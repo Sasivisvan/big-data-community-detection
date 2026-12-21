@@ -1,0 +1,8 @@
+{
+  "name": "bd34-paper",
+  "private": true,
+  "description": "Generates the BD-34 paper and Review-1 report (.docx) from results/",
+  "dependencies": {
+    "docx": "^9.18.0"
+  }
+}

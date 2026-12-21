@@ -1,0 +1,87 @@
+[23:06:58] start dl_eu: python -m bd34 download --dataset eu
+[23:06:59] ok    dl_eu (1s)
+[23:06:59] start stats_eu: python -m bd34 stats --dataset eu
+[23:07:01] ok    stats_eu (2s)
+[23:07:01] start dl_amazon: python -m bd34 download --dataset amazon
+[23:07:01] ok    dl_amazon (0s)
+[23:07:01] start stats_amazon: python -m bd34 stats --dataset amazon
+[23:07:02] ok    stats_amazon (1s)
+[23:07:02] start dl_dblp: python -m bd34 download --dataset dblp
+[23:07:02] ok    dl_dblp (0s)
+[23:07:02] start stats_dblp: python -m bd34 stats --dataset dblp
+[23:07:04] ok    stats_dblp (2s)
+[23:07:04] start dl_lj: python -m bd34 download --dataset lj
+[23:07:05] ok    dl_lj (1s)
+[23:07:05] start stats_lj: python -m bd34 stats --dataset lj
+[skip] dl_eu
+[skip] stats_eu
+[skip] dl_amazon
+[skip] stats_amazon
+[skip] dl_dblp
+[skip] stats_dblp
+[skip] dl_lj
+[23:07:20] start stats_lj: python -m bd34 stats --dataset lj
+[23:07:26] ok    stats_lj (6s)
+[23:07:26] start dl_orkut: python -m bd34 download --dataset orkut
+[23:07:29] ok    dl_orkut (3s)
+[23:07:29] start stats_orkut: python -m bd34 stats --dataset orkut
+[23:07:54] ok    stats_orkut (25s)
+[23:07:54] start part_eu_ldg8: python -m bd34 partition --dataset eu --P 8 --partitioner ldg
+[23:07:55] ok    part_eu_ldg8 (1s)
+[23:07:55] start part_eu_hash8: python -m bd34 partition --dataset eu --P 8 --partitioner hash
+[23:07:56] ok    part_eu_hash8 (1s)
+[23:07:56] start part_eu_ldg8h: python -m bd34 partition --dataset eu --P 8 --partitioner ldg --halo
+[23:07:56] ok    part_eu_ldg8h (0s)
+[23:07:56] start tri_eu: python experiments/triangle_accuracy.py --dataset eu --P 8 --partitioner ldg
+[23:08:08] ok    tri_eu (12s)
+[23:08:08] start trih_eu: python experiments/triangle_accuracy.py --dataset eu --P 8 --partitioner hash
+[23:08:11] ok    trih_eu (3s)
+[23:08:11] start part_amazon_ldg8: python -m bd34 partition --dataset amazon --P 8 --partitioner ldg
+[23:08:12] ok    part_amazon_ldg8 (1s)
+[23:08:12] start part_amazon_hash8: python -m bd34 partition --dataset amazon --P 8 --partitioner hash
+[23:08:13] ok    part_amazon_hash8 (1s)
+[23:08:13] start part_amazon_ldg8h: python -m bd34 partition --dataset amazon --P 8 --partitioner ldg --halo
+[23:08:14] ok    part_amazon_ldg8h (1s)
+[23:08:14] start tri_amazon: python experiments/triangle_accuracy.py --dataset amazon --P 8 --partitioner ldg
+[23:08:17] ok    tri_amazon (3s)
+[23:08:17] start trih_amazon: python experiments/triangle_accuracy.py --dataset amazon --P 8 --partitioner hash
+[23:08:20] ok    trih_amazon (3s)
+[23:08:20] start part_dblp_ldg8: python -m bd34 partition --dataset dblp --P 8 --partitioner ldg
+[23:08:21] ok    part_dblp_ldg8 (1s)
+[23:08:21] start part_dblp_hash8: python -m bd34 partition --dataset dblp --P 8 --partitioner hash
+[23:08:22] ok    part_dblp_hash8 (1s)
+[23:08:22] start part_dblp_ldg8h: python -m bd34 partition --dataset dblp --P 8 --partitioner ldg --halo
+[23:08:23] ok    part_dblp_ldg8h (1s)
+[23:08:23] start tri_dblp: python experiments/triangle_accuracy.py --dataset dblp --P 8 --partitioner ldg
+[23:08:26] ok    tri_dblp (3s)
+[23:08:26] start trih_dblp: python experiments/triangle_accuracy.py --dataset dblp --P 8 --partitioner hash
+[23:08:29] ok    trih_dblp (3s)
+[23:08:29] start lf_eu: python -m bd34 lazyfox --dataset eu --threads 1 --queue-size 1
+[23:08:37] ok    lf_eu (8s)
+[23:08:37] start lf_amazon: python -m bd34 lazyfox --dataset amazon --threads 8 --rounds 16
+[23:11:03] ok    lf_amazon (146s)
+[23:11:03] start lf_dblp: python -m bd34 lazyfox --dataset dblp --threads 8 --rounds 16
+[23:19:33] FAIL  lf_dblp (see results/logs/lf_dblp.log)
+[23:19:33] start loc_eu: python -m bd34 run --engine local --dataset eu --P 8 --rounds 986 --tag local_ldg_P8_R986_estimate
+[23:20:30] ok    loc_eu (57s)
+[23:20:30] start locx_eu: python -m bd34 run --engine local --dataset eu --P 8 --rounds 986 --triangles exact --tag local_ldg_P8_R986_exact
+[23:21:25] ok    locx_eu (55s)
+[23:21:25] start loco_eu: python -m bd34 run --engine local --dataset eu --P 8 --rounds 986 --triangles oracle --tag local_ldg_P8_R986_oracle
+[23:22:25] ok    loco_eu (60s)
+[23:22:25] start sp_eu: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset eu --master local[4] --P 8 --rounds 16
+[23:29:17] ok    sp_eu (412s)
+[23:29:17] start loc_amazon: python -m bd34 run --engine local --dataset amazon --P 8 --rounds 16 --tag local_ldg_P8_R16_estimate
+[23:29:32] ok    loc_amazon (15s)
+[23:29:32] start locx_amazon: python -m bd34 run --engine local --dataset amazon --P 8 --rounds 16 --triangles exact --tag local_ldg_P8_R16_exact
+[23:29:48] ok    locx_amazon (16s)
+[23:29:48] start loco_amazon: python -m bd34 run --engine local --dataset amazon --P 8 --rounds 16 --triangles oracle --tag local_ldg_P8_R16_oracle
+[23:30:05] ok    loco_amazon (17s)
+[23:30:05] start sp_amazon: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset amazon --master local[4] --P 8 --rounds 16
+[23:34:02] ok    sp_amazon (237s)
+[23:34:02] start loc_dblp: python -m bd34 run --engine local --dataset dblp --P 8 --rounds 16 --tag local_ldg_P8_R16_estimate
+[23:34:17] ok    loc_dblp (15s)
+[23:34:17] start locx_dblp: python -m bd34 run --engine local --dataset dblp --P 8 --rounds 16 --triangles exact --tag local_ldg_P8_R16_exact
+[23:34:31] ok    locx_dblp (14s)
+[23:34:31] start loco_dblp: python -m bd34 run --engine local --dataset dblp --P 8 --rounds 16 --triangles oracle --tag local_ldg_P8_R16_oracle
+[23:34:47] ok    loco_dblp (16s)
+[23:34:47] start sp_dblp: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset dblp --master local[4] --P 8 --rounds 16

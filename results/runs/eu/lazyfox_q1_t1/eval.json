@@ -1,0 +1,30 @@
+{
+ "tag": "lazyfox_q1_t1",
+ "dataset": "eu",
+ "total_secs": 6.694192959002976,
+ "queue_size": 1,
+ "threads": 1,
+ "iterations": 20,
+ "machine": {
+  "platform": "macOS-15.2-arm64-arm-64bit",
+  "python": "3.12.16",
+  "cpus": 8,
+  "machine": "arm64",
+  "ram_gb": 8.0,
+  "cpu": "Apple M1"
+ },
+ "communities": 213,
+ "size_mean": 25.657276995305164,
+ "size_median": 11.0,
+ "size_max": 135,
+ "covered_nodes": 706,
+ "memberships_per_covered_node": 7.740793201133145,
+ "overlapping_nodes": 580,
+ "coverage": 0.716024340770791,
+ "onmi_max": 0.17408900348916748,
+ "onmi_lfk": 0.22019041346530877,
+ "f1": 0.4396528120628216,
+ "f1_truth_to_detected": 0.44987919303557483,
+ "f1_detected_to_truth": 0.4294264310900684,
+ "detected_after_restriction": 213
+}

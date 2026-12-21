@@ -1,0 +1,45 @@
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/graph.py:76: NumbaWarning: Cannot cache compiled function "_count_forward" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+[triangles] 1.0s  cc=0.6324
+[init] 0.3s  sweeps=66 communities=150478 WCC^=111180.76
+[iter 0] 1.2s WCC^=195894.42 rel=0.7619 moves=94731 (copy 94334 transfer 124 leave 273) msgs=10.2MB comms=76513
+[iter 1] 1.4s WCC^=231965.34 rel=0.1841 moves=52834 (copy 35952 transfer 1247 leave 15635) msgs=8.9MB comms=76513
+[iter 2] 1.5s WCC^=248353.96 rel=0.0707 moves=25903 (copy 17286 transfer 392 leave 8225) msgs=6.6MB comms=76513
+[iter 3] 1.5s WCC^=256784.00 rel=0.0339 moves=14488 (copy 9851 transfer 147 leave 4490) msgs=4.9MB comms=76513
+[iter 4] 1.6s WCC^=261636.33 rel=0.0189 moves=8807 (copy 6033 transfer 81 leave 2693) msgs=3.8MB comms=76513
+[iter 5] 1.6s WCC^=264563.93 rel=0.0112 moves=5620 (copy 3908 transfer 48 leave 1664) msgs=2.8MB comms=76513
+[iter 6] 1.6s WCC^=266438.93 rel=0.0071 moves=3872 (copy 2701 transfer 30 leave 1141) msgs=2.2MB comms=76513
+{
+ "tag": "local_ldg_P8_R16_oracle",
+ "dataset": "dblp",
+ "total_secs": 11.731487666002067,
+ "communities": 76513,
+ "size_mean": 4.954177721432959,
+ "size_median": 4.0,
+ "size_max": 115,
+ "covered_nodes": 244039,
+ "memberships_per_covered_node": 1.553272222882408,
+ "overlapping_nodes": 77768,
+ "coverage": 0.7696448845717169,
+ "truth_communities": 5000,
+ "truth_size_mean": 22.4456,
+ "truth_size_median": 8.0,
+ "truth_size_max": 7556,
+ "truth_covered_nodes": 93432,
+ "truth_memberships_per_covered_node": 1.201173045637469,
+ "truth_overlapping_nodes": 13897,
+ "onmi_max": 0.18446029091708113,
+ "onmi_lfk": 0.39051356321147024,
+ "f1": 0.5082029315990811,
+ "f1_truth_to_detected": 0.8164760729331645,
+ "f1_detected_to_truth": 0.19992979026499777,
+ "detected_after_restriction": 47167,
+ "agreement_with_lazyfox": {
+  "onmi_max": 0.9998578350713245,
+  "onmi_lfk": 0.9998840138413485,
+  "f1": 0.9999140721508568
+ },
+ "lazyfox_reference": "lazyfox_q19817_t8.cmty.dense.txt"
+}

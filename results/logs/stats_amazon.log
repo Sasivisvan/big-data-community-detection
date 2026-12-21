@@ -1,0 +1,30 @@
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/graph.py:76: NumbaWarning: Cannot cache compiled function "_count_forward" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+{
+ "dataset": "amazon",
+ "url": "https://snap.stanford.edu/data/com-Amazon.html",
+ "n": 334863,
+ "m": 925872,
+ "raw_edge_lines": 925872,
+ "avg_degree": 5.529855493141971,
+ "max_degree": 549,
+ "triangles": 667129,
+ "avg_cc": 0.3967463970184326,
+ "exact_triangle_secs_single_machine": 0.8620665419948637,
+ "preprocess": {
+  "name": "amazon",
+  "n": 334863,
+  "m": 925872,
+  "raw_edge_lines": 925872,
+  "engine": "spark",
+  "spark_secs": 9.35,
+  "source": "data/raw/com-amazon.ungraph.txt.gz"
+ },
+ "truth_communities": 5000,
+ "truth_size_mean": 13.4924,
+ "truth_size_median": 8.0,
+ "truth_size_max": 328,
+ "truth_covered_nodes": 16716,
+ "truth_memberships_per_covered_node": 4.035774108638431,
+ "truth_overlapping_nodes": 13537
+}

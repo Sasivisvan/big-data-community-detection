@@ -1,0 +1,32 @@
+{
+ "tag": "spark_ldg_P8_R16_estimate_c4",
+ "dataset": "eu",
+ "total_secs": 403.16088783300074,
+ "communities": 206,
+ "size_mean": 27.300970873786408,
+ "size_median": 15.0,
+ "size_max": 137,
+ "covered_nodes": 707,
+ "memberships_per_covered_node": 7.954738330975955,
+ "overlapping_nodes": 584,
+ "coverage": 0.7170385395537525,
+ "truth_communities": 42,
+ "truth_size_mean": 23.476190476190474,
+ "truth_size_median": 14.0,
+ "truth_size_max": 107,
+ "truth_covered_nodes": 986,
+ "truth_memberships_per_covered_node": 1.0,
+ "truth_overlapping_nodes": 0,
+ "onmi_max": 0.16475672523366316,
+ "onmi_lfk": 0.21874786934540813,
+ "f1": 0.43766631113512555,
+ "f1_truth_to_detected": 0.4481409141442783,
+ "f1_detected_to_truth": 0.42719170812597274,
+ "detected_after_restriction": 206,
+ "agreement_with_lazyfox": {
+  "onmi_max": 0.9230512002590363,
+  "onmi_lfk": 0.9064723720764932,
+  "f1": 0.9370611823262948
+ },
+ "lazyfox_reference": "lazyfox_q1_t1.cmty.dense.txt"
+}

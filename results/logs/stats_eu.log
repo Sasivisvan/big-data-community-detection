@@ -1,0 +1,30 @@
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/graph.py:76: NumbaWarning: Cannot cache compiled function "_count_forward" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+{
+ "dataset": "eu",
+ "url": "https://snap.stanford.edu/data/email-Eu-core.html",
+ "n": 986,
+ "m": 16064,
+ "raw_edge_lines": 25571,
+ "avg_degree": 32.5841784989858,
+ "max_degree": 345,
+ "triangles": 105461,
+ "avg_cc": 0.4070504605770111,
+ "exact_triangle_secs_single_machine": 0.8771096249984112,
+ "preprocess": {
+  "name": "eu",
+  "n": 986,
+  "m": 16064,
+  "raw_edge_lines": 25571,
+  "engine": "spark",
+  "spark_secs": 3.74,
+  "source": "data/raw/email-Eu-core.txt.gz"
+ },
+ "truth_communities": 42,
+ "truth_size_mean": 23.476190476190474,
+ "truth_size_median": 14.0,
+ "truth_size_max": 107,
+ "truth_covered_nodes": 986,
+ "truth_memberships_per_covered_node": 1.0,
+ "truth_overlapping_nodes": 0
+}

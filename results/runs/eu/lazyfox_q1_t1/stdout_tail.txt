@@ -1,0 +1,172 @@
+Starting LazyFox
+Loading input graph from /Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/data/lazyfox/eu/edges_dense.txt
+Writing output to /Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/data/lazyfox/eu/q1_t1
+WCC threshold set to 0.01
+Thread count set to 1
+Queues size set to 1
+Dumping set to false
+loading input file
+finding max node id
+building the adj list
+building vectors from sets
+graph loaded
+running with 1 threads
+beginning initialisation
+counting neighbors
+calculating CC Per node
+ordering nodes
+computing CC Global
+CC Global: 0.407051
+initial clustering
+initial clustering produced 385 communities
+initializing clustering maps
+finished the hashmap population
+global WCC
+initialization done
+cleaning broken communities
+starting the main loop
+0.01 is the threshold
+
+numberStays 282
+numberLeaves 3
+numberCopies 677
+numberTransfers 24
+relative change 1.49
+epoch took 0.025001s
+
+numberStays 336
+numberLeaves 55
+numberCopies 535
+numberTransfers 60
+relative change 0.588046
+epoch took 0.04707s
+
+numberStays 431
+numberLeaves 65
+numberCopies 444
+numberTransfers 46
+relative change 0.329582
+epoch took 0.073881s
+
+numberStays 484
+numberLeaves 65
+numberCopies 417
+numberTransfers 20
+relative change 0.218823
+epoch took 0.099555s
+
+numberStays 554
+numberLeaves 53
+numberCopies 356
+numberTransfers 23
+relative change 0.136565
+epoch took 0.130775s
+
+numberStays 596
+numberLeaves 48
+numberCopies 317
+numberTransfers 25
+relative change 0.0968109
+epoch took 0.163858s
+
+numberStays 609
+numberLeaves 59
+numberCopies 291
+numberTransfers 27
+relative change 0.074735
+epoch took 0.195976s
+
+numberStays 647
+numberLeaves 40
+numberCopies 274
+numberTransfers 25
+relative change 0.0770214
+epoch took 0.229491s
+
+numberStays 661
+numberLeaves 52
+numberCopies 253
+numberTransfers 20
+relative change 0.0554541
+epoch took 0.265886s
+
+numberStays 685
+numberLeaves 31
+numberCopies 255
+numberTransfers 15
+relative change 0.0483733
+epoch took 0.30246s
+
+numberStays 752
+numberLeaves 42
+numberCopies 187
+numberTransfers 5
+relative change 0.0321408
+epoch took 0.341174s
+
+numberStays 774
+numberLeaves 26
+numberCopies 175
+numberTransfers 11
+relative change 0.0255762
+epoch took 0.37398s
+
+numberStays 770
+numberLeaves 25
+numberCopies 184
+numberTransfers 7
+relative change 0.0249514
+epoch took 0.402371s
+
+numberStays 758
+numberLeaves 19
+numberCopies 195
+numberTransfers 14
+relative change 0.0268795
+epoch took 0.450692s
+
+numberStays 787
+numberLeaves 26
+numberCopies 164
+numberTransfers 9
+relative change 0.0196401
+epoch took 0.481667s
+
+numberStays 792
+numberLeaves 26
+numberCopies 151
+numberTransfers 17
+relative change 0.0201772
+epoch took 0.52029s
+
+numberStays 842
+numberLeaves 17
+numberCopies 121
+numberTransfers 6
+relative change 0.0128228
+epoch took 0.561038s
+
+numberStays 851
+numberLeaves 13
+numberCopies 119
+numberTransfers 3
+relative change 0.010754
+epoch took 0.599238s
+
+numberStays 852
+numberLeaves 13
+numberCopies 119
+numberTransfers 2
+relative change 0.0106305
+epoch took 0.655708s
+
+numberStays 864
+numberLeaves 13
+numberCopies 108
+numberTransfers 1
+relative change 0.00964122
+epoch took 0.697569s
+dumping results...
+results dumped successfully
+finished computation at Mon Dec 21 23:08:36 2026
+elapsed time: 6.64815s
