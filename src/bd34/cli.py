@@ -255,9 +255,14 @@ def cmd_lazyfox(a):
     binary = ROOT / "bin" / ("LazyFox.exe" if os.name == "nt" else "LazyFox")
     cmd = [str(binary), "--input-graph", str(ef), "--output-dir", str(outd), "--queue-size", str(q),
            "--thread-count", str(a.threads), "--wcc-threshold", str(a.threshold), "--disable-dumping"]
+    if sys.platform == "darwin":
+        cmd = ["/usr/bin/time", "-l"] + cmd        # records peak memory (max RSS)
     t0 = time.perf_counter()
     proc = subprocess.run(cmd, capture_output=True, text=True)
     secs = time.perf_counter() - t0
+    import re
+    mrss = re.search(r"(\d+)\s+maximum resident set size", proc.stderr or "")
+    max_rss = int(mrss.group(1)) if mrss else None   # bytes on macOS
     if proc.returncode != 0:
         print(proc.stdout[-2000:], proc.stderr[-2000:])
         raise SystemExit("LazyFox failed")
@@ -268,7 +273,7 @@ def cmd_lazyfox(a):
     dense_out.parent.mkdir(parents=True, exist_ok=True)
     io.write_cover(dense_out, cover)
     ev = {"tag": f"lazyfox_q{q}_t{a.threads}", "dataset": a.dataset, "total_secs": secs, "queue_size": q,
-          "threads": a.threads, "iterations": iters, "machine": machine_info()}
+          "threads": a.threads, "iterations": iters, "max_rss_bytes": max_rss, "machine": machine_info()}
     ev.update(M.cover_stats(cover, n))
     truth = load_truth(a.dataset, node_ids)
     ev.update(M.evaluate(cover, truth))

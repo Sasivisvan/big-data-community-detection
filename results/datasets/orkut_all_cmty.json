@@ -1,0 +1,10 @@
+{
+ "file": "com-orkut.all.cmty.txt.gz",
+ "gz_bytes": 344876466,
+ "uncompressed_bytes": 834475354,
+ "communities": 15301901,
+ "size_mean": 6.9978579785609645,
+ "size_median": 2.0,
+ "size_max": 9120,
+ "memberships": 107080530
+}

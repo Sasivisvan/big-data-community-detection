@@ -499,9 +499,11 @@ class SparkEngine:
         # Old supersteps are unreachable after localCheckpoint, but Spark deletes their
         # shuffle files only when the driver JVM garbage-collects them. Without this,
         # hundreds of supersteps fill the local disk.
-        if self.state_dir is not None and self._n >= 2:  # keep the last two supersteps
+        if self.state_dir is not None and self._n >= 1:
+            # the previous superstep's state is no longer an input of anything: the next
+            # superstep (and its retries) reads only the state written by this one
             import glob as _glob
-            for fn in _glob.glob(os.path.join(self.state_dir, f"s{self._n - 2:06d}_p*.pkl")):
+            for fn in _glob.glob(os.path.join(self.state_dir, f"s{self._n - 1:06d}_p*.pkl")):
                 os.remove(fn)
         self._n += 1
         if self._n % 8 == 0:
