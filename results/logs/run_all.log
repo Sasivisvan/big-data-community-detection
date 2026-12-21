@@ -85,3 +85,37 @@
 [23:34:31] start loco_dblp: python -m bd34 run --engine local --dataset dblp --P 8 --rounds 16 --triangles oracle --tag local_ldg_P8_R16_oracle
 [23:34:47] ok    loco_dblp (16s)
 [23:34:47] start sp_dblp: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset dblp --master local[4] --P 8 --rounds 16
+[23:39:16] ok    sp_dblp (269s)
+[23:39:16] start rs_amazon_1: python -m bd34 run --engine local --dataset amazon --P 8 --rounds 1 --tag local_ldg_P8_R1_estimate
+[23:39:21] ok    rs_amazon_1 (5s)
+[23:39:21] start rs_amazon_4: python -m bd34 run --engine local --dataset amazon --P 8 --rounds 4 --tag local_ldg_P8_R4_estimate
+[23:39:28] ok    rs_amazon_4 (7s)
+[23:39:28] start rs_amazon_64: python -m bd34 run --engine local --dataset amazon --P 8 --rounds 64 --tag local_ldg_P8_R64_estimate
+[23:40:17] ok    rs_amazon_64 (49s)
+[23:40:17] start rs_amazon_256: python -m bd34 run --engine local --dataset amazon --P 8 --rounds 256 --tag local_ldg_P8_R256_estimate
+[23:43:16] ok    rs_amazon_256 (179s)
+[23:43:16] start rs_dblp_1: python -m bd34 run --engine local --dataset dblp --P 8 --rounds 1 --tag local_ldg_P8_R1_estimate
+[23:43:22] ok    rs_dblp_1 (6s)
+[23:43:22] start rs_dblp_4: python -m bd34 run --engine local --dataset dblp --P 8 --rounds 4 --tag local_ldg_P8_R4_estimate
+[23:43:28] ok    rs_dblp_4 (6s)
+[23:43:28] start rs_dblp_64: python -m bd34 run --engine local --dataset dblp --P 8 --rounds 64 --tag local_ldg_P8_R64_estimate
+[23:44:09] ok    rs_dblp_64 (41s)
+[23:44:09] start rs_dblp_256: python -m bd34 run --engine local --dataset dblp --P 8 --rounds 256 --tag local_ldg_P8_R256_estimate
+[23:46:29] ok    rs_dblp_256 (140s)
+[23:46:29] start part_lj_ldg8: python -m bd34 partition --dataset lj --P 8 --partitioner ldg
+[23:46:39] ok    part_lj_ldg8 (10s)
+[23:46:39] start part_lj_hash8: python -m bd34 partition --dataset lj --P 8 --partitioner hash
+[23:46:47] ok    part_lj_hash8 (8s)
+[23:46:47] start part_lj_ldg4: python -m bd34 partition --dataset lj --P 4 --partitioner ldg
+[23:46:56] ok    part_lj_ldg4 (9s)
+[23:46:56] start part_lj_ldg16: python -m bd34 partition --dataset lj --P 16 --partitioner ldg
+[23:47:06] ok    part_lj_ldg16 (10s)
+[23:47:06] start tri_lj: python experiments/triangle_accuracy.py --dataset lj --P 8 --partitioner ldg
+[23:47:22] ok    tri_lj (16s)
+[23:47:22] start trih_lj: python experiments/triangle_accuracy.py --dataset lj --P 8 --partitioner hash
+[23:47:36] ok    trih_lj (14s)
+[23:47:36] start sp_lj_c4: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset lj --master local[4] --P 8 --rounds 16
+[23:47:57] FAIL  sp_lj_c4 (see results/logs/sp_lj_c4.log)
+[23:47:57] start loc_lj: python -m bd34 run --engine local --dataset lj --P 8 --rounds 16 --tag local_ldg_P8_R16_estimate
+[00:00:01] ok    loc_lj (724s)
+[00:00:01] start loco_lj: python -m bd34 run --engine local --dataset lj --P 8 --rounds 16 --triangles oracle --tag local_ldg_P8_R16_oracle

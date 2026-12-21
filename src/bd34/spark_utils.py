@@ -26,6 +26,12 @@ def get_spark(master: str = "local[*]", app: str = "bd34", driver_memory: str = 
         os.environ["PYSPARK_PYTHON"] = sys.executable
         os.environ["PYSPARK_DRIVER_PYTHON"] = sys.executable
 
+    import re
+    m = re.fullmatch(r"local\[(\*|\d+)\]", master)
+    if m:
+        # local mode does not retry failed tasks by default; transient socket errors
+        # (ENOBUFS under memory pressure on macOS) should not kill an hour-long run
+        master = f"local[{m.group(1)},4]"
     b = (SparkSession.builder.master(master).appName(app)
          .config("spark.driver.memory", driver_memory)
          .config("spark.executor.memory", executor_memory)

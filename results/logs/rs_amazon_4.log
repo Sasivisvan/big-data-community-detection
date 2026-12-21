@@ -1,0 +1,43 @@
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+[triangles] 1.2s  cc=0.3874
+[init] 0.2s  sweeps=15 communities=164935 WCC^=123178.29
+[iter 0] 0.5s WCC^=231083.14 rel=0.8760 moves=172427 (copy 169310 transfer 1347 leave 1770) msgs=9.3MB comms=82125
+[iter 1] 0.5s WCC^=292565.36 rel=0.2661 moves=113217 (copy 80605 transfer 6817 leave 25795) msgs=8.3MB comms=82125
+[iter 2] 0.5s WCC^=323075.46 rel=0.1043 moves=70742 (copy 44198 transfer 3293 leave 23251) msgs=6.9MB comms=82125
+[iter 3] 0.5s WCC^=339122.22 rel=0.0497 moves=45084 (copy 26550 transfer 1673 leave 16861) msgs=5.4MB comms=82125
+[iter 4] 0.5s WCC^=347727.17 rel=0.0254 moves=29251 (copy 16983 transfer 934 leave 11334) msgs=4.2MB comms=82125
+[iter 5] 0.5s WCC^=352504.76 rel=0.0137 moves=19523 (copy 10580 transfer 640 leave 8303) msgs=3.1MB comms=82125
+[iter 6] 0.5s WCC^=355328.65 rel=0.0080 moves=13775 (copy 7725 transfer 371 leave 5679) msgs=2.4MB comms=82125
+{
+ "tag": "local_ldg_P8_R4_estimate",
+ "dataset": "amazon",
+ "total_secs": 5.149707874996238,
+ "communities": 82125,
+ "size_mean": 6.271062404870624,
+ "size_median": 6.0,
+ "size_max": 164,
+ "covered_nodes": 261262,
+ "memberships_per_covered_node": 1.9712434261392777,
+ "overlapping_nodes": 144377,
+ "coverage": 0.7802056363348593,
+ "truth_communities": 5000,
+ "truth_size_mean": 13.4924,
+ "truth_size_median": 8.0,
+ "truth_size_max": 328,
+ "truth_covered_nodes": 16716,
+ "truth_memberships_per_covered_node": 4.035774108638431,
+ "truth_overlapping_nodes": 13537,
+ "onmi_max": 0.4033131223536952,
+ "onmi_lfk": 0.6128033163953654,
+ "f1": 0.7207660784859395,
+ "f1_truth_to_detected": 0.8814489050811047,
+ "f1_detected_to_truth": 0.5600832518907743,
+ "detected_after_restriction": 4451,
+ "agreement_with_lazyfox": {
+  "onmi_max": 0.9350626354104146,
+  "onmi_lfk": 0.9430461647249538,
+  "f1": 0.9626565219373264
+ },
+ "lazyfox_reference": "lazyfox_q20928_t8.cmty.dense.txt"
+}

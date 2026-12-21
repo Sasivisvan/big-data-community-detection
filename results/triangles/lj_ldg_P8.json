@@ -1,0 +1,19 @@
+{
+ "dataset": "lj",
+ "P": 8,
+ "partitioner": "ldg",
+ "triangles_exact": 177820130.0,
+ "triangles_estimated": 177596121.79811558,
+ "total_rel_error": 0.0012597460247296456,
+ "node_median_rel_error": 0.01449275362318847,
+ "node_mean_abs_cc_error": 0.026272142305970192,
+ "nodes_exact_fraction": 0.5230992690775951,
+ "spearman_cc": 0.9556179328348783,
+ "spearman_order": 0.9781303932929886,
+ "ghost_pair_fraction": 0.3059151977613762,
+ "cut_fraction": 0.38406209198883,
+ "halo_bytes_exact_mode": 677758848,
+ "store_bytes": 461248828,
+ "secs_exact_single_machine": 3.7647512500043376,
+ "secs_estimate_partitions_sequential": 5.336068832999445
+}

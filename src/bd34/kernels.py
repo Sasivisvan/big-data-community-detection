@@ -354,3 +354,57 @@ def gather_rows(nodes, ptr, vals):
         out[k:k + l] = vals[ptr[v]:ptr[v + 1]]
         k += l
     return out, lens
+
+
+@nb.njit(cache=True)
+def diff_rows(nodes, ptr_a, comm_a, d_a, ptr_b, comm_b, d_b):
+    """For each node: full=True if its community list changed (a -> b); otherwise
+    collect the (node, comm, d) entries whose k changed."""
+    full = np.zeros(len(nodes), dtype=np.bool_)
+    cap = 0
+    for i in range(len(nodes)):
+        v = nodes[i]
+        cap += ptr_b[v + 1] - ptr_b[v]
+    un = np.empty(cap, dtype=np.int64)
+    uc = np.empty(cap, dtype=np.int32)
+    ud = np.empty(cap, dtype=np.int32)
+    k = 0
+    for i in range(len(nodes)):
+        v = nodes[i]
+        la = ptr_a[v + 1] - ptr_a[v]
+        lb = ptr_b[v + 1] - ptr_b[v]
+        if la != lb:
+            full[i] = True
+            continue
+        same = True
+        for t in range(lb):
+            if comm_a[ptr_a[v] + t] != comm_b[ptr_b[v] + t]:
+                same = False
+                break
+        if not same:
+            full[i] = True
+            continue
+        for t in range(lb):
+            if d_a[ptr_a[v] + t] != d_b[ptr_b[v] + t]:
+                un[k] = v
+                uc[k] = comm_b[ptr_b[v] + t]
+                ud[k] = d_b[ptr_b[v] + t]
+                k += 1
+    return full, un[:k], uc[:k], ud[:k]
+
+
+@nb.njit(cache=True)
+def apply_updates(m_ptr, m_comm, m_d, loc, comm, d):
+    """Set k of existing memberships (loc[i], comm[i]) to d[i]."""
+    miss = 0
+    for i in range(len(loc)):
+        v = loc[i]
+        found = False
+        for q in range(m_ptr[v], m_ptr[v + 1]):
+            if m_comm[q] == comm[i]:
+                m_d[q] = d[i]
+                found = True
+                break
+        if not found:
+            miss += 1
+    return miss

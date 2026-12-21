@@ -1,0 +1,19 @@
+{
+ "P": 16,
+ "edges": 34681189,
+ "cut_edges": 15985576,
+ "cut_fraction": 0.46092929512883773,
+ "node_balance": 1.45311636278684,
+ "edge_balance": 1.0500002176972651,
+ "ghosts_total": 10481454,
+ "replication_factor": 3.621699255770815,
+ "boundary_nodes": 2734453,
+ "halo_ghost_ghost_entries": 251502882,
+ "halo_bytes_int32": 1006011528,
+ "csr_secs": 2.072801084003004,
+ "partition_secs": 1.298191665999184,
+ "store_secs": 6.049003084001015,
+ "store_bytes": 499178304,
+ "dataset": "lj",
+ "partitioner": "ldg"
+}

@@ -1,0 +1,41 @@
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+[triangles] 6.2s  cc=0.2795
+[init] 27.5s  sweeps=441 communities=1985802 WCC^=1226177.27
+[iter 0] 32.7s WCC^=2339944.31 rel=0.9083 moves=2116447 (copy 2037268 transfer 46213 leave 32966) msgs=412.4MB comms=912591
+[iter 1] 41.9s WCC^=3119194.57 rel=0.3330 moves=1691020 (copy 1156288 transfer 155991 leave 378741) msgs=488.8MB comms=912591
+[iter 2] 51.4s WCC^=3606172.14 rel=0.1561 moves=1159672 (copy 768373 transfer 83387 leave 307912) msgs=492.9MB comms=912591
+[iter 3] 60.6s WCC^=3927052.01 rel=0.0890 moves=824981 (copy 552650 transfer 47647 leave 224684) msgs=482.6MB comms=912591
+[iter 4] 70.5s WCC^=4147476.97 rel=0.0561 moves=609953 (copy 417486 transfer 29010 leave 163457) msgs=464.2MB comms=912591
+[iter 5] 62.3s WCC^=4306781.77 rel=0.0384 moves=468666 (copy 328095 transfer 19835 leave 120736) msgs=443.2MB comms=912591
+[iter 6] 66.5s WCC^=4422854.73 rel=0.0270 moves=372517 (copy 266344 transfer 14608 leave 91565) msgs=422.5MB comms=912591
+[iter 7] 69.4s WCC^=4512212.67 rel=0.0202 moves=304817 (copy 220091 transfer 11343 leave 73383) msgs=401.7MB comms=912591
+[iter 8] 73.3s WCC^=4581756.60 rel=0.0154 moves=254201 (copy 184897 transfer 9346 leave 59958) msgs=381.6MB comms=912591
+[iter 9] 79.4s WCC^=4638119.31 rel=0.0123 moves=216432 (copy 157447 transfer 8322 leave 50663) msgs=362.4MB comms=912591
+[iter 10] 76.0s WCC^=4683173.52 rel=0.0097 moves=186259 (copy 135360 transfer 7334 leave 43565) msgs=344.1MB comms=912591
+{
+ "tag": "local_ldg_P8_R16_estimate",
+ "dataset": "lj",
+ "total_secs": 720.5598494169972,
+ "communities": 912591,
+ "size_mean": 8.32949262046196,
+ "size_median": 5.0,
+ "size_max": 578,
+ "covered_nodes": 2749718,
+ "memberships_per_covered_node": 2.764436207640202,
+ "overlapping_nodes": 1671490,
+ "coverage": 0.6877799238712123,
+ "truth_communities": 5000,
+ "truth_size_mean": 27.8024,
+ "truth_size_median": 16.0,
+ "truth_size_max": 1441,
+ "truth_covered_nodes": 84438,
+ "truth_memberships_per_covered_node": 1.6463203770814088,
+ "truth_overlapping_nodes": 31450,
+ "onmi_max": 0.4058103455535831,
+ "onmi_lfk": 0.5099161317124212,
+ "f1": 0.5735205689053735,
+ "f1_truth_to_detected": 0.8942905797257339,
+ "f1_detected_to_truth": 0.2527505580850132,
+ "detected_after_restriction": 48451
+}

@@ -145,10 +145,22 @@ def _membership_payload(st, state, with_d):
 
 
 def _replace_ghost_lists(st: Static, state, inbox):
-    """Overwrite the membership lists of ghosts named in ``inbox``."""
-    msgs = [m for m in inbox if m]
-    if not msgs:
-        return
+    """Overwrite the membership lists of ghosts named in ``inbox`` and apply
+    per-entry k updates (delta messages)."""
+    msgs = [m for m in inbox if m and len(m.get("gid", ())) > 0]
+    upd = [m for m in inbox if m and len(m.get("ugid", ())) > 0]
+    if msgs:
+        _replace_lists(st, state, msgs)
+    if upd:
+        ug = np.concatenate([m["ugid"] for m in upd])
+        loc = np.searchsorted(np.asarray(st.ghost_gid), ug).astype(np.int64) + st.no
+        miss = K.apply_updates(state["m_ptr"], state["m_comm"], state["m_d"], loc,
+                               np.concatenate([m["ucomm"] for m in upd]), np.concatenate([m["ud"] for m in upd]))
+        if miss:
+            raise AssertionError(f"{miss} delta updates for unknown ghost memberships")
+
+
+def _replace_lists(st, state, msgs):
     gids = np.concatenate([m["gid"] for m in msgs])
     lens = np.concatenate([m["len"] for m in msgs])
     comm = np.concatenate([m["comm"] for m in msgs])
@@ -211,7 +223,7 @@ def _apply_capt(st, state, inbox):
 def stage_lfmis(st: Static, state, inbox, params):
     if "capt" not in state:
         pos = params["pos"]
-        state["pos"] = pos[st.gid]
+        state["pos"] = pos[st.gid].astype(np.int32)
         state["capt"] = np.full(st.L, -1, dtype=np.int64)
         state["order"] = np.argsort(state["pos"][: st.no], kind="stable").astype(np.int64)
     _apply_capt(st, state, inbox)
@@ -285,15 +297,30 @@ def stage_b(st: Static, state, inbox, params):
     m_d = state["m_d"].copy()
     K.recompute_d(st.no, np.asarray(st.adj_ptr), np.asarray(st.adj_idx), state["m_ptr"], state["m_comm"], m_d)
     state["m_d"] = m_d
-    pp, pc, pd = state["prev"]
+    pp, pc, pd = state.pop("prev")
     end = state["m_ptr"][st.no]
-    ch = K.changed_nodes(st.no, pp, pc, pd, state["m_ptr"][: st.no + 1], state["m_comm"][:end], m_d[:end])
-    out = _route(st, np.flatnonzero(ch), _membership_payload(st, state, with_d=True))
+    bnodes = np.flatnonzero(st.boundary).astype(np.int64)
+    full, un, uc, ud = K.diff_rows(bnodes, pp, pc, pd, state["m_ptr"], state["m_comm"], m_d)
+    # moved nodes: whole (community, k) list; others: only the entries whose k changed
+    out = _route(st, bnodes[full], _membership_payload(st, state, with_d=True))
+    if len(un):
+        uptr = np.zeros(st.no + 1, dtype=np.int64)
+        np.add.at(uptr, un + 1, 1)
+        np.cumsum(uptr, out=uptr)
+
+        def upd_payload(nodes):
+            c, lens = K.gather_rows(nodes.astype(np.int64), uptr, uc)
+            dd, _ = K.gather_rows(nodes.astype(np.int64), uptr, ud)
+            return {"ugid": np.repeat(st.gid[nodes].astype(np.int32), lens), "ucomm": c, "ud": dd}
+
+        for dest, pl in _route(st, np.unique(un), upd_payload).items():
+            out.setdefault(dest, {}).update(pl)
+    ch = full.sum() + len(np.unique(un))
     comm, kk, tm, t0_, tp = K.sketch_terms(st.no, np.asarray(st.deg), state["m_ptr"], state["m_comm"],
                                            m_d, params["S"], params["cc"])
     c, cnt, sk, stm, st0, stp = _reduce_by_comm(comm, np.ones(len(comm)), kk, tm, t0_, tp)
     agg = {"comm": c, "cnt": cnt, "k": sk, "tm": stm, "t0": st0, "tp": stp,
-           "changed": int(ch.sum()), "msg_bytes": _payload_bytes(out), "secs": time.perf_counter() - t0}
+           "changed": int(ch), "msg_bytes": _payload_bytes(out), "secs": time.perf_counter() - t0}
     return state, out, agg
 
 

@@ -1,0 +1,173 @@
+{
+ "engine": "local",
+ "P": 8,
+ "config": {
+  "rounds": 256,
+  "threshold": 0.01,
+  "max_iter": 50,
+  "triangles": "estimate",
+  "rtol": 1e-09,
+  "verbose": true,
+  "queue_size": 0,
+  "lazyfox_compat": false
+ },
+ "phases": {
+  "triangles": {
+   "secs": 1.1767279580017203,
+   "global_cc": 0.3873785757766606,
+   "ghost_pair_fraction": 0.14920418868138896
+  },
+  "init": {
+   "secs": 0.19484299999749055,
+   "sweeps": 15,
+   "communities": 164935,
+   "wcc": 123178.28673423153,
+   "msg_bytes": 6122308
+  },
+  "iterate": {
+   "secs": 175.32221733399638,
+   "iterations": 7
+  }
+ },
+ "iterations": [
+  {
+   "iteration": 0,
+   "secs": 20.149529041002097,
+   "wcc": 237055.44815986557,
+   "relative_change": 0.924490544923185,
+   "msg_bytes": 11762372,
+   "compute_secs_a": 0.6821651650170679,
+   "compute_secs_b": 1.9133321160334162,
+   "communities": 82125,
+   "stay": 168852,
+   "copy": 161344,
+   "transfer": 1714,
+   "leave": 2953
+  },
+  {
+   "iteration": 1,
+   "secs": 23.207332332996884,
+   "wcc": 299598.60069937084,
+   "relative_change": 0.2638334323256194,
+   "msg_bytes": 10177664,
+   "compute_secs_a": 0.8971794479512027,
+   "compute_secs_b": 2.116384880944679,
+   "communities": 82125,
+   "stay": 232892,
+   "copy": 74375,
+   "transfer": 4289,
+   "leave": 23307
+  },
+  {
+   "iteration": 2,
+   "secs": 25.50344274999952,
+   "wcc": 327625.08402998996,
+   "relative_change": 0.09354677647090215,
+   "msg_bytes": 7776984,
+   "compute_secs_a": 1.0033991219679592,
+   "compute_secs_b": 2.305050467060937,
+   "communities": 82125,
+   "stay": 277485,
+   "copy": 37649,
+   "transfer": 1592,
+   "leave": 18137
+  },
+  {
+   "iteration": 3,
+   "secs": 26.459816832997603,
+   "wcc": 341626.7476163221,
+   "relative_change": 0.04273684851630743,
+   "msg_bytes": 5843024,
+   "compute_secs_a": 1.0573952819395345,
+   "compute_secs_b": 2.404526453014114,
+   "communities": 82125,
+   "stay": 301612,
+   "copy": 21822,
+   "transfer": 639,
+   "leave": 10790
+  },
+  {
+   "iteration": 4,
+   "secs": 27.096654832996137,
+   "wcc": 348700.88143352064,
+   "relative_change": 0.020707201255632964,
+   "msg_bytes": 4199628,
+   "compute_secs_a": 1.089713253044465,
+   "compute_secs_b": 2.5048199258890236,
+   "communities": 82125,
+   "stay": 315224,
+   "copy": 12505,
+   "transfer": 284,
+   "leave": 6850
+  },
+  {
+   "iteration": 5,
+   "secs": 26.628047458994843,
+   "wcc": 352491.1111229531,
+   "relative_change": 0.010869573010113211,
+   "msg_bytes": 2955804,
+   "compute_secs_a": 1.0716578440114972,
+   "compute_secs_b": 2.5109732909986633,
+   "communities": 82125,
+   "stay": 323245,
+   "copy": 7502,
+   "transfer": 147,
+   "leave": 3969
+  },
+  {
+   "iteration": 6,
+   "secs": 26.27434879100474,
+   "wcc": 354609.83172293333,
+   "relative_change": 0.006010706463577105,
+   "msg_bytes": 2127232,
+   "compute_secs_a": 1.0834464610088617,
+   "compute_secs_b": 2.54367676005495,
+   "communities": 82125,
+   "stay": 327649,
+   "copy": 4534,
+   "transfer": 89,
+   "leave": 2591
+  }
+ ],
+ "rounds_per_iteration": 256,
+ "shuffle_bytes": 0,
+ "communities": 82125,
+ "final_wcc": 354609.83172293333,
+ "dataset": "amazon",
+ "n": 334863,
+ "m": 925872,
+ "tag": "local_ldg_P8_R256_estimate",
+ "master": null,
+ "total_secs": 176.8011324170002,
+ "wall_secs_incl_startup": 176.91476662499917,
+ "stage_count": 0,
+ "stage_secs_total": 0.0,
+ "machine": {
+  "platform": "macOS-15.2-arm64-arm-64bit",
+  "python": "3.12.16",
+  "cpus": 8,
+  "machine": "arm64",
+  "ram_gb": 8.0,
+  "cpu": "Apple M1"
+ },
+ "partition_metrics": {
+  "P": 8,
+  "edges": 925872,
+  "cut_edges": 199166,
+  "cut_fraction": 0.21511180811170444,
+  "node_balance": 1.0390159557789305,
+  "edge_balance": 1.0500112326541897,
+  "ghosts_total": 245707,
+  "replication_factor": 1.7337538037943876,
+  "boundary_nodes": 159839,
+  "halo_ghost_ghost_entries": 572646,
+  "halo_bytes_int32": 2290584,
+  "csr_secs": 0.3869783339978312,
+  "partition_secs": 0.04754625000350643,
+  "store_secs": 0.20699949999834644,
+  "store_bytes": 18392300,
+  "dataset": "amazon",
+  "partitioner": "ldg"
+ },
+ "cover_file": "data/outputs/amazon/local_ldg_P8_R256_estimate.cmty.txt"
+}

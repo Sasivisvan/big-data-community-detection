@@ -1,0 +1,173 @@
+{
+ "engine": "local",
+ "P": 8,
+ "config": {
+  "rounds": 4,
+  "threshold": 0.01,
+  "max_iter": 50,
+  "triangles": "estimate",
+  "rtol": 1e-09,
+  "verbose": true,
+  "queue_size": 0,
+  "lazyfox_compat": false
+ },
+ "phases": {
+  "triangles": {
+   "secs": 1.2103772499976913,
+   "global_cc": 0.6229051804688521,
+   "ghost_pair_fraction": 0.20490531860292754
+  },
+  "init": {
+   "secs": 0.26432429200212937,
+   "sweeps": 56,
+   "communities": 150404,
+   "wcc": 112893.57859282932,
+   "msg_bytes": 7256944
+  },
+  "iterate": {
+   "secs": 3.2177144170054817,
+   "iterations": 7
+  }
+ },
+ "iterations": [
+  {
+   "iteration": 0,
+   "secs": 0.3973101250012405,
+   "wcc": 197522.5789827298,
+   "relative_change": 0.7496352002015099,
+   "msg_bytes": 9026648,
+   "compute_secs_a": 0.03082233200984774,
+   "compute_secs_b": 0.03153170800942462,
+   "communities": 76416,
+   "stay": 219316,
+   "copy": 97510,
+   "transfer": 96,
+   "leave": 158
+  },
+  {
+   "iteration": 1,
+   "secs": 0.44413920800434425,
+   "wcc": 233814.4225097187,
+   "relative_change": 0.18373516442473148,
+   "msg_bytes": 8060596,
+   "compute_secs_a": 0.030709665996255353,
+   "compute_secs_b": 0.031160250000539236,
+   "communities": 76416,
+   "stay": 260754,
+   "copy": 37785,
+   "transfer": 1728,
+   "leave": 16813
+  },
+  {
+   "iteration": 2,
+   "secs": 0.45969112499733455,
+   "wcc": 250804.7239061636,
+   "relative_change": 0.07266575437936763,
+   "msg_bytes": 6390560,
+   "compute_secs_a": 0.030593374998716172,
+   "compute_secs_b": 0.03395858300063992,
+   "communities": 76416,
+   "stay": 287511,
+   "copy": 18736,
+   "transfer": 709,
+   "leave": 10124
+  },
+  {
+   "iteration": 3,
+   "secs": 0.4743231669999659,
+   "wcc": 259716.19370707366,
+   "relative_change": 0.03553150699124877,
+   "msg_bytes": 4908472,
+   "compute_secs_a": 0.03294283199647907,
+   "compute_secs_b": 0.032984457990096416,
+   "communities": 76416,
+   "stay": 299771,
+   "copy": 10934,
+   "transfer": 322,
+   "leave": 6053
+  },
+  {
+   "iteration": 4,
+   "secs": 0.47425412500160746,
+   "wcc": 264802.09165098093,
+   "relative_change": 0.019582521487449135,
+   "msg_bytes": 3785484,
+   "compute_secs_a": 0.03205208299186779,
+   "compute_secs_b": 0.03421408300346229,
+   "communities": 76416,
+   "stay": 306329,
+   "copy": 6853,
+   "transfer": 151,
+   "leave": 3747
+  },
+  {
+   "iteration": 5,
+   "secs": 0.4852912079950329,
+   "wcc": 267896.8721247772,
+   "relative_change": 0.011687145122234456,
+   "msg_bytes": 2971476,
+   "compute_secs_a": 0.03557624899985967,
+   "compute_secs_b": 0.03390608299378073,
+   "communities": 76416,
+   "stay": 309768,
+   "copy": 4600,
+   "transfer": 107,
+   "leave": 2605
+  },
+  {
+   "iteration": 6,
+   "secs": 0.4821478749945527,
+   "wcc": 269881.11340595805,
+   "relative_change": 0.00740673553014342,
+   "msg_bytes": 2338288,
+   "compute_secs_a": 0.03210741599468747,
+   "compute_secs_b": 0.03395624899712857,
+   "communities": 76416,
+   "stay": 311758,
+   "copy": 3357,
+   "transfer": 86,
+   "leave": 1879
+  }
+ ],
+ "rounds_per_iteration": 4,
+ "shuffle_bytes": 0,
+ "communities": 76416,
+ "final_wcc": 269881.11340595805,
+ "dataset": "dblp",
+ "n": 317080,
+ "m": 1049866,
+ "tag": "local_ldg_P8_R4_estimate",
+ "master": null,
+ "total_secs": 4.7923559170012595,
+ "wall_secs_incl_startup": 4.8918592920017545,
+ "stage_count": 0,
+ "stage_secs_total": 0.0,
+ "machine": {
+  "platform": "macOS-15.2-arm64-arm-64bit",
+  "python": "3.12.16",
+  "cpus": 8,
+  "machine": "arm64",
+  "ram_gb": 8.0,
+  "cpu": "Apple M1"
+ },
+ "partition_metrics": {
+  "P": 8,
+  "edges": 1049866,
+  "cut_edges": 283301,
+  "cut_fraction": 0.2698449135413472,
+  "node_balance": 1.1199697237290274,
+  "edge_balance": 1.0500692469324657,
+  "ghosts_total": 276484,
+  "replication_factor": 1.8719692191245112,
+  "boundary_nodes": 155982,
+  "halo_ghost_ghost_entries": 1742362,
+  "halo_bytes_int32": 6969448,
+  "csr_secs": 0.37681566700484836,
+  "partition_secs": 0.03949004199967021,
+  "store_secs": 0.21191962499869987,
+  "store_bytes": 19326784,
+  "dataset": "dblp",
+  "partitioner": "ldg"
+ },
+ "cover_file": "data/outputs/dblp/local_ldg_P8_R4_estimate.cmty.txt"
+}

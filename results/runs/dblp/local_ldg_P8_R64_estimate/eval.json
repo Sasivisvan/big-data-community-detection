@@ -1,0 +1,32 @@
+{
+ "tag": "local_ldg_P8_R64_estimate",
+ "dataset": "dblp",
+ "total_secs": 38.81769070899463,
+ "communities": 76416,
+ "size_mean": 4.939018006700167,
+ "size_median": 4.0,
+ "size_max": 115,
+ "covered_nodes": 243755,
+ "memberships_per_covered_node": 1.548357982400361,
+ "overlapping_nodes": 77142,
+ "coverage": 0.7687492115554434,
+ "truth_communities": 5000,
+ "truth_size_mean": 22.4456,
+ "truth_size_median": 8.0,
+ "truth_size_max": 7556,
+ "truth_covered_nodes": 93432,
+ "truth_memberships_per_covered_node": 1.201173045637469,
+ "truth_overlapping_nodes": 13897,
+ "onmi_max": 0.18471886378065475,
+ "onmi_lfk": 0.39024135697425,
+ "f1": 0.5080259625242454,
+ "f1_truth_to_detected": 0.8161239253626015,
+ "f1_detected_to_truth": 0.1999279996858892,
+ "detected_after_restriction": 47083,
+ "agreement_with_lazyfox": {
+  "onmi_max": 0.9803575517952989,
+  "onmi_lfk": 0.9861494138840188,
+  "f1": 0.9908398850719731
+ },
+ "lazyfox_reference": "lazyfox_q19817_t8.cmty.dense.txt"
+}
