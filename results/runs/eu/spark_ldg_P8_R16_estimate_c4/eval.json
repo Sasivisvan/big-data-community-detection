@@ -1,7 +1,7 @@
 {
  "tag": "spark_ldg_P8_R16_estimate_c4",
  "dataset": "eu",
- "total_secs": 403.16088783300074,
+ "total_secs": 357.4485541250033,
  "communities": 206,
  "size_mean": 27.300970873786408,
  "size_median": 15.0,

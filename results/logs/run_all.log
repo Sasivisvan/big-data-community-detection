@@ -119,3 +119,145 @@
 [23:47:57] start loc_lj: python -m bd34 run --engine local --dataset lj --P 8 --rounds 16 --tag local_ldg_P8_R16_estimate
 [00:00:01] ok    loc_lj (724s)
 [00:00:01] start loco_lj: python -m bd34 run --engine local --dataset lj --P 8 --rounds 16 --triangles oracle --tag local_ldg_P8_R16_oracle
+[00:12:41] ok    loco_lj (760s)
+[00:12:41] start sp_lj_c1: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset lj --master local[1] --P 8 --rounds 16
+---- restart Tue Dec 22 00:14:53 IST 2026
+[skip] dl_eu
+[skip] stats_eu
+[skip] dl_amazon
+[skip] stats_amazon
+[skip] dl_dblp
+[skip] stats_dblp
+[skip] dl_lj
+[skip] stats_lj
+[skip] dl_orkut
+[skip] stats_orkut
+[skip] part_eu_ldg8
+[skip] part_eu_hash8
+[skip] part_eu_ldg8h
+[skip] tri_eu
+[skip] trih_eu
+[skip] part_amazon_ldg8
+[skip] part_amazon_hash8
+[skip] part_amazon_ldg8h
+[skip] tri_amazon
+[skip] trih_amazon
+[skip] part_dblp_ldg8
+[skip] part_dblp_hash8
+[skip] part_dblp_ldg8h
+[skip] tri_dblp
+[skip] trih_dblp
+[skip] lf_eu
+[skip] lf_amazon
+[00:14:56] start lf_dblp: python -m bd34 lazyfox --dataset dblp --threads 8 --rounds 16
+[00:15:08] ok    lf_dblp (12s)
+[skip] loc_eu
+[skip] locx_eu
+[skip] loco_eu
+[00:15:08] start sp_eu: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset eu --master local[4] --P 8 --rounds 16
+[00:21:12] ok    sp_eu (364s)
+[skip] loc_amazon
+[skip] locx_amazon
+[skip] loco_amazon
+[00:21:12] start sp_amazon: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset amazon --master local[4] --P 8 --rounds 16
+[00:25:37] ok    sp_amazon (265s)
+[skip] loc_dblp
+[skip] locx_dblp
+[skip] loco_dblp
+[00:25:37] start sp_dblp: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset dblp --master local[4] --P 8 --rounds 16
+[00:29:11] ok    sp_dblp (214s)
+[skip] rs_amazon_1
+[skip] rs_amazon_4
+[skip] rs_amazon_64
+[skip] rs_amazon_256
+[skip] rs_dblp_1
+[skip] rs_dblp_4
+[skip] rs_dblp_64
+[skip] rs_dblp_256
+[skip] part_lj_ldg8
+[skip] part_lj_hash8
+[skip] tri_lj
+[skip] trih_lj
+[skip] loc_lj
+[skip] loco_lj
+[00:29:11] start sp_lj_c4: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset lj --master local[4] --P 8 --rounds 16
+[00:35:57] FAIL  sp_lj_c4 (see results/logs/sp_lj_c4.log)
+[00:35:58] start part_orkut_ldg8: python -m bd34 partition --dataset orkut --P 8 --partitioner ldg
+[00:35:58] FAIL  part_orkut_ldg8 (see results/logs/part_orkut_ldg8.log)
+[00:35:58] start tri_orkut: python experiments/triangle_accuracy.py --dataset orkut --P 8 --partitioner ldg
+[00:35:58] FAIL  tri_orkut (see results/logs/tri_orkut.log)
+[00:35:58] start sp_orkut_c4: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset orkut --master local[4] --P 8 --rounds 16
+[00:35:58] FAIL  sp_orkut_c4 (see results/logs/sp_orkut_c4.log)
+[skip] lf_dblp
+[00:35:58] start sp_lj_c1: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset lj --master local[1] --P 8 --rounds 16
+[00:35:58] FAIL  sp_lj_c1 (see results/logs/sp_lj_c1.log)
+[00:35:58] start sp_lj_c2: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset lj --master local[2] --P 8 --rounds 16
+[00:35:58] FAIL  sp_lj_c2 (see results/logs/sp_lj_c2.log)
+[00:35:58] start sp_lj_c8: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset lj --master local[8] --P 8 --rounds 16
+[00:35:58] FAIL  sp_lj_c8 (see results/logs/sp_lj_c8.log)
+[00:35:58] start sp_lj_hash: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset lj --master local[4] --P 8 --partitioner hash --rounds 16
+[00:35:58] FAIL  sp_lj_hash (see results/logs/sp_lj_hash.log)
+[00:35:58] start sp_orkut_c8: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset orkut --master local[8] --P 8 --rounds 16
+[00:35:58] FAIL  sp_orkut_c8 (see results/logs/sp_orkut_c8.log)
+[00:35:58] start sp_orkut_c2: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset orkut --master local[2] --P 8 --rounds 16
+[00:35:58] FAIL  sp_orkut_c2 (see results/logs/sp_orkut_c2.log)
+[00:35:58] start part_orkut_hash8: python -m bd34 partition --dataset orkut --P 8 --partitioner hash
+[skip] part_lj_ldg4
+[skip] part_lj_ldg16
+---- restart2 Tue Dec 22 00:45:42 IST 2026
+[skip] dl_eu
+[skip] stats_eu
+[skip] dl_amazon
+[skip] stats_amazon
+[skip] dl_dblp
+[skip] stats_dblp
+[skip] dl_lj
+[skip] stats_lj
+[skip] dl_orkut
+[skip] stats_orkut
+[skip] part_eu_ldg8
+[skip] part_eu_hash8
+[skip] part_eu_ldg8h
+[skip] tri_eu
+[skip] trih_eu
+[skip] part_amazon_ldg8
+[skip] part_amazon_hash8
+[skip] part_amazon_ldg8h
+[skip] tri_amazon
+[skip] trih_amazon
+[skip] part_dblp_ldg8
+[skip] part_dblp_hash8
+[skip] part_dblp_ldg8h
+[skip] tri_dblp
+[skip] trih_dblp
+[skip] lf_eu
+[skip] lf_amazon
+[skip] lf_dblp
+[skip] loc_eu
+[skip] locx_eu
+[skip] loco_eu
+[skip] sp_eu
+[skip] loc_amazon
+[skip] locx_amazon
+[skip] loco_amazon
+[skip] sp_amazon
+[skip] loc_dblp
+[skip] locx_dblp
+[skip] loco_dblp
+[skip] sp_dblp
+[skip] rs_amazon_1
+[skip] rs_amazon_4
+[skip] rs_amazon_64
+[skip] rs_amazon_256
+[skip] rs_dblp_1
+[skip] rs_dblp_4
+[skip] rs_dblp_64
+[skip] rs_dblp_256
+[skip] part_lj_ldg8
+[skip] part_lj_hash8
+[skip] tri_lj
+[skip] trih_lj
+[skip] loc_lj
+[skip] loco_lj
+[00:45:42] start sp_lj_c4: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset lj --master local[4] --P 8 --rounds 16
+---- restart3 Tue Dec 22 01:04:49 IST 2026

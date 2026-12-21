@@ -370,12 +370,33 @@ class LocalEngine:
         pass
 
 
-def _spark_runner(name, bc, store_ref, cluster):
+def _load_state(val):
+    """State records are either the state dict itself (cluster mode) or the path of a
+    pickle written by the previous superstep on the shared local disk (local mode)."""
+    if isinstance(val, str):
+        import pickle
+        with open(val, "rb") as fh:
+            return pickle.load(fh)
+    return val
+
+
+def _store_state(state, state_dir, step, idx):
+    if state_dir is None:
+        return state
+    import pickle
+    fn = os.path.join(state_dir, f"s{step:06d}_p{idx:04d}.pkl")
+    with open(fn + ".tmp", "wb") as fh:
+        pickle.dump(state, fh, protocol=5)
+    os.replace(fn + ".tmp", fn)
+    return fn
+
+
+def _spark_runner(name, bc, store_ref, cluster, state_dir=None, step=0):
     def run(idx, it):
         state, inbox = None, []
         for _key, (tag, val) in it:
             if tag == "S":
-                state = val
+                state = _load_state(val)
             else:
                 inbox.append(val)
         if cluster:
@@ -400,7 +421,7 @@ def _spark_runner(name, bc, store_ref, cluster):
         if state is None:
             state = {"pid": idx}
         state, out, agg = STAGES[name](st, state, inbox, params)
-        yield ("S", idx, state)
+        yield ("S", idx, _store_state(state, state_dir, step, idx))
         for dest, payload in out.items():
             yield ("M", dest, payload)
         yield ("A", idx, agg)
@@ -412,11 +433,22 @@ class SparkEngine:
 
     name = "spark"
 
-    def __init__(self, spark, store_dir, P):
+    def __init__(self, spark, store_dir, P, state_mode: str = "auto"):
         from pyspark import StorageLevel  # noqa: F401
         self.spark, self.sc, self.P = spark, spark.sparkContext, P
         master = self.sc.master
         self.cluster = not master.startswith("local")
+        # "files": partition state lives in pickles on the (shared) local disk and the RDD
+        # carries only their paths - far less JVM<->Python socket traffic, which matters
+        # on a memory-starved laptop. "rdd": state travels inside the RDD (any cluster).
+        if state_mode == "auto":
+            state_mode = "rdd" if self.cluster else "files"
+        self.state_mode = state_mode
+        self.state_dir = None
+        if state_mode == "files":
+            root = self.sc.getConf().get("spark.local.dir", None) or "/tmp"
+            self.state_dir = os.path.join(root.split(",")[0], f"bd34-state-{self.sc.applicationId}")
+            os.makedirs(self.state_dir, exist_ok=True)
         if self.cluster:
             self.store_ref = Path(store_dir).name
             if not os.environ.get("BD34_SHARED_STORE"):
@@ -430,6 +462,7 @@ class SparkEngine:
         self._prev = []
         self._bcs = []
         self.stage_times = []
+        self._n = 0
 
     def stage(self, name, params):
         t0 = time.perf_counter()
@@ -442,7 +475,8 @@ class SparkEngine:
             params = dict(params, _fingerprint=self.fingerprint)
         bc = self.sc.broadcast(params)
         rdd = self.state if self.msgs is None else self.state.union(self.msgs)
-        out = rdd.mapPartitionsWithIndex(_spark_runner(name, bc, self.store_ref, self.cluster),
+        out = rdd.mapPartitionsWithIndex(_spark_runner(name, bc, self.store_ref, self.cluster,
+                                                       self.state_dir, self._n),
                                          preservesPartitioning=True)
         # persist() stops PySpark from pipelining the filters below into this stage's
         # function (which would recompute every previous superstep); localCheckpoint()
@@ -462,6 +496,16 @@ class SparkEngine:
         for b in self._bcs:
             b.unpersist(blocking=False)
         self._bcs = [bc]
+        # Old supersteps are unreachable after localCheckpoint, but Spark deletes their
+        # shuffle files only when the driver JVM garbage-collects them. Without this,
+        # hundreds of supersteps fill the local disk.
+        if self.state_dir is not None and self._n >= 2:  # keep the last two supersteps
+            import glob as _glob
+            for fn in _glob.glob(os.path.join(self.state_dir, f"s{self._n - 2:06d}_p*.pkl")):
+                os.remove(fn)
+        self._n += 1
+        if self._n % 8 == 0:
+            self.sc._jvm.System.gc()
         return aggs
 
     def shuffle_bytes(self):
@@ -470,6 +514,9 @@ class SparkEngine:
     def close(self):
         for old in self._prev:
             old.unpersist(blocking=False)
+        if self.state_dir is not None:
+            import shutil
+            shutil.rmtree(self.state_dir, ignore_errors=True)
 
 
 def spark_shuffle_bytes(sc) -> int:

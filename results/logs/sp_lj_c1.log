@@ -1,0 +1,38 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/Users/venkaatesanc/spark/python/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/12/22 00:12:43 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/22 00:12:43 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in standalone/kubernetes and LOCAL_DIRS in YARN).
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+26/12/22 00:13:12 WARN PythonRDD: RDD 5 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:13:16 WARN PythonRDD: RDD 15 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:13:20 WARN PythonRDD: RDD 25 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:13:24 WARN PythonRDD: RDD 35 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:13:28 WARN PythonRDD: RDD 45 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:13:34 WARN PythonRDD: RDD 55 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:13:37 WARN PythonRDD: RDD 65 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:13:41 WARN PythonRDD: RDD 75 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:13:45 WARN PythonRDD: RDD 85 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:13:48 WARN PythonRDD: RDD 95 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:13:52 WARN PythonRDD: RDD 105 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:13:55 WARN PythonRDD: RDD 115 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:13:58 WARN PythonRDD: RDD 125 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:14:02 WARN PythonRDD: RDD 135 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:14:06 WARN PythonRDD: RDD 145 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:14:10 WARN PythonRDD: RDD 155 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:14:13 WARN PythonRDD: RDD 165 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:14:17 WARN PythonRDD: RDD 175 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:14:21 WARN PythonRDD: RDD 185 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:14:24 WARN PythonRDD: RDD 195 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:14:28 WARN PythonRDD: RDD 205 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:14:31 WARN PythonRDD: RDD 215 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:14:35 WARN PythonRDD: RDD 225 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:14:38 WARN PythonRDD: RDD 235 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:14:41 WARN PythonRDD: RDD 245 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 00:14:43 WARN BlockManager: Putting block rdd_275_3 failed due to exception org.apache.spark.SparkException: Python worker exited unexpectedly (crashed). Consider setting 'spark.sql.execution.pyspark.udf.faulthandler.enabled' or'spark.python.worker.faulthandler.enabled' configuration to 'true' for the better Python traceback..
+26/12/22 00:14:43 WARN BlockManager: Block rdd_275_3 could not be removed as it was not found on disk or in memory
+26/12/22 00:14:44 ERROR Executor: Exception in task 3.0 in stage 55.0 (TID 443): Python worker exited unexpectedly (crashed). Consider setting 'spark.sql.execution.pyspark.udf.faulthandler.enabled' or'spark.python.worker.faulthandler.enabled' configuration to 'true' for the better Python traceback.

@@ -1,0 +1,81 @@
+Starting LazyFox
+Loading input graph from /Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/data/lazyfox/dblp/edges_dense.txt
+Writing output to /Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/data/lazyfox/dblp/q19817_t8
+WCC threshold set to 0.01
+Thread count set to 8
+Queues size set to 19817
+Dumping set to false
+loading input file
+finding max node id
+building the adj list
+building vectors from sets
+graph loaded
+running with 8 threads
+beginning initialisation
+counting neighbors
+calculating CC Per node
+ordering nodes
+computing CC Global
+CC Global: 0.632433
+initial clustering
+initial clustering produced 150478 communities
+initializing clustering maps
+finished the hashmap population
+global WCC
+initialization done
+cleaning broken communities
+starting the main loop
+0.01 is the threshold
+
+numberStays 215796
+numberLeaves 273
+numberCopies 93797
+numberTransfers 124
+relative change 0.761985
+epoch took 0.602183s
+
+numberStays 260716
+numberLeaves 15639
+numberCopies 35915
+numberTransfers 1269
+relative change 0.184102
+epoch took 1.0023s
+
+numberStays 288415
+numberLeaves 8232
+numberCopies 17297
+numberTransfers 396
+relative change 0.0706866
+epoch took 1.26521s
+
+numberStays 299720
+numberLeaves 4529
+numberCopies 9848
+numberTransfers 156
+relative change 0.0339094
+epoch took 1.27241s
+
+numberStays 305366
+numberLeaves 2709
+numberCopies 6062
+numberTransfers 82
+relative change 0.0189678
+epoch took 1.44577s
+
+numberStays 308647
+numberLeaves 1687
+numberCopies 3909
+numberTransfers 51
+relative change 0.0111433
+epoch took 1.37168s
+
+numberStays 310603
+numberLeaves 1147
+numberCopies 2727
+numberTransfers 34
+relative change 0.00713857
+epoch took 1.50242s
+dumping results...
+results dumped successfully
+finished computation at Tue Dec 22 00:15:07 2026
+elapsed time: 10.3649s

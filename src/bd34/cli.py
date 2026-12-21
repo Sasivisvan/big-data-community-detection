@@ -210,7 +210,7 @@ def cmd_run(a):
     log.pop("tri", None)
     log.update({"dataset": a.dataset, "n": n, "m": meta["m"], "tag": tag, "master": a.master if spark else None,
                 "total_secs": t_total, "wall_secs_incl_startup": time.perf_counter() - t0,
-                "stage_count": len(stage_times),
+                "stage_count": len(stage_times), "spark_state_mode": getattr(eng, "state_mode", None),
                 "stage_secs_total": float(sum(s for _, s in stage_times)), "machine": machine_info(),
                 "partition_metrics": json.loads((sdir / "partition_metrics.json").read_text())
                 if (sdir / "partition_metrics.json").exists() else None,
