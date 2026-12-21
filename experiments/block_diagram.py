@@ -53,20 +53,20 @@ def main():
         arrow(ax, x, Y + H / 2, x + 0.30, Y + H / 2)
 
     # ---------------- row B: BSP
-    ax.text(0.1, 6.2, "B. D-LazyFox supersteps on Spark executors (state RDD co-partitioned, only messages shuffled)",
+    ax.text(0.1, 6.05, "B. D-LazyFox supersteps on Spark executors (state RDD co-partitioned, only messages shuffled)",
             fontsize=10, weight="bold", color=ORANGE)
     Y2, H2 = 4.2, 1.6
     box(ax, 0.1, Y2, 2.35, H2, "T: triangles", "exact inside partition;\nghost-ghost pairs estimated\nfrom local closure rate\n-> CC and global order", ORANGE)
     box(ax, 2.75, Y2, 2.35, H2, "I: greedy init", "parallel LFMIS sweeps:\nseed = no higher-ranked\nseed neighbour\n(identical to LazyFox)", ORANGE)
-    box(ax, 5.40, Y2, 2.65, H2, "A: decide + apply", "batch = rank slice r of R\nscore joins / leaves in\nO(deg x) from sketches;\nsend moved boundary nodes", ORANGE)
+    box(ax, 5.40, Y2, 2.45, H2, "A: decide + apply", "batch = rank slice r of R\nscore joins / leaves in\nO(deg x) from sketches;\nsend moved boundary nodes", ORANGE)
     box(ax, 8.45, Y2, 2.45, H2, "B: recompute", "k(y,C) of owned nodes;\nsend changed boundary\nnodes; sketch partials\n(s, 2E, T-1, T0, T+1)", ORANGE)
     box(ax, 11.2, Y2, 1.7, H2, "Converged?", "relative gain\nin WCC-hat < 1 %\nor no moves", ORANGE)
     for x0, x1 in ((2.45, 2.75), (5.10, 5.40), (10.90, 11.2)):
         arrow(ax, x0, Y2 + H2 / 2, x1, Y2 + H2 / 2)
-    arrow(ax, 8.05, Y2 + H2 / 2, 8.45, Y2 + H2 / 2)
-    ax.text(8.25, Y2 + H2 / 2 + 0.28, "shuffle", fontsize=7, color=INK2, ha="center")
-    poly(ax, [(11.85, Y), (11.85, 6.05), (1.27, 6.05), (1.27, Y2 + H2)], color=BLUE,
-         label="every stage memory-maps its partition store", lpos=(4.6, 6.12))
+    arrow(ax, 7.85, Y2 + H2 / 2, 8.45, Y2 + H2 / 2)
+    ax.text(8.15, Y2 + H2 / 2 + 0.1, "shuffle", fontsize=7, color=INK2, ha="center")
+    poly(ax, [(11.85, Y), (11.85, 6.42), (1.27, 6.42), (1.27, Y2 + H2)], color=BLUE,
+         label="every stage memory-maps its partition store", lpos=(8.2, 6.46))
 
     # ---------------- row C: driver aggregator
     ax.text(0.1, 3.75, "C. Driver (Pregel-style aggregator) and output", fontsize=10, weight="bold", color=AQUA)

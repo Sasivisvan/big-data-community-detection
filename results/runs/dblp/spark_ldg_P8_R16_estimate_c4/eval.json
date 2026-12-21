@@ -1,7 +1,7 @@
 {
  "tag": "spark_ldg_P8_R16_estimate_c4",
  "dataset": "dblp",
- "total_secs": 206.0707812920009,
+ "total_secs": 171.14829087500402,
  "communities": 76416,
  "size_mean": 4.953674623115578,
  "size_median": 4.0,

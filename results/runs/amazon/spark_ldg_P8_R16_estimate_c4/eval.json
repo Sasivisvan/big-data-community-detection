@@ -1,7 +1,7 @@
 {
  "tag": "spark_ldg_P8_R16_estimate_c4",
  "dataset": "amazon",
- "total_secs": 255.7838449999981,
+ "total_secs": 142.23162387499906,
  "communities": 82125,
  "size_mean": 6.173442922374429,
  "size_median": 6.0,

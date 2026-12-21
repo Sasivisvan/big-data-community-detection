@@ -1,14 +1,14 @@
 WARNING: Using incubator modules: jdk.incubator.vector
 Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
-26/12/22 00:21:14 WARN Utils: Your hostname, Venkaatesans-MacBook-Air.local, resolves to a loopback address: 127.0.0.1; using 11.12.5.94 instead (on interface en0)
-26/12/22 00:21:14 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/12/22 01:10:28 WARN Utils: Your hostname, Venkaatesans-MacBook-Air.local, resolves to a loopback address: 127.0.0.1; using 11.12.5.94 instead (on interface en0)
+26/12/22 01:10:28 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
 Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
 Setting default log level to "WARN".
 To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
 /Users/venkaatesanc/spark/python/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
   require_minimum_pandas_version()
-26/12/22 00:21:15 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
-26/12/22 00:21:15 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in standalone/kubernetes and LOCAL_DIRS in YARN).
+26/12/22 01:10:29 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/22 01:10:29 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in standalone/kubernetes and LOCAL_DIRS in YARN).
 /Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
   @nb.njit(parallel=True, cache=True)
 /Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
@@ -17,365 +17,262 @@ To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLeve
   @nb.njit(parallel=True, cache=True)
 /Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
   @nb.njit(parallel=True, cache=True)
-26/12/22 00:21:34 WARN PythonRDD: RDD 5 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:35 WARN PythonRDD: RDD 15 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:35 WARN PythonRDD: RDD 25 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:36 WARN PythonRDD: RDD 35 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:36 WARN PythonRDD: RDD 45 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:37 WARN PythonRDD: RDD 55 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:38 WARN PythonRDD: RDD 65 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:38 WARN PythonRDD: RDD 75 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:39 WARN PythonRDD: RDD 85 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:39 WARN PythonRDD: RDD 95 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:40 WARN PythonRDD: RDD 105 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:40 WARN PythonRDD: RDD 115 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:41 WARN PythonRDD: RDD 125 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:42 WARN PythonRDD: RDD 135 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:21:42 WARN PythonRDD: RDD 145 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:08 ERROR ServerRuntime$Responder: An I/O error has occurred while writing a response message entity to the container output stream.
-org.glassfish.jersey.server.internal.process.MappableException: org.sparkproject.jetty.io.EofException: Broken pipe
-	at org.glassfish.jersey.server.internal.MappableExceptionWrapperInterceptor.aroundWriteTo(MappableExceptionWrapperInterceptor.java:67)
-	at org.glassfish.jersey.message.internal.WriterInterceptorExecutor.proceed(WriterInterceptorExecutor.java:139)
-	at org.glassfish.jersey.message.internal.MessageBodyFactory.writeTo(MessageBodyFactory.java:1116)
-	at org.glassfish.jersey.server.ServerRuntime$Responder.writeResponse(ServerRuntime.java:691)
-	at org.glassfish.jersey.server.ServerRuntime$Responder.processResponse(ServerRuntime.java:398)
-	at org.glassfish.jersey.server.ServerRuntime$Responder.process(ServerRuntime.java:388)
-	at org.glassfish.jersey.server.ServerRuntime$1.run(ServerRuntime.java:277)
-	at org.glassfish.jersey.internal.Errors$1.call(Errors.java:248)
-	at org.glassfish.jersey.internal.Errors$1.call(Errors.java:244)
-	at org.glassfish.jersey.internal.Errors.process(Errors.java:292)
-	at org.glassfish.jersey.internal.Errors.process(Errors.java:274)
-	at org.glassfish.jersey.internal.Errors.process(Errors.java:244)
-	at org.glassfish.jersey.process.internal.RequestScope.runInScope(RequestScope.java:266)
-	at org.glassfish.jersey.server.ServerRuntime.process(ServerRuntime.java:253)
-	at org.glassfish.jersey.server.ApplicationHandler.handle(ApplicationHandler.java:696)
-	at org.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:398)
-	at org.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:350)
-	at org.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:358)
-	at org.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:312)
-	at org.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:205)
-	at org.sparkproject.jetty.ee10.servlet.ServletHolder.handle(ServletHolder.java:754)
-	at org.sparkproject.jetty.ee10.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1622)
-	at org.apache.spark.ui.HttpSecurityFilter.doFilter(HttpSecurityFilter.scala:121)
-	at org.sparkproject.jetty.ee10.servlet.FilterHolder.doFilter(FilterHolder.java:205)
-	at org.sparkproject.jetty.ee10.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1594)
-	at org.sparkproject.jetty.ee10.servlet.ServletHandler$MappedServlet.handle(ServletHandler.java:1556)
-	at org.sparkproject.jetty.ee10.servlet.ServletChannel.dispatch(ServletChannel.java:871)
-	at org.sparkproject.jetty.ee10.servlet.ServletChannel.handle(ServletChannel.java:449)
-	at org.sparkproject.jetty.ee10.servlet.ServletHandler.handle(ServletHandler.java:469)
-	at org.sparkproject.jetty.server.handler.ContextHandler.handle(ContextHandler.java:1226)
-	at org.sparkproject.jetty.compression.server.CompressionHandler.handle(CompressionHandler.java:343)
-	at org.sparkproject.jetty.server.handler.ContextHandlerCollection.handle(ContextHandlerCollection.java:178)
-	at org.sparkproject.jetty.server.Server.handle(Server.java:197)
-	at org.sparkproject.jetty.server.internal.HttpChannelState$HandlerInvoker.run(HttpChannelState.java:788)
-	at org.sparkproject.jetty.server.internal.HttpConnection.onFillable(HttpConnection.java:420)
-	at org.sparkproject.jetty.server.internal.HttpConnection$FillableCallback.succeeded(HttpConnection.java:1809)
-	at org.sparkproject.jetty.io.FillInterest.fillable(FillInterest.java:105)
-	at org.sparkproject.jetty.io.SelectableChannelEndPoint$1.run(SelectableChannelEndPoint.java:54)
-	at org.sparkproject.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:1009)
-	at org.sparkproject.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1240)
-	at org.sparkproject.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1194)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-Caused by: org.sparkproject.jetty.io.EofException: Broken pipe
-	at org.sparkproject.jetty.io.SocketChannelEndPoint.flush(SocketChannelEndPoint.java:118)
-	at org.sparkproject.jetty.io.WriteFlusher.flush(WriteFlusher.java:465)
-	at org.sparkproject.jetty.io.WriteFlusher.write(WriteFlusher.java:309)
-	at org.sparkproject.jetty.io.WriteFlusher.write(WriteFlusher.java:288)
-	at org.sparkproject.jetty.io.AbstractEndPoint.write(AbstractEndPoint.java:350)
-	at org.sparkproject.jetty.server.internal.HttpConnection$SendCallback.process(HttpConnection.java:951)
-	at org.sparkproject.jetty.util.IteratingCallback.processing(IteratingCallback.java:377)
-	at org.sparkproject.jetty.util.IteratingCallback.iterate(IteratingCallback.java:354)
-	at org.sparkproject.jetty.server.internal.HttpConnection$HttpStreamOverHTTP1.send(HttpConnection.java:1568)
-	at org.sparkproject.jetty.server.HttpStream$Wrapper.send(HttpStream.java:202)
-	at org.sparkproject.jetty.server.internal.HttpChannelState$ChannelResponse.write(HttpChannelState.java:1416)
-	at org.sparkproject.jetty.server.Response$Wrapper.write(Response.java:841)
-	at org.sparkproject.jetty.server.handler.ContextResponse.write(ContextResponse.java:56)
-	at org.sparkproject.jetty.ee10.servlet.ServletContextResponse.write(ServletContextResponse.java:224)
-	at org.sparkproject.jetty.ee10.servlet.HttpOutput.channelWrite(HttpOutput.java:248)
-	at org.sparkproject.jetty.ee10.servlet.HttpOutput.channelWrite(HttpOutput.java:233)
-	at org.sparkproject.jetty.ee10.servlet.HttpOutput.flush(HttpOutput.java:759)
-	at org.glassfish.jersey.servlet.internal.ResponseWriter$NonCloseableOutputStreamWrapper.flush(ResponseWriter.java:307)
-	at org.glassfish.jersey.message.internal.CommittingOutputStream.flush(CommittingOutputStream.java:266)
-	at org.glassfish.jersey.message.internal.WriterInterceptorExecutor$UnCloseableOutputStream.flush(WriterInterceptorExecutor.java:281)
-	at com.fasterxml.jackson.core.json.UTF8JsonGenerator.flush(UTF8JsonGenerator.java:1205)
-	at com.fasterxml.jackson.databind.ObjectMapper.writeValue(ObjectMapper.java:3439)
-	at com.fasterxml.jackson.core.base.GeneratorBase.writeObject(GeneratorBase.java:422)
-	at org.apache.spark.status.api.v1.ExecutorMetricsJsonSerializer.$anonfun$serialize$1(api.scala:175)
-	at org.apache.spark.status.api.v1.ExecutorMetricsJsonSerializer.$anonfun$serialize$1$adapted(api.scala:171)
-	at scala.Option.foreach(Option.scala:437)
-	at org.apache.spark.status.api.v1.ExecutorMetricsJsonSerializer.serialize(api.scala:171)
-	at org.apache.spark.status.api.v1.ExecutorMetricsJsonSerializer.serialize(api.scala:162)
-	at com.fasterxml.jackson.databind.ser.BeanPropertyWriter.serializeAsField(BeanPropertyWriter.java:732)
-	at com.fasterxml.jackson.databind.ser.std.BeanSerializerBase.serializeFields(BeanSerializerBase.java:760)
-	at com.fasterxml.jackson.databind.ser.BeanSerializer.serialize(BeanSerializer.java:183)
-	at com.fasterxml.jackson.module.scala.ser.ScalaIterableSerializer.serializeContents(ScalaIterableSerializer.scala:62)
-	at com.fasterxml.jackson.module.scala.ser.IterableSerializer.serializeContents(IterableSerializerModule.scala:25)
-	at com.fasterxml.jackson.module.scala.ser.IterableSerializer.serializeContents$(IterableSerializerModule.scala:24)
-	at com.fasterxml.jackson.module.scala.ser.UnresolvedIterableSerializer.serializeContents(IterableSerializerModule.scala:53)
-	at com.fasterxml.jackson.module.scala.ser.UnresolvedIterableSerializer.serializeContents(IterableSerializerModule.scala:53)
-	at com.fasterxml.jackson.databind.ser.std.AsArraySerializerBase.serialize(AsArraySerializerBase.java:253)
-	at com.fasterxml.jackson.databind.ser.DefaultSerializerProvider._serialize(DefaultSerializerProvider.java:503)
-	at com.fasterxml.jackson.databind.ser.DefaultSerializerProvider.serializeValue(DefaultSerializerProvider.java:342)
-	at com.fasterxml.jackson.databind.ObjectMapper._writeValueAndClose(ObjectMapper.java:4938)
-	at com.fasterxml.jackson.databind.ObjectMapper.writeValue(ObjectMapper.java:4105)
-	at org.apache.spark.status.api.v1.JacksonMessageWriter.writeTo(JacksonMessageWriter.scala:70)
-	at org.glassfish.jersey.message.internal.WriterInterceptorExecutor$TerminalWriterInterceptor.invokeWriteTo(WriterInterceptorExecutor.java:242)
-	at org.glassfish.jersey.message.internal.WriterInterceptorExecutor$TerminalWriterInterceptor.aroundWriteTo(WriterInterceptorExecutor.java:227)
-	at org.glassfish.jersey.message.internal.WriterInterceptorExecutor.proceed(WriterInterceptorExecutor.java:139)
-	at org.glassfish.jersey.server.internal.JsonWithPaddingInterceptor.aroundWriteTo(JsonWithPaddingInterceptor.java:85)
-	at org.glassfish.jersey.message.internal.WriterInterceptorExecutor.proceed(WriterInterceptorExecutor.java:139)
-	at org.glassfish.jersey.server.internal.MappableExceptionWrapperInterceptor.aroundWriteTo(MappableExceptionWrapperInterceptor.java:61)
-	... 41 more
-Caused by: java.io.IOException: Broken pipe
-	at java.base/sun.nio.ch.FileDispatcherImpl.writev0(Native Method)
-	at java.base/sun.nio.ch.SocketDispatcher.writev(SocketDispatcher.java:66)
-	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:217)
-	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:153)
-	at java.base/sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:563)
-	at java.base/java.nio.channels.SocketChannel.write(SocketChannel.java:642)
-	at org.sparkproject.jetty.io.SocketChannelEndPoint.flush(SocketChannelEndPoint.java:112)
-	... 88 more
-26/12/22 00:22:22 WARN PythonRDD: RDD 155 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:23 WARN PythonRDD: RDD 165 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:24 WARN PythonRDD: RDD 175 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:25 WARN PythonRDD: RDD 185 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:26 WARN PythonRDD: RDD 195 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:27 WARN PythonRDD: RDD 205 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:28 WARN PythonRDD: RDD 215 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:29 WARN PythonRDD: RDD 225 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:29 WARN PythonRDD: RDD 235 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:30 WARN PythonRDD: RDD 245 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:31 WARN PythonRDD: RDD 255 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:32 WARN PythonRDD: RDD 265 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:32 WARN PythonRDD: RDD 275 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:33 WARN PythonRDD: RDD 285 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:34 WARN PythonRDD: RDD 295 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:35 WARN PythonRDD: RDD 305 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:36 WARN PythonRDD: RDD 315 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:37 WARN PythonRDD: RDD 325 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:37 WARN PythonRDD: RDD 335 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:38 WARN PythonRDD: RDD 345 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:39 WARN PythonRDD: RDD 355 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:40 WARN PythonRDD: RDD 365 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:41 WARN PythonRDD: RDD 375 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:42 WARN PythonRDD: RDD 385 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:43 WARN PythonRDD: RDD 395 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:44 WARN PythonRDD: RDD 405 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:45 WARN PythonRDD: RDD 415 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:45 WARN PythonRDD: RDD 425 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:47 WARN PythonRDD: RDD 435 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:48 WARN PythonRDD: RDD 445 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:49 WARN PythonRDD: RDD 455 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:49 WARN PythonRDD: RDD 465 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:50 WARN PythonRDD: RDD 475 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:51 WARN PythonRDD: RDD 485 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:52 WARN PythonRDD: RDD 495 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:53 WARN PythonRDD: RDD 505 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:54 WARN PythonRDD: RDD 515 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:55 WARN PythonRDD: RDD 525 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:55 WARN PythonRDD: RDD 535 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:56 WARN PythonRDD: RDD 545 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:57 WARN PythonRDD: RDD 555 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:58 WARN PythonRDD: RDD 565 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:59 WARN PythonRDD: RDD 575 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:22:59 WARN PythonRDD: RDD 585 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:00 WARN PythonRDD: RDD 595 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:01 WARN PythonRDD: RDD 605 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:02 WARN PythonRDD: RDD 615 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:02 WARN PythonRDD: RDD 625 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:03 WARN PythonRDD: RDD 635 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:04 WARN PythonRDD: RDD 645 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:05 WARN PythonRDD: RDD 655 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:06 WARN PythonRDD: RDD 665 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:06 WARN PythonRDD: RDD 675 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:07 WARN PythonRDD: RDD 685 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:08 WARN PythonRDD: RDD 695 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:09 WARN PythonRDD: RDD 705 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:10 WARN PythonRDD: RDD 715 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:10 WARN PythonRDD: RDD 725 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:11 WARN PythonRDD: RDD 735 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:12 WARN PythonRDD: RDD 745 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:13 WARN PythonRDD: RDD 755 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:14 WARN PythonRDD: RDD 765 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:14 WARN PythonRDD: RDD 775 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:15 WARN PythonRDD: RDD 785 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:16 WARN PythonRDD: RDD 795 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:17 WARN PythonRDD: RDD 805 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:18 WARN PythonRDD: RDD 815 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:19 WARN PythonRDD: RDD 825 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:20 WARN PythonRDD: RDD 835 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:21 WARN PythonRDD: RDD 845 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:22 WARN PythonRDD: RDD 855 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:23 WARN PythonRDD: RDD 865 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:24 WARN PythonRDD: RDD 875 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:25 WARN PythonRDD: RDD 885 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:26 WARN PythonRDD: RDD 895 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:27 WARN PythonRDD: RDD 905 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:28 WARN PythonRDD: RDD 915 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:29 WARN PythonRDD: RDD 925 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:30 WARN PythonRDD: RDD 935 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:31 WARN PythonRDD: RDD 945 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:32 WARN PythonRDD: RDD 955 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:33 WARN PythonRDD: RDD 965 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:34 WARN PythonRDD: RDD 975 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:35 WARN PythonRDD: RDD 985 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:35 WARN PythonRDD: RDD 995 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:37 WARN PythonRDD: RDD 1005 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:38 WARN PythonRDD: RDD 1015 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:38 WARN PythonRDD: RDD 1025 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:39 WARN PythonRDD: RDD 1035 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:40 WARN PythonRDD: RDD 1045 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:41 WARN PythonRDD: RDD 1055 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:42 WARN PythonRDD: RDD 1065 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:43 WARN PythonRDD: RDD 1075 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:44 WARN PythonRDD: RDD 1085 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:45 WARN PythonRDD: RDD 1095 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:45 WARN PythonRDD: RDD 1105 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:46 WARN PythonRDD: RDD 1115 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:47 WARN PythonRDD: RDD 1125 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:48 WARN PythonRDD: RDD 1135 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:49 WARN PythonRDD: RDD 1145 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:50 WARN PythonRDD: RDD 1155 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:50 WARN PythonRDD: RDD 1165 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:51 WARN PythonRDD: RDD 1175 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:52 WARN PythonRDD: RDD 1185 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:53 WARN PythonRDD: RDD 1195 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:54 WARN PythonRDD: RDD 1205 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:55 WARN PythonRDD: RDD 1215 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:56 WARN PythonRDD: RDD 1225 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:56 WARN PythonRDD: RDD 1235 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:57 WARN PythonRDD: RDD 1245 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:58 WARN PythonRDD: RDD 1255 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:59 WARN PythonRDD: RDD 1265 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:23:59 WARN PythonRDD: RDD 1275 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:00 WARN PythonRDD: RDD 1285 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:01 WARN PythonRDD: RDD 1295 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:02 WARN PythonRDD: RDD 1305 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:03 WARN PythonRDD: RDD 1315 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:03 WARN PythonRDD: RDD 1325 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:04 WARN PythonRDD: RDD 1335 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:05 WARN PythonRDD: RDD 1345 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:06 WARN PythonRDD: RDD 1355 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:07 WARN PythonRDD: RDD 1365 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:07 WARN PythonRDD: RDD 1375 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:08 WARN PythonRDD: RDD 1385 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:09 WARN PythonRDD: RDD 1395 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:10 WARN PythonRDD: RDD 1405 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:11 WARN PythonRDD: RDD 1415 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:12 WARN PythonRDD: RDD 1425 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:13 WARN PythonRDD: RDD 1435 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:13 WARN PythonRDD: RDD 1445 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:14 WARN PythonRDD: RDD 1455 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:15 WARN PythonRDD: RDD 1465 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:16 WARN PythonRDD: RDD 1475 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:17 WARN PythonRDD: RDD 1485 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:18 WARN PythonRDD: RDD 1495 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:18 WARN PythonRDD: RDD 1505 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:19 WARN PythonRDD: RDD 1515 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:20 WARN PythonRDD: RDD 1525 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:21 WARN PythonRDD: RDD 1535 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:22 WARN PythonRDD: RDD 1545 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:24 WARN PythonRDD: RDD 1555 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:24 WARN PythonRDD: RDD 1565 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:25 WARN PythonRDD: RDD 1575 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:26 WARN PythonRDD: RDD 1585 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:27 WARN PythonRDD: RDD 1595 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:28 WARN PythonRDD: RDD 1605 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:29 WARN PythonRDD: RDD 1615 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:29 WARN PythonRDD: RDD 1625 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:30 WARN PythonRDD: RDD 1635 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:31 WARN PythonRDD: RDD 1645 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:32 WARN PythonRDD: RDD 1655 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:33 WARN PythonRDD: RDD 1665 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:35 WARN PythonRDD: RDD 1675 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:35 WARN PythonRDD: RDD 1685 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:36 WARN PythonRDD: RDD 1695 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:37 WARN PythonRDD: RDD 1705 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:38 WARN PythonRDD: RDD 1715 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:39 WARN PythonRDD: RDD 1725 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:39 WARN PythonRDD: RDD 1735 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:40 WARN PythonRDD: RDD 1745 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:41 WARN PythonRDD: RDD 1755 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:42 WARN PythonRDD: RDD 1765 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:43 WARN PythonRDD: RDD 1775 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:43 WARN PythonRDD: RDD 1785 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:44 WARN PythonRDD: RDD 1795 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:45 WARN PythonRDD: RDD 1805 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:46 WARN PythonRDD: RDD 1815 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:47 WARN PythonRDD: RDD 1825 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:48 WARN PythonRDD: RDD 1835 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:48 WARN PythonRDD: RDD 1845 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:49 WARN PythonRDD: RDD 1855 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:50 WARN PythonRDD: RDD 1865 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:51 WARN PythonRDD: RDD 1875 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:52 WARN PythonRDD: RDD 1885 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:53 WARN PythonRDD: RDD 1895 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:54 WARN PythonRDD: RDD 1905 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:54 WARN PythonRDD: RDD 1915 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:55 WARN PythonRDD: RDD 1925 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:56 WARN PythonRDD: RDD 1935 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:57 WARN PythonRDD: RDD 1945 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:58 WARN PythonRDD: RDD 1955 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:59 WARN PythonRDD: RDD 1965 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:24:59 WARN PythonRDD: RDD 1975 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:01 WARN PythonRDD: RDD 1985 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:02 WARN PythonRDD: RDD 1995 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:03 WARN PythonRDD: RDD 2005 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:04 WARN PythonRDD: RDD 2015 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:05 WARN PythonRDD: RDD 2025 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:05 WARN PythonRDD: RDD 2035 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:06 WARN PythonRDD: RDD 2045 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:07 WARN PythonRDD: RDD 2055 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:08 WARN PythonRDD: RDD 2065 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:08 WARN PythonRDD: RDD 2075 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:09 WARN PythonRDD: RDD 2085 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:10 WARN PythonRDD: RDD 2095 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:10 WARN PythonRDD: RDD 2105 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:11 WARN PythonRDD: RDD 2115 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:12 WARN PythonRDD: RDD 2125 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:13 WARN PythonRDD: RDD 2135 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:13 WARN PythonRDD: RDD 2145 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:14 WARN PythonRDD: RDD 2155 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:15 WARN PythonRDD: RDD 2165 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:16 WARN PythonRDD: RDD 2175 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:16 WARN PythonRDD: RDD 2185 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:17 WARN PythonRDD: RDD 2195 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:18 WARN PythonRDD: RDD 2205 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:19 WARN PythonRDD: RDD 2215 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:20 WARN PythonRDD: RDD 2225 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:21 WARN PythonRDD: RDD 2235 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:22 WARN PythonRDD: RDD 2245 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:23 WARN PythonRDD: RDD 2255 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:23 WARN PythonRDD: RDD 2265 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:24 WARN PythonRDD: RDD 2275 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:25 WARN PythonRDD: RDD 2285 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:25 WARN PythonRDD: RDD 2295 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:26 WARN PythonRDD: RDD 2305 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:27 WARN PythonRDD: RDD 2315 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:27 WARN PythonRDD: RDD 2325 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:28 WARN PythonRDD: RDD 2335 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:29 WARN PythonRDD: RDD 2345 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:30 WARN PythonRDD: RDD 2355 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:30 WARN PythonRDD: RDD 2365 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:31 WARN PythonRDD: RDD 2375 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:32 WARN PythonRDD: RDD 2385 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:33 WARN PythonRDD: RDD 2395 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:34 WARN PythonRDD: RDD 2405 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:34 WARN PythonRDD: RDD 2415 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-26/12/22 00:25:34 WARN PythonRDD: RDD 2425 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
-[triangles] 3.9s  cc=0.3874
-[init] 50.3s  sweeps=15 communities=164935 WCC^=123178.29
-[iter 0] 28.1s WCC^=235198.76 rel=0.9094 moves=168507 (copy 164287 transfer 1590 leave 2630) msgs=9.1MB comms=82125
-[iter 1] 25.7s WCC^=297588.30 rel=0.2653 moves=106373 (copy 76694 transfer 5132 leave 24547) msgs=7.2MB comms=82125
-[iter 2] 30.2s WCC^=326598.60 rel=0.0975 moves=61745 (copy 39853 transfer 2111 leave 19781) msgs=5.1MB comms=82125
-[iter 3] 26.4s WCC^=341194.89 rel=0.0447 moves=36672 (copy 23062 transfer 922 leave 12688) msgs=3.5MB comms=82125
-[iter 4] 28.3s WCC^=348656.59 rel=0.0219 moves=22210 (copy 13740 transfer 462 leave 8008) msgs=2.4MB comms=82125
-[iter 5] 27.3s WCC^=352684.52 rel=0.0116 moves=13745 (copy 8267 transfer 255 leave 5223) msgs=1.7MB comms=82125
-[iter 6] 24.5s WCC^=354997.04 rel=0.0066 moves=9126 (copy 5430 transfer 181 leave 3515) msgs=1.2MB comms=82125
+26/12/22 01:10:39 WARN PythonRDD: RDD 5 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:40 WARN PythonRDD: RDD 15 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:41 WARN PythonRDD: RDD 25 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:41 WARN PythonRDD: RDD 35 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:41 WARN PythonRDD: RDD 45 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:42 WARN PythonRDD: RDD 55 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:42 WARN PythonRDD: RDD 65 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:43 WARN PythonRDD: RDD 75 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:43 WARN PythonRDD: RDD 85 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:44 WARN PythonRDD: RDD 95 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:44 WARN PythonRDD: RDD 105 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:45 WARN PythonRDD: RDD 115 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:45 WARN PythonRDD: RDD 125 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:46 WARN PythonRDD: RDD 135 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:46 WARN PythonRDD: RDD 145 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:47 WARN PythonRDD: RDD 155 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:48 WARN PythonRDD: RDD 165 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:49 WARN PythonRDD: RDD 175 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:49 WARN PythonRDD: RDD 185 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:50 WARN PythonRDD: RDD 195 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:51 WARN PythonRDD: RDD 205 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:51 WARN PythonRDD: RDD 215 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:52 WARN PythonRDD: RDD 225 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:53 WARN PythonRDD: RDD 235 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:53 WARN PythonRDD: RDD 245 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:54 WARN PythonRDD: RDD 255 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:55 WARN PythonRDD: RDD 265 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:55 WARN PythonRDD: RDD 275 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:56 WARN PythonRDD: RDD 285 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:56 WARN PythonRDD: RDD 295 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:57 WARN PythonRDD: RDD 305 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:58 WARN PythonRDD: RDD 315 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:58 WARN PythonRDD: RDD 325 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:59 WARN PythonRDD: RDD 335 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:10:59 WARN PythonRDD: RDD 345 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:00 WARN PythonRDD: RDD 355 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:01 WARN PythonRDD: RDD 365 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:01 WARN PythonRDD: RDD 375 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:02 WARN PythonRDD: RDD 385 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:03 WARN PythonRDD: RDD 395 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:03 WARN PythonRDD: RDD 405 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:04 WARN PythonRDD: RDD 415 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:04 WARN PythonRDD: RDD 425 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:05 WARN PythonRDD: RDD 435 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:05 WARN PythonRDD: RDD 445 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:06 WARN PythonRDD: RDD 455 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:07 WARN PythonRDD: RDD 465 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:07 WARN PythonRDD: RDD 475 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:08 WARN PythonRDD: RDD 485 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:08 WARN PythonRDD: RDD 495 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:09 WARN PythonRDD: RDD 505 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:09 WARN PythonRDD: RDD 515 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:10 WARN PythonRDD: RDD 525 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:11 WARN PythonRDD: RDD 535 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:11 WARN PythonRDD: RDD 545 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:12 WARN PythonRDD: RDD 555 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:12 WARN PythonRDD: RDD 565 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:13 WARN PythonRDD: RDD 575 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:13 WARN PythonRDD: RDD 585 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:14 WARN PythonRDD: RDD 595 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:14 WARN PythonRDD: RDD 605 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:15 WARN PythonRDD: RDD 615 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:16 WARN PythonRDD: RDD 625 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:16 WARN PythonRDD: RDD 635 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:17 WARN PythonRDD: RDD 645 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:17 WARN PythonRDD: RDD 655 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:18 WARN PythonRDD: RDD 665 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:19 WARN PythonRDD: RDD 675 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:19 WARN PythonRDD: RDD 685 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:20 WARN PythonRDD: RDD 695 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:20 WARN PythonRDD: RDD 705 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:21 WARN PythonRDD: RDD 715 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:21 WARN PythonRDD: RDD 725 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:22 WARN PythonRDD: RDD 735 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:22 WARN PythonRDD: RDD 745 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:23 WARN PythonRDD: RDD 755 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:23 WARN PythonRDD: RDD 765 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:24 WARN PythonRDD: RDD 775 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:24 WARN PythonRDD: RDD 785 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:25 WARN PythonRDD: RDD 795 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:25 WARN PythonRDD: RDD 805 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:26 WARN PythonRDD: RDD 815 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:26 WARN PythonRDD: RDD 825 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:26 WARN PythonRDD: RDD 835 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:27 WARN PythonRDD: RDD 845 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:27 WARN PythonRDD: RDD 855 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:28 WARN PythonRDD: RDD 865 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:28 WARN PythonRDD: RDD 875 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:29 WARN PythonRDD: RDD 885 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:29 WARN PythonRDD: RDD 895 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:30 WARN PythonRDD: RDD 905 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:30 WARN PythonRDD: RDD 915 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:31 WARN PythonRDD: RDD 925 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:31 WARN PythonRDD: RDD 935 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:32 WARN PythonRDD: RDD 945 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:32 WARN PythonRDD: RDD 955 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:33 WARN PythonRDD: RDD 965 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:33 WARN PythonRDD: RDD 975 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:34 WARN PythonRDD: RDD 985 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:34 WARN PythonRDD: RDD 995 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:35 WARN PythonRDD: RDD 1005 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:35 WARN PythonRDD: RDD 1015 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:36 WARN PythonRDD: RDD 1025 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:36 WARN PythonRDD: RDD 1035 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:37 WARN PythonRDD: RDD 1045 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:37 WARN PythonRDD: RDD 1055 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:38 WARN PythonRDD: RDD 1065 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:38 WARN PythonRDD: RDD 1075 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:39 WARN PythonRDD: RDD 1085 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:40 WARN PythonRDD: RDD 1095 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:40 WARN PythonRDD: RDD 1105 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:41 WARN PythonRDD: RDD 1115 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:41 WARN PythonRDD: RDD 1125 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:42 WARN PythonRDD: RDD 1135 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:42 WARN PythonRDD: RDD 1145 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:43 WARN PythonRDD: RDD 1155 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:44 WARN PythonRDD: RDD 1165 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:44 WARN PythonRDD: RDD 1175 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:45 WARN PythonRDD: RDD 1185 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:45 WARN PythonRDD: RDD 1195 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:46 WARN PythonRDD: RDD 1205 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:46 WARN PythonRDD: RDD 1215 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:47 WARN PythonRDD: RDD 1225 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:47 WARN PythonRDD: RDD 1235 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:48 WARN PythonRDD: RDD 1245 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:48 WARN PythonRDD: RDD 1255 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:49 WARN PythonRDD: RDD 1265 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:50 WARN PythonRDD: RDD 1275 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:50 WARN PythonRDD: RDD 1285 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:51 WARN PythonRDD: RDD 1295 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:51 WARN PythonRDD: RDD 1305 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:52 WARN PythonRDD: RDD 1315 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:52 WARN PythonRDD: RDD 1325 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:53 WARN PythonRDD: RDD 1335 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:53 WARN PythonRDD: RDD 1345 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:54 WARN PythonRDD: RDD 1355 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:54 WARN PythonRDD: RDD 1365 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:55 WARN PythonRDD: RDD 1375 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:55 WARN PythonRDD: RDD 1385 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:56 WARN PythonRDD: RDD 1395 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:57 WARN PythonRDD: RDD 1405 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:57 WARN PythonRDD: RDD 1415 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:58 WARN PythonRDD: RDD 1425 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:58 WARN PythonRDD: RDD 1435 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:59 WARN PythonRDD: RDD 1445 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:11:59 WARN PythonRDD: RDD 1455 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:00 WARN PythonRDD: RDD 1465 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:01 WARN PythonRDD: RDD 1475 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:01 WARN PythonRDD: RDD 1485 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:02 WARN PythonRDD: RDD 1495 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:03 WARN PythonRDD: RDD 1505 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:03 WARN PythonRDD: RDD 1515 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:04 WARN PythonRDD: RDD 1525 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:04 WARN PythonRDD: RDD 1535 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:05 WARN PythonRDD: RDD 1545 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:05 WARN PythonRDD: RDD 1555 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:06 WARN PythonRDD: RDD 1565 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:07 WARN PythonRDD: RDD 1575 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:07 WARN PythonRDD: RDD 1585 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:08 WARN PythonRDD: RDD 1595 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:08 WARN PythonRDD: RDD 1605 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:09 WARN PythonRDD: RDD 1615 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:09 WARN PythonRDD: RDD 1625 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:10 WARN PythonRDD: RDD 1635 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:10 WARN PythonRDD: RDD 1645 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:10 WARN PythonRDD: RDD 1655 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:11 WARN PythonRDD: RDD 1665 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:11 WARN PythonRDD: RDD 1675 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:12 WARN PythonRDD: RDD 1685 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:13 WARN PythonRDD: RDD 1695 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:13 WARN PythonRDD: RDD 1705 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:14 WARN PythonRDD: RDD 1715 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:14 WARN PythonRDD: RDD 1725 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:15 WARN PythonRDD: RDD 1735 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:15 WARN PythonRDD: RDD 1745 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:16 WARN PythonRDD: RDD 1755 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:16 WARN PythonRDD: RDD 1765 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:17 WARN PythonRDD: RDD 1775 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:18 WARN PythonRDD: RDD 1785 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:18 WARN PythonRDD: RDD 1795 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:19 WARN PythonRDD: RDD 1805 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:19 WARN PythonRDD: RDD 1815 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:20 WARN PythonRDD: RDD 1825 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:20 WARN PythonRDD: RDD 1835 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:21 WARN PythonRDD: RDD 1845 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:22 WARN PythonRDD: RDD 1855 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:22 WARN PythonRDD: RDD 1865 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:23 WARN PythonRDD: RDD 1875 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:23 WARN PythonRDD: RDD 1885 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:24 WARN PythonRDD: RDD 1895 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:25 WARN PythonRDD: RDD 1905 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:25 WARN PythonRDD: RDD 1915 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:26 WARN PythonRDD: RDD 1925 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:26 WARN PythonRDD: RDD 1935 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:27 WARN PythonRDD: RDD 1945 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:28 WARN PythonRDD: RDD 1955 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:28 WARN PythonRDD: RDD 1965 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:29 WARN PythonRDD: RDD 1975 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:30 WARN PythonRDD: RDD 1985 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:30 WARN PythonRDD: RDD 1995 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:30 WARN PythonRDD: RDD 2005 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:31 WARN PythonRDD: RDD 2015 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:32 WARN PythonRDD: RDD 2025 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:32 WARN PythonRDD: RDD 2035 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:32 WARN PythonRDD: RDD 2045 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:33 WARN PythonRDD: RDD 2055 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:33 WARN PythonRDD: RDD 2065 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:34 WARN PythonRDD: RDD 2075 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:34 WARN PythonRDD: RDD 2085 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:35 WARN PythonRDD: RDD 2095 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:35 WARN PythonRDD: RDD 2105 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:36 WARN PythonRDD: RDD 2115 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:36 WARN PythonRDD: RDD 2125 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:37 WARN PythonRDD: RDD 2135 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:37 WARN PythonRDD: RDD 2145 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:38 WARN PythonRDD: RDD 2155 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:38 WARN PythonRDD: RDD 2165 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:39 WARN PythonRDD: RDD 2175 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:39 WARN PythonRDD: RDD 2185 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:40 WARN PythonRDD: RDD 2195 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:40 WARN PythonRDD: RDD 2205 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:41 WARN PythonRDD: RDD 2215 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:42 WARN PythonRDD: RDD 2225 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:42 WARN PythonRDD: RDD 2235 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:43 WARN PythonRDD: RDD 2245 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:44 WARN PythonRDD: RDD 2255 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:44 WARN PythonRDD: RDD 2265 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:45 WARN PythonRDD: RDD 2275 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:45 WARN PythonRDD: RDD 2285 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:46 WARN PythonRDD: RDD 2295 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:47 WARN PythonRDD: RDD 2305 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:48 WARN PythonRDD: RDD 2315 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:48 WARN PythonRDD: RDD 2325 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:49 WARN PythonRDD: RDD 2335 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:50 WARN PythonRDD: RDD 2345 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:50 WARN PythonRDD: RDD 2355 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:51 WARN PythonRDD: RDD 2365 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:52 WARN PythonRDD: RDD 2375 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:52 WARN PythonRDD: RDD 2385 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:53 WARN PythonRDD: RDD 2395 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:54 WARN PythonRDD: RDD 2405 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:55 WARN PythonRDD: RDD 2415 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 01:12:55 WARN PythonRDD: RDD 2425 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+[triangles] 4.0s  cc=0.3874
+[init] 9.5s  sweeps=15 communities=164935 WCC^=123178.29
+[iter 0] 20.2s WCC^=235198.76 rel=0.9094 moves=168507 (copy 164287 transfer 1590 leave 2630) msgs=9.1MB comms=82125
+[iter 1] 17.3s WCC^=297588.30 rel=0.2653 moves=106373 (copy 76694 transfer 5132 leave 24547) msgs=7.2MB comms=82125
+[iter 2] 16.1s WCC^=326598.60 rel=0.0975 moves=61745 (copy 39853 transfer 2111 leave 19781) msgs=5.1MB comms=82125
+[iter 3] 17.5s WCC^=341194.89 rel=0.0447 moves=36672 (copy 23062 transfer 922 leave 12688) msgs=3.5MB comms=82125
+[iter 4] 17.7s WCC^=348656.59 rel=0.0219 moves=22210 (copy 13740 transfer 462 leave 8008) msgs=2.4MB comms=82125
+[iter 5] 17.8s WCC^=352684.52 rel=0.0116 moves=13745 (copy 8267 transfer 255 leave 5223) msgs=1.7MB comms=82125
+[iter 6] 19.3s WCC^=354997.04 rel=0.0066 moves=9126 (copy 5430 transfer 181 leave 3515) msgs=1.2MB comms=82125
 {
  "tag": "spark_ldg_P8_R16_estimate_c4",
  "dataset": "amazon",
- "total_secs": 255.7838449999981,
+ "total_secs": 142.23162387499906,
  "communities": 82125,
  "size_mean": 6.173442922374429,
  "size_median": 6.0,

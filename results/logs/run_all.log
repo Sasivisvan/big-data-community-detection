@@ -261,3 +261,62 @@
 [skip] loco_lj
 [00:45:42] start sp_lj_c4: python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset lj --master local[4] --P 8 --rounds 16
 ---- restart3 Tue Dec 22 01:04:49 IST 2026
+[skip] dl_eu
+[skip] stats_eu
+[skip] dl_amazon
+[skip] stats_amazon
+[skip] dl_dblp
+[skip] stats_dblp
+[skip] dl_lj
+[skip] stats_lj
+[skip] dl_orkut
+[skip] stats_orkut
+[skip] part_eu_ldg8
+[skip] part_eu_hash8
+[skip] part_eu_ldg8h
+[skip] tri_eu
+[skip] trih_eu
+[skip] part_amazon_ldg8
+[skip] part_amazon_hash8
+[skip] part_amazon_ldg8h
+[skip] tri_amazon
+[skip] trih_amazon
+[skip] part_dblp_ldg8
+[skip] part_dblp_hash8
+[skip] part_dblp_ldg8h
+[skip] tri_dblp
+[skip] trih_dblp
+[skip] lf_eu
+[skip] lf_amazon
+[skip] lf_dblp
+[skip] loc_eu
+[skip] locx_eu
+[skip] loco_eu
+[01:04:49] start sp_eu (attempt 1): python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset eu --master local[4] --P 8 --rounds 16
+[01:10:27] ok    sp_eu (338s)
+[skip] loc_amazon
+[skip] locx_amazon
+[skip] loco_amazon
+[01:10:27] start sp_amazon (attempt 1): python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset amazon --master local[4] --P 8 --rounds 16
+[01:12:58] ok    sp_amazon (151s)
+[skip] loc_dblp
+[skip] locx_dblp
+[skip] loco_dblp
+[01:12:58] start sp_dblp (attempt 1): python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset dblp --master local[4] --P 8 --rounds 16
+[01:15:57] ok    sp_dblp (179s)
+[skip] rs_amazon_1
+[skip] rs_amazon_4
+[skip] rs_amazon_64
+[skip] rs_amazon_256
+[skip] rs_dblp_1
+[skip] rs_dblp_4
+[skip] rs_dblp_64
+[skip] rs_dblp_256
+[skip] part_lj_ldg8
+[skip] part_lj_hash8
+[skip] tri_lj
+[skip] trih_lj
+[skip] loc_lj
+[skip] loco_lj
+[01:15:57] start sp_lj_c4 (attempt 1): python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset lj --master local[4] --P 8 --rounds 16
+[01:26:09] FAIL  sp_lj_c4 (attempt 1, see results/logs/sp_lj_c4.log)

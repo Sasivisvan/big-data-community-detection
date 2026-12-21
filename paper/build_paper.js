@@ -194,6 +194,11 @@ function methodology() {
         "After R rounds, communities with fewer than two members are removed and the iteration stops when the relative gain " +
         "of Ŵ is below the LazyFox threshold of 1 % or no node moved.",
     ]),
+    P("The partition state can travel in two ways with identical results. In *rdd* mode (used on a cluster) the state " +
+      "dictionary itself is the RDD record. In *files* mode (used when all executors share one disk, as in Spark local mode) " +
+      "each task pickles its new state to the local disk and the RDD carries only the file name, which removes hundreds of " +
+      "megabytes of JVM-Python socket traffic per superstep on LiveJournal and Orkut; the two most recent supersteps are kept " +
+      "so failed tasks can be retried."),
     P("Every decision depends only on the snapshot, so the result is independent of P and of the partitioner; with exact " +
       "triangle counts it equals the single-machine result bit for bit, which our test-suite checks. Per round the " +
       "communication is proportional to the number of moved or changed boundary nodes, not to |E|."),
@@ -221,7 +226,8 @@ function setup() {
     H2("7.3 Parameters, baselines and metrics"),
     ...bullets([
       "**D-LazyFox:** P = 8 partitions, LDG partitioner, R = 16 rounds per iteration (queue size n/16), partition-aware triangle " +
-        "estimate, WCC-hat threshold 0.01 (LazyFox default), Spark `local[4]` unless stated; 1 numba thread per Spark task.",
+        "estimate, WCC-hat threshold 0.01 (LazyFox default), Spark `local[4]` unless stated (files state mode, up to 4 task " +
+        "attempts); 1 numba thread per Spark task.",
       "**LazyFox C++** [4]: official implementation, same processed graph, queue size n/16 and 8 threads (queue size 1, i.e. " +
         "FOX, on Eu-core), threshold 0.01.",
       "**Quality:** overlapping NMI of McDaid et al. [22] (max normalisation, as in the `onmi` tool used by LazyFox) and the " +
@@ -262,10 +268,13 @@ function references() {
 }
 
 async function main() {
-  const children = [...front(), ...introduction(), ...survey(), ...comparison(), ...gapAndProblem(), ...methodology(),
-    ...setup(), ...results(), ...limitations(), ...conclusion(), ...references()];
+  const parts = { front, introduction, survey, comparison, gapAndProblem, methodology, setup, results, limitations,
+    conclusion, references };
+  // PREVIEW=survey,results renders only those parts (used to inspect pages with Quick Look)
+  const pick = process.env.PREVIEW ? process.env.PREVIEW.split(",") : Object.keys(parts);
+  const children = pick.flatMap((k) => parts[k]());
   const doc = L.documentFor(children, "D-LazyFox: Distributed Overlapping Community Detection with Apache Spark");
-  const out = path.join(__dirname, "BD34_Paper_Final.docx");
+  const out = process.env.PREVIEW_OUT || path.join(__dirname, "BD34_Paper_Final.docx");
   const n = await L.save(doc, out);
   console.log(`wrote ${out} (${(n / 1e6).toFixed(2)} MB)`);
 }
