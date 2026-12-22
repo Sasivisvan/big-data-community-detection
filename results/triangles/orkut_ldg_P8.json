@@ -1,0 +1,19 @@
+{
+ "dataset": "orkut",
+ "P": 8,
+ "partitioner": "ldg",
+ "triangles_exact": 627584181.0,
+ "triangles_estimated": 680398816.9743838,
+ "total_rel_error": 0.08415546085025338,
+ "node_median_rel_error": 0.12045454545454548,
+ "node_mean_abs_cc_error": 0.02803773060441017,
+ "nodes_exact_fraction": 0.06688069844140213,
+ "spearman_cc": 0.920096687486328,
+ "spearman_order": 0.9254884398765713,
+ "ghost_pair_fraction": 0.5507839146563979,
+ "cut_fraction": 0.6276764765358404,
+ "halo_bytes_exact_mode": 4781992824,
+ "store_bytes": 1201337548,
+ "secs_exact_single_machine": 14.696136624996143,
+ "secs_estimate_partitions_sequential": 24.176418624992948
+}

@@ -1,0 +1,19 @@
+{
+ "P": 8,
+ "edges": 117185083,
+ "cut_edges": 73554320,
+ "cut_fraction": 0.6276764765358404,
+ "node_balance": 1.5951694434490362,
+ "edge_balance": 1.0500005704650992,
+ "ghosts_total": 15843181,
+ "replication_factor": 6.156545235530967,
+ "boundary_nodes": 3017615,
+ "halo_ghost_ghost_entries": 1195498206,
+ "halo_bytes_int32": 4781992824,
+ "csr_secs": 8.028778500003682,
+ "partition_secs": 1.8215093749968219,
+ "store_secs": 12.742426541000896,
+ "store_bytes": 1201337548,
+ "dataset": "orkut",
+ "partitioner": "ldg"
+}

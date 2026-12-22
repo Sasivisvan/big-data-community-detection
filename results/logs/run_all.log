@@ -321,3 +321,9 @@
 [01:15:57] start sp_lj_c4 (attempt 1): python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset lj --master local[4] --P 8 --rounds 16
 [01:26:09] FAIL  sp_lj_c4 (attempt 1, see results/logs/sp_lj_c4.log)
 [01:27:09] start sp_lj_c4 (attempt 2): python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset lj --master local[4] --P 8 --rounds 16
+[09:56:41] FAIL  sp_lj_c4 (attempt 2, see results/logs/sp_lj_c4.log)
+[09:57:41] start part_orkut_ldg8 (attempt 1): python -m bd34 partition --dataset orkut --P 8 --partitioner ldg
+[09:58:05] ok    part_orkut_ldg8 (24s)
+[09:58:05] start tri_orkut (attempt 1): python experiments/triangle_accuracy.py --dataset orkut --P 8 --partitioner ldg
+[09:58:55] ok    tri_orkut (50s)
+[09:58:55] start sp_orkut_c4 (attempt 1): python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset orkut --master local[4] --P 8 --rounds 16

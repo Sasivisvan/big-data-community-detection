@@ -1,0 +1,1662 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/22 09:58:57 WARN Utils: Your hostname, Venkaatesans-MacBook-Air.local, resolves to a loopback address: 127.0.0.1; using 11.12.22.41 instead (on interface en0)
+26/12/22 09:58:57 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/Users/venkaatesanc/spark/python/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/12/22 09:58:58 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/22 09:58:58 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in standalone/kubernetes and LOCAL_DIRS in YARN).
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+/Users/venkaatesanc/sasi/sem6/big_data/Project/big-data-community-detection/src/bd34/kernels.py:65: NumbaWarning: Cannot cache compiled function "local_triangles" as it uses dynamic globals (such as ctypes pointers and large global arrays)
+  @nb.njit(parallel=True, cache=True)
+26/12/22 09:59:39 WARN PythonRDD: RDD 5 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 09:59:42 WARN PythonRDD: RDD 15 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 09:59:45 WARN PythonRDD: RDD 25 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 09:59:47 WARN PythonRDD: RDD 35 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 09:59:50 WARN PythonRDD: RDD 45 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 09:59:52 WARN PythonRDD: RDD 55 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 09:59:55 WARN PythonRDD: RDD 65 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 09:59:58 WARN PythonRDD: RDD 75 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:00 WARN PythonRDD: RDD 85 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:03 WARN PythonRDD: RDD 95 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:05 WARN PythonRDD: RDD 105 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:07 WARN PythonRDD: RDD 115 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:10 WARN PythonRDD: RDD 125 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:12 WARN PythonRDD: RDD 135 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:14 WARN PythonRDD: RDD 145 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:18 WARN PythonRDD: RDD 155 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:21 WARN PythonRDD: RDD 165 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:38 WARN PythonRDD: RDD 175 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:41 WARN PythonRDD: RDD 185 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:44 WARN PythonRDD: RDD 195 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:46 WARN PythonRDD: RDD 205 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:49 WARN PythonRDD: RDD 215 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:51 WARN PythonRDD: RDD 225 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:54 WARN PythonRDD: RDD 235 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:56 WARN PythonRDD: RDD 245 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:00:59 WARN PythonRDD: RDD 255 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:01 WARN PythonRDD: RDD 265 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:04 WARN PythonRDD: RDD 275 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:07 WARN PythonRDD: RDD 285 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:09 WARN PythonRDD: RDD 295 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:12 WARN PythonRDD: RDD 305 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:15 WARN PythonRDD: RDD 315 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:17 WARN PythonRDD: RDD 325 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:21 WARN PythonRDD: RDD 335 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:24 WARN PythonRDD: RDD 345 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:27 WARN PythonRDD: RDD 355 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:30 WARN PythonRDD: RDD 365 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:33 WARN PythonRDD: RDD 375 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:36 WARN PythonRDD: RDD 385 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:40 WARN PythonRDD: RDD 395 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:43 WARN PythonRDD: RDD 405 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:45 WARN PythonRDD: RDD 415 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:48 WARN PythonRDD: RDD 425 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:51 WARN PythonRDD: RDD 435 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:55 WARN PythonRDD: RDD 445 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:01:57 WARN PythonRDD: RDD 455 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:00 WARN PythonRDD: RDD 465 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:03 WARN PythonRDD: RDD 475 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:06 WARN PythonRDD: RDD 485 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:08 WARN PythonRDD: RDD 495 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:11 WARN PythonRDD: RDD 505 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:14 WARN PythonRDD: RDD 515 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:17 WARN PythonRDD: RDD 525 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:20 WARN PythonRDD: RDD 535 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:24 WARN PythonRDD: RDD 545 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:27 WARN PythonRDD: RDD 555 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:30 WARN PythonRDD: RDD 565 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:33 WARN PythonRDD: RDD 575 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:38 WARN PythonRDD: RDD 585 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:41 WARN PythonRDD: RDD 595 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:45 WARN PythonRDD: RDD 605 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:48 WARN PythonRDD: RDD 615 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:51 WARN PythonRDD: RDD 625 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:55 WARN PythonRDD: RDD 635 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:02:59 WARN PythonRDD: RDD 645 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:02 WARN PythonRDD: RDD 655 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:05 WARN PythonRDD: RDD 665 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:07 WARN PythonRDD: RDD 675 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:10 WARN PythonRDD: RDD 685 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:13 WARN PythonRDD: RDD 695 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:16 WARN PythonRDD: RDD 705 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:18 WARN PythonRDD: RDD 715 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:21 WARN PythonRDD: RDD 725 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:24 WARN PythonRDD: RDD 735 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:26 WARN PythonRDD: RDD 745 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:29 WARN PythonRDD: RDD 755 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:32 WARN PythonRDD: RDD 765 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:34 WARN PythonRDD: RDD 775 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:37 WARN PythonRDD: RDD 785 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:39 WARN PythonRDD: RDD 795 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:42 WARN PythonRDD: RDD 805 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:44 WARN PythonRDD: RDD 815 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:47 WARN PythonRDD: RDD 825 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:49 WARN PythonRDD: RDD 835 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:52 WARN PythonRDD: RDD 845 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:54 WARN PythonRDD: RDD 855 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:57 WARN PythonRDD: RDD 865 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:03:59 WARN PythonRDD: RDD 875 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:02 WARN PythonRDD: RDD 885 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:05 WARN PythonRDD: RDD 895 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:07 WARN PythonRDD: RDD 905 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:11 WARN PythonRDD: RDD 915 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:14 WARN PythonRDD: RDD 925 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:17 WARN PythonRDD: RDD 935 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:20 WARN PythonRDD: RDD 945 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:23 WARN PythonRDD: RDD 955 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:25 WARN PythonRDD: RDD 965 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:28 WARN PythonRDD: RDD 975 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:30 WARN PythonRDD: RDD 985 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:33 WARN PythonRDD: RDD 995 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:35 WARN PythonRDD: RDD 1005 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:39 WARN PythonRDD: RDD 1015 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:41 WARN PythonRDD: RDD 1025 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:44 WARN PythonRDD: RDD 1035 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:47 WARN PythonRDD: RDD 1045 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:49 WARN PythonRDD: RDD 1055 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:52 WARN PythonRDD: RDD 1065 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:55 WARN PythonRDD: RDD 1075 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:04:57 WARN PythonRDD: RDD 1085 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:00 WARN PythonRDD: RDD 1095 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:02 WARN PythonRDD: RDD 1105 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:04 WARN PythonRDD: RDD 1115 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:06 WARN PythonRDD: RDD 1125 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:09 WARN PythonRDD: RDD 1135 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:11 WARN PythonRDD: RDD 1145 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:13 WARN PythonRDD: RDD 1155 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:15 WARN PythonRDD: RDD 1165 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:18 WARN PythonRDD: RDD 1175 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:20 WARN PythonRDD: RDD 1185 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:22 WARN PythonRDD: RDD 1195 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:25 WARN PythonRDD: RDD 1205 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:27 WARN PythonRDD: RDD 1215 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:29 WARN PythonRDD: RDD 1225 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:31 WARN PythonRDD: RDD 1235 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:33 WARN PythonRDD: RDD 1245 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:35 WARN PythonRDD: RDD 1255 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:37 WARN PythonRDD: RDD 1265 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:39 WARN PythonRDD: RDD 1275 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:41 WARN PythonRDD: RDD 1285 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:43 WARN PythonRDD: RDD 1295 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:45 WARN PythonRDD: RDD 1305 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:47 WARN PythonRDD: RDD 1315 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:50 WARN PythonRDD: RDD 1325 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:53 WARN PythonRDD: RDD 1335 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:55 WARN PythonRDD: RDD 1345 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:05:58 WARN PythonRDD: RDD 1355 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:00 WARN PythonRDD: RDD 1365 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:02 WARN PythonRDD: RDD 1375 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:05 WARN PythonRDD: RDD 1385 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:07 WARN PythonRDD: RDD 1395 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:11 WARN PythonRDD: RDD 1405 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:14 WARN PythonRDD: RDD 1415 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:16 WARN PythonRDD: RDD 1425 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:18 WARN PythonRDD: RDD 1435 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:21 WARN PythonRDD: RDD 1445 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:23 WARN PythonRDD: RDD 1455 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:25 WARN PythonRDD: RDD 1465 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:28 WARN PythonRDD: RDD 1475 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:30 WARN PythonRDD: RDD 1485 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:32 WARN PythonRDD: RDD 1495 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:35 WARN PythonRDD: RDD 1505 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:37 WARN PythonRDD: RDD 1515 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:40 WARN PythonRDD: RDD 1525 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:42 WARN PythonRDD: RDD 1535 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:44 WARN PythonRDD: RDD 1545 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:47 WARN PythonRDD: RDD 1555 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:48 WARN PythonRDD: RDD 1565 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:50 WARN PythonRDD: RDD 1575 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:52 WARN PythonRDD: RDD 1585 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:54 WARN PythonRDD: RDD 1595 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:57 WARN PythonRDD: RDD 1605 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:06:59 WARN PythonRDD: RDD 1615 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:02 WARN PythonRDD: RDD 1625 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:04 WARN PythonRDD: RDD 1635 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:07 WARN PythonRDD: RDD 1645 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:09 WARN PythonRDD: RDD 1655 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:12 WARN PythonRDD: RDD 1665 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:14 WARN PythonRDD: RDD 1675 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:18 WARN PythonRDD: RDD 1685 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:21 WARN PythonRDD: RDD 1695 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:23 WARN PythonRDD: RDD 1705 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:25 WARN PythonRDD: RDD 1715 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:27 WARN PythonRDD: RDD 1725 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:30 WARN PythonRDD: RDD 1735 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:33 WARN PythonRDD: RDD 1745 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:36 WARN PythonRDD: RDD 1755 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:38 WARN PythonRDD: RDD 1765 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:40 WARN PythonRDD: RDD 1775 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:42 WARN PythonRDD: RDD 1785 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:45 WARN PythonRDD: RDD 1795 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:47 WARN PythonRDD: RDD 1805 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:50 WARN PythonRDD: RDD 1815 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:53 WARN PythonRDD: RDD 1825 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:55 WARN PythonRDD: RDD 1835 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:07:57 WARN PythonRDD: RDD 1845 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:00 WARN PythonRDD: RDD 1855 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:03 WARN PythonRDD: RDD 1865 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:05 WARN PythonRDD: RDD 1875 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:08 WARN PythonRDD: RDD 1885 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:10 WARN PythonRDD: RDD 1895 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:13 WARN PythonRDD: RDD 1905 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:15 WARN PythonRDD: RDD 1915 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:18 WARN PythonRDD: RDD 1925 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:20 WARN PythonRDD: RDD 1935 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:23 WARN PythonRDD: RDD 1945 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:25 WARN PythonRDD: RDD 1955 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:28 WARN PythonRDD: RDD 1965 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:31 WARN PythonRDD: RDD 1975 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:33 WARN PythonRDD: RDD 1985 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:36 WARN PythonRDD: RDD 1995 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:39 WARN PythonRDD: RDD 2005 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:41 WARN PythonRDD: RDD 2015 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:45 WARN PythonRDD: RDD 2025 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:08:48 WARN PythonRDD: RDD 2035 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:24:47 WARN PythonRDD: RDD 2045 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:24:51 WARN PythonRDD: RDD 2055 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:24:53 WARN HeartbeatReceiver: Removing executor driver with no recent heartbeats: 980162 ms exceeds timeout 600000 ms
+26/12/22 10:24:53 WARN SparkContext: Killing executors is not supported by current scheduler.
+26/12/22 10:24:53 WARN PythonRDD: RDD 2065 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:24:56 WARN PythonRDD: RDD 2075 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:24:59 WARN PythonRDD: RDD 2085 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:02 WARN PythonRDD: RDD 2095 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:04 WARN PythonRDD: RDD 2105 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:07 WARN PythonRDD: RDD 2115 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:10 WARN PythonRDD: RDD 2125 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:13 WARN PythonRDD: RDD 2135 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:16 WARN PythonRDD: RDD 2145 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:19 WARN PythonRDD: RDD 2155 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:21 WARN PythonRDD: RDD 2165 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:24 WARN PythonRDD: RDD 2175 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:27 WARN PythonRDD: RDD 2185 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:27 ERROR Inbox: Ignoring error
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:25:27 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+	at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:85)
+	at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:841)
+	at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1568)
+	at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:484)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1963)
+	at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	... 3 more
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:25:30 WARN PythonRDD: RDD 2195 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:32 WARN PythonRDD: RDD 2205 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:36 WARN PythonRDD: RDD 2215 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:38 WARN PythonRDD: RDD 2225 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:41 WARN PythonRDD: RDD 2235 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:43 WARN PythonRDD: RDD 2245 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:46 WARN PythonRDD: RDD 2255 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:49 WARN PythonRDD: RDD 2265 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:51 WARN PythonRDD: RDD 2275 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:54 WARN PythonRDD: RDD 2285 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:56 WARN PythonRDD: RDD 2295 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:25:59 WARN PythonRDD: RDD 2305 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:01 WARN PythonRDD: RDD 2315 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:04 WARN PythonRDD: RDD 2325 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:07 WARN PythonRDD: RDD 2335 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:09 WARN PythonRDD: RDD 2345 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:12 WARN PythonRDD: RDD 2355 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:15 WARN PythonRDD: RDD 2365 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:19 WARN PythonRDD: RDD 2375 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:22 WARN PythonRDD: RDD 2385 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:24 WARN PythonRDD: RDD 2395 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:26 WARN PythonRDD: RDD 2405 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:27 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+	at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:85)
+	at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:841)
+	at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1568)
+	at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:484)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1963)
+	at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	... 3 more
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.dispatchOrAddCallbacks(Promise.scala:322)
+	at scala.concurrent.impl.Promise$DefaultPromise.flatMap(Promise.scala:176)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.asyncSetupEndpointRefByURI(NettyRpcEnv.scala:153)
+	... 17 more
+26/12/22 10:26:27 ERROR Inbox: Ignoring error
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.dispatchOrAddCallbacks(Promise.scala:322)
+	at scala.concurrent.impl.Promise$DefaultPromise.flatMap(Promise.scala:176)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.asyncSetupEndpointRefByURI(NettyRpcEnv.scala:153)
+	... 17 more
+26/12/22 10:26:28 WARN PythonRDD: RDD 2415 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:31 WARN PythonRDD: RDD 2425 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:34 WARN PythonRDD: RDD 2435 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:36 WARN PythonRDD: RDD 2445 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:39 WARN PythonRDD: RDD 2455 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:41 WARN PythonRDD: RDD 2465 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:44 WARN PythonRDD: RDD 2475 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:46 WARN PythonRDD: RDD 2485 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:48 WARN PythonRDD: RDD 2495 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:51 WARN PythonRDD: RDD 2505 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:53 WARN PythonRDD: RDD 2515 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:56 WARN PythonRDD: RDD 2525 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:26:59 WARN PythonRDD: RDD 2535 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:27:01 WARN PythonRDD: RDD 2545 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:27:04 WARN PythonRDD: RDD 2555 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:33:54 WARN PythonRDD: RDD 2565 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:33:58 WARN PythonRDD: RDD 2575 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:03 WARN PythonRDD: RDD 2585 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:07 WARN PythonRDD: RDD 2595 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:10 WARN PythonRDD: RDD 2605 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:12 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+	at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:85)
+	at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:841)
+	at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1568)
+	at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:484)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1963)
+	at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	... 3 more
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:34:12 ERROR Inbox: Ignoring error
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:34:13 WARN PythonRDD: RDD 2615 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:16 WARN PythonRDD: RDD 2625 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:19 WARN PythonRDD: RDD 2635 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:21 WARN PythonRDD: RDD 2645 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:24 WARN PythonRDD: RDD 2655 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:27 WARN PythonRDD: RDD 2665 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:30 WARN PythonRDD: RDD 2675 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:32 WARN PythonRDD: RDD 2685 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:38 WARN PythonRDD: RDD 2695 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:40 WARN PythonRDD: RDD 2705 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:43 WARN PythonRDD: RDD 2715 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:46 WARN PythonRDD: RDD 2725 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:48 WARN PythonRDD: RDD 2735 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:51 WARN PythonRDD: RDD 2745 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:53 WARN PythonRDD: RDD 2755 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:56 WARN PythonRDD: RDD 2765 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:34:59 WARN PythonRDD: RDD 2775 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:01 WARN PythonRDD: RDD 2785 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:04 WARN PythonRDD: RDD 2795 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:07 WARN PythonRDD: RDD 2805 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:09 WARN PythonRDD: RDD 2815 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:12 WARN PythonRDD: RDD 2825 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:12 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+	at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:85)
+	at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:841)
+	at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1568)
+	at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:484)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1963)
+	at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	... 3 more
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:35:12 ERROR Inbox: Ignoring error
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:35:15 WARN PythonRDD: RDD 2835 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:18 WARN PythonRDD: RDD 2845 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:20 WARN PythonRDD: RDD 2855 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:23 WARN PythonRDD: RDD 2865 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:26 WARN PythonRDD: RDD 2875 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:28 WARN PythonRDD: RDD 2885 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:31 WARN PythonRDD: RDD 2895 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:33 WARN PythonRDD: RDD 2905 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:35 WARN PythonRDD: RDD 2915 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:38 WARN PythonRDD: RDD 2925 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:40 WARN PythonRDD: RDD 2935 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:43 WARN PythonRDD: RDD 2945 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:45 WARN PythonRDD: RDD 2955 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:48 WARN PythonRDD: RDD 2965 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:50 WARN PythonRDD: RDD 2975 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:53 WARN PythonRDD: RDD 2985 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:55 WARN PythonRDD: RDD 2995 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:35:58 WARN PythonRDD: RDD 3005 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:00 WARN PythonRDD: RDD 3015 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:03 WARN PythonRDD: RDD 3025 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:05 WARN PythonRDD: RDD 3035 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:08 WARN PythonRDD: RDD 3045 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:10 WARN PythonRDD: RDD 3055 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:12 ERROR Inbox: Ignoring error
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:36:12 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+	at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:85)
+	at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:841)
+	at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1568)
+	at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:484)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1963)
+	at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	... 3 more
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:36:13 WARN PythonRDD: RDD 3065 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:15 WARN PythonRDD: RDD 3075 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:18 WARN PythonRDD: RDD 3085 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:20 WARN PythonRDD: RDD 3095 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:23 WARN PythonRDD: RDD 3105 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:25 WARN PythonRDD: RDD 3115 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:27 WARN PythonRDD: RDD 3125 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:33 WARN PythonRDD: RDD 3135 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:35 WARN PythonRDD: RDD 3145 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:38 WARN PythonRDD: RDD 3155 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:40 WARN PythonRDD: RDD 3165 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:43 WARN PythonRDD: RDD 3175 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:45 WARN PythonRDD: RDD 3185 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:48 WARN PythonRDD: RDD 3195 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:51 WARN PythonRDD: RDD 3205 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:54 WARN PythonRDD: RDD 3215 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:57 WARN PythonRDD: RDD 3225 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:36:59 WARN PythonRDD: RDD 3235 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:02 WARN PythonRDD: RDD 3245 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:04 WARN PythonRDD: RDD 3255 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:07 WARN PythonRDD: RDD 3265 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:10 WARN PythonRDD: RDD 3275 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:12 ERROR Inbox: Ignoring error
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:37:12 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+	at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:85)
+	at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:841)
+	at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1568)
+	at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:484)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1963)
+	at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	... 3 more
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:37:13 WARN PythonRDD: RDD 3285 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:16 WARN PythonRDD: RDD 3295 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:18 WARN PythonRDD: RDD 3305 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:21 WARN PythonRDD: RDD 3315 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:23 WARN PythonRDD: RDD 3325 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:26 WARN PythonRDD: RDD 3335 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:29 WARN PythonRDD: RDD 3345 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:33 WARN PythonRDD: RDD 3355 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:36 WARN PythonRDD: RDD 3365 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:39 WARN PythonRDD: RDD 3375 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:42 WARN PythonRDD: RDD 3385 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:45 WARN PythonRDD: RDD 3395 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:48 WARN PythonRDD: RDD 3405 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:51 WARN PythonRDD: RDD 3415 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:54 WARN PythonRDD: RDD 3425 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:37:57 WARN PythonRDD: RDD 3435 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:00 WARN PythonRDD: RDD 3445 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:01 WARN PythonRDD: RDD 3455 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:05 WARN PythonRDD: RDD 3465 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:07 WARN PythonRDD: RDD 3475 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:10 WARN PythonRDD: RDD 3485 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:12 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+	at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:85)
+	at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:841)
+	at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1568)
+	at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:484)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1963)
+	at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	... 3 more
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:38:12 ERROR Inbox: Ignoring error
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:38:12 WARN PythonRDD: RDD 3495 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:15 WARN PythonRDD: RDD 3505 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:17 WARN PythonRDD: RDD 3515 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:18 WARN PythonRDD: RDD 3525 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:20 WARN PythonRDD: RDD 3535 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:22 WARN PythonRDD: RDD 3545 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:24 WARN PythonRDD: RDD 3555 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:26 WARN PythonRDD: RDD 3565 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:28 WARN PythonRDD: RDD 3575 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:30 WARN PythonRDD: RDD 3585 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:32 WARN PythonRDD: RDD 3595 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:33 WARN PythonRDD: RDD 3605 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:35 WARN PythonRDD: RDD 3615 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:37 WARN PythonRDD: RDD 3625 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:39 WARN PythonRDD: RDD 3635 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:41 WARN PythonRDD: RDD 3645 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:42 WARN PythonRDD: RDD 3655 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:45 WARN PythonRDD: RDD 3665 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:47 WARN PythonRDD: RDD 3675 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:50 WARN PythonRDD: RDD 3685 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:53 WARN PythonRDD: RDD 3695 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:55 WARN PythonRDD: RDD 3705 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:38:59 WARN PythonRDD: RDD 3715 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:03 WARN PythonRDD: RDD 3725 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:08 WARN PythonRDD: RDD 3735 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:10 WARN PythonRDD: RDD 3745 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:12 ERROR Inbox: Ignoring error
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.dispatchOrAddCallbacks(Promise.scala:322)
+	at scala.concurrent.impl.Promise$DefaultPromise.flatMap(Promise.scala:176)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.asyncSetupEndpointRefByURI(NettyRpcEnv.scala:153)
+	... 17 more
+26/12/22 10:39:12 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+	at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:85)
+	at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:841)
+	at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1568)
+	at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:484)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1963)
+	at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	... 3 more
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.dispatchOrAddCallbacks(Promise.scala:322)
+	at scala.concurrent.impl.Promise$DefaultPromise.flatMap(Promise.scala:176)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.asyncSetupEndpointRefByURI(NettyRpcEnv.scala:153)
+	... 17 more
+26/12/22 10:39:13 WARN PythonRDD: RDD 3755 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:16 WARN PythonRDD: RDD 3765 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:18 WARN PythonRDD: RDD 3775 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:21 WARN PythonRDD: RDD 3785 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:23 WARN PythonRDD: RDD 3795 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:26 WARN PythonRDD: RDD 3805 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:29 WARN PythonRDD: RDD 3815 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:31 WARN PythonRDD: RDD 3825 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:34 WARN PythonRDD: RDD 3835 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:36 WARN PythonRDD: RDD 3845 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:39 WARN PythonRDD: RDD 3855 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:41 WARN PythonRDD: RDD 3865 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:44 WARN PythonRDD: RDD 3875 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:46 WARN PythonRDD: RDD 3885 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:49 WARN PythonRDD: RDD 3895 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:51 WARN PythonRDD: RDD 3905 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:54 WARN PythonRDD: RDD 3915 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:56 WARN PythonRDD: RDD 3925 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:39:58 WARN PythonRDD: RDD 3935 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:40:00 WARN PythonRDD: RDD 3945 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:40:02 WARN PythonRDD: RDD 3955 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:40:04 WARN PythonRDD: RDD 3965 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:40:09 WARN PythonRDD: RDD 3975 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:40:12 WARN PythonRDD: RDD 3985 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:40:12 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+	at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:85)
+	at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:841)
+	at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1568)
+	at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:484)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1963)
+	at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	... 3 more
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:40:12 ERROR Inbox: Ignoring error
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:70)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:44)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:359)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+	at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+	at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:34)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:143)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:142)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:740)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:739)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:779)
+	at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:152)
+	at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:104)
+	at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:216)
+	at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:101)
+	at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:76)
+	at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:42)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@11.12.22.41:57356
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:151)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:147)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5(NettyRpcEnv.scala:242)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$5$adapted(NettyRpcEnv.scala:241)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:57)
+	at scala.concurrent.Promise.complete$(Promise.scala:56)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:104)
+	at scala.concurrent.Promise.success(Promise.scala:91)
+	at scala.concurrent.Promise.success$(Promise.scala:91)
+	at scala.concurrent.impl.Promise$DefaultPromise.success(Promise.scala:104)
+	at org.apache.spark.rpc.netty.LocalNettyRpcCallContext.send(NettyRpcCallContext.scala:50)
+	at org.apache.spark.rpc.netty.NettyRpcCallContext.reply(NettyRpcCallContext.scala:32)
+	at org.apache.spark.rpc.netty.RpcEndpointVerifier$$anonfun$receiveAndReply$1.applyOrElse(RpcEndpointVerifier.scala:31)
+	... 8 more
+26/12/22 10:40:15 WARN PythonRDD: RDD 3995 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting
+26/12/22 10:40:18 WARN PythonRDD: RDD 4005 was locally checkpointed, its lineage has been truncated and cannot be recomputed after unpersisting

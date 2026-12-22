@@ -32,12 +32,16 @@ def get_spark(master: str = "local[*]", app: str = "bd34", driver_memory: str = 
         # local mode does not retry failed tasks by default; transient socket errors
         # (ENOBUFS under memory pressure on macOS) should not kill an hour-long run
         master = f"local[{m.group(1)},4]"
-    b = (SparkSession.builder.master(master).appName(app)
+    b = SparkSession.builder
+    if m:  # bind to loopback: a Wi-Fi change or sleep (new IP) must not orphan the executors
+        b = b.config("spark.driver.host", "127.0.0.1").config("spark.driver.bindAddress", "127.0.0.1")
+    b = (b.master(master).appName(app)
          .config("spark.driver.memory", driver_memory)
          .config("spark.executor.memory", executor_memory)
          .config("spark.ui.showConsoleProgress", "false")
          .config("spark.python.worker.reuse", "true")
          .config("spark.sql.shuffle.partitions", "64")
+
          .config("spark.rdd.compress", "true")
          .config("spark.cleaner.periodicGC.interval", "2min")
          .config("spark.cleaner.referenceTracking.cleanCheckpoints", "true")
