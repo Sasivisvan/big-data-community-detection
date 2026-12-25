@@ -10,6 +10,8 @@ data/
 derby.log
 metastore_db/
 results/logs/*.ok
+results/machines/**/*.ok
+results/machines/**/.lock/
 results/raw/
 spark-tmp/
 spark-warehouse/

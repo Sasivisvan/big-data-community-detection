@@ -61,7 +61,7 @@ cd big-data-community-detection
 export SPARK_HOME=~/spark
 scripts/setup_env.sh                 # .venv (Python 3.12) + package + pyspark from SPARK_HOME
 source .venv/bin/activate
-pytest -q                            # 6 tests, ~20 s
+pytest -q                            # under a minute
 
 # data: small graphs, LiveJournal, Orkut (the ~3 GB dataset)
 python -m bd34 download --dataset dblp
@@ -82,9 +82,12 @@ Each `run` writes `results/runs/<dataset>/<tag>/log.json` (per-iteration WCC, mo
 message bytes, Spark shuffle bytes, stage times) and `eval.json` (ONMI, F1,
 agreement with LazyFox, cover statistics).
 
+**The large runs that are still open** (LiveJournal and Orkut on Spark, scaling) have their own
+script and guide: [`docs/BIG_RUNS.md`](docs/BIG_RUNS.md).
+
 To reproduce everything in the paper: `experiments/run_all.sh` (several hours on an
 8 GB M1; LiveJournal and Orkut dominate), then `python experiments/make_figures.py`
-and `python paper/build_paper.py`.
+`(cd paper && npm ci)`, `node paper/build_paper.js` and `node paper/build_review.js`.
 
 ---
 
@@ -204,8 +207,9 @@ protocol: detected communities are restricted to nodes covered by the ground tru
 * the parser
 * triangle counts against networkx
 * ONMI/F1 sanity
-* that D-LazyFox on 2 hash partitions and on 3 LDG partitions returns *exactly* the
+* that D-LazyFox on 2, 3, 4 and 8 partitions (hash and LDG) returns *exactly* the
   single-partition cover
+* that the Spark engine returns *exactly* the cover of the in-process engine
 * that the sketch-based WCC equals LazyFox's brute-force formula
 
 ## 6. Team / course

@@ -327,3 +327,12 @@
 [09:58:05] start tri_orkut (attempt 1): python experiments/triangle_accuracy.py --dataset orkut --P 8 --partitioner ldg
 [09:58:55] ok    tri_orkut (50s)
 [09:58:55] start sp_orkut_c4 (attempt 1): python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset orkut --master local[4] --P 8 --rounds 16
+[10:57:55] stopped by user
+[skip] part_lj_ldg8
+[skip] part_lj_hash8
+[skip] tri_lj
+[skip] trih_lj
+[skip] loc_lj
+[skip] loco_lj
+[21:30:04] start sp_lj_c4 (attempt 1): python -m bd34 run --engine spark --driver-memory 3g --executor-memory 3g --dataset lj --master local[4] --P 8 --rounds 16
+[21:35:59] sp_lj_c4 stopped by user (during init)

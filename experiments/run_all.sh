@@ -7,6 +7,9 @@ cd "$(dirname "$0")/.."
 source .venv/bin/activate
 mkdir -p results/logs
 LOG=results/logs/run_all.log
+export PYTHONUNBUFFERED=1          # progress lines reach results/logs/<step>.log immediately
+# macOS: hold off idle sleep for as long as this script lives (sleep killed earlier overnight runs)
+command -v caffeinate >/dev/null && caffeinate -i -w $$ &
 PHASES=${*:-"data small lj orkut scale extra lfbig"}
 
 step() {  # step <name> <command...>   (skips if results/logs/<name>.ok exists)

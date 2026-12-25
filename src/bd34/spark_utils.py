@@ -40,8 +40,8 @@ def get_spark(master: str = "local[*]", app: str = "bd34", driver_memory: str = 
          .config("spark.executor.memory", executor_memory)
          .config("spark.ui.showConsoleProgress", "false")
          .config("spark.python.worker.reuse", "true")
+         .config("spark.python.worker.faulthandler.enabled", "true")  # traceback if a worker crashes
          .config("spark.sql.shuffle.partitions", "64")
-
          .config("spark.rdd.compress", "true")
          .config("spark.cleaner.periodicGC.interval", "2min")
          .config("spark.cleaner.referenceTracking.cleanCheckpoints", "true")

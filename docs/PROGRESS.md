@@ -1,6 +1,6 @@
 # BD-34 progress log
 
-Updated 2026-12-22 01:36 IST. Raw step log: `results/logs/run_all.log`. Results table: `results/SUMMARY.md`.
+Updated 2026-12-25. Raw step log: `results/logs/run_all.log`. Results table: `results/SUMMARY.md`.
 
 ## Done
 - Datasets (SNAP): Eu-core, Amazon, DBLP, LiveJournal (34.7 M edges) and Orkut (117.2 M edges,
@@ -14,12 +14,17 @@ Updated 2026-12-22 01:36 IST. Raw step log: `results/logs/run_all.log`. Results 
   - periodic JVM GC to delete old shuffle files
   - task retries
 
-## Running / queued (experiments/run_all.sh)
-- LiveJournal on Spark local[4]. The first attempt ran out of local disk on this 8 GB / 97 %-full laptop.
-  The previous superstep's state is now deleted as soon as the next one finishes.
-- Orkut: LDG partitioning, triangle accuracy, Spark local[4].
-- Scaling (1/2/4/8 cores), hash vs LDG, P = 4/16, round sweeps, LazyFox on LiveJournal.
+- Two-machine cluster (Windows/WSL2 laptop + AWS EC2, branch `cluster-aws-runs`): DBLP and Amazon give the same WCC, moves and
+  message bytes as the single-laptop Spark runs in every iteration. See `results/README.md`.
+- Orkut: preprocessing, LDG partitioning and triangle accuracy.
+
+## Not finished (to be run on another machine: `experiments/run_big.sh`, guide in `docs/BIG_RUNS.md`)
+- LiveJournal on Spark local[4]: one attempt crashed, one was orphaned when the Mac slept and its IP changed, and one was stopped
+  by hand on 2026-12-25. Local Spark now binds to loopback and `run_all.sh` prevents idle sleep; neither is tested on a full large run.
+- Community detection on Orkut (stopped by hand after 1 h).
+- Strong scaling (1/2/4/8 cores), hash vs LDG runtime, P = 4/16, LazyFox on LiveJournal.
+After any of these: `python experiments/make_figures.py`, then `node paper/build_paper.js` and `node paper/build_review.js`.
 
 ## Not planned
-- LazyFox C++ on Orkut: it needs far more RAM than 8 GB. Its peak memory on LiveJournal is recorded.
+- LazyFox C++ on Orkut: it needs far more RAM than 8 GB. (The LiveJournal run in `run_big.sh baseline` will record its peak memory.)
 - Friendster (1.8 B edges).

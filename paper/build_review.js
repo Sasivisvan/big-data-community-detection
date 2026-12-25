@@ -104,11 +104,12 @@ function setup() {
       ["Hardware", `${m.cpu || "Apple M1"}, 8 cores (4 performance + 4 efficiency), ${m.ram_gb ? m.ram_gb.toFixed(0) : 8} GB RAM, macOS`],
       ["Big-data stack", "Apache Spark 4.3.0 (standalone, local[k]), Java 17, PySpark 4.3.0, GraphFrames 0.12.3, Parquet"],
       ["Language / kernels", "Python 3.12, numba 0.68 (JIT kernels inside Spark executors), NumPy, SciPy"],
-      ["Two-machine mode", "Mac = driver + master + worker, Windows laptop = worker (scripts in repo, README section 3)"],
+      ["Two-machine mode", R.clusterDs().length ? "Windows 11 laptop (driver, master, WSL2 worker) + AWS EC2 m7i-flex.large worker over Tailscale; Mac + Windows scripts in README section 3"
+        : "Mac = driver + master + worker, Windows laptop = worker (scripts in repo, README section 3)"],
       ["D-LazyFox parameters", "P = 8 partitions, LDG partitioner, R = 16 rounds per iteration (queue size n/16), WCC-hat threshold 0.01, partition-aware triangles"],
       ["Baseline", "Official LazyFox C++ (OpenMP, 8 threads, same queue size and threshold) on the same processed graphs"],
       ["Quality metrics", "Overlapping NMI (McDaid, max and LFK), average F1 (Yang-Leskovec) vs. top-5000 ground truth; agreement ONMI with LazyFox"],
-      ["Cost metrics", "Runtime per phase, Spark shuffle bytes, message bytes, edge cut, strong scaling with local[1, 2, 4, 8]"],
+      ["Cost metrics", "Runtime per phase, Spark shuffle bytes, message bytes, edge cut" + (R.hasScaling() ? ", strong scaling with local[k]" : "")],
       ["Correctness tests", "pytest: parser, triangles vs. networkx, metrics, distributed result == single-partition result"],
     ], [2400, 7346], { size: 18 }),
   ];
@@ -131,26 +132,26 @@ function results() {
       [1250, 1000, 650, 1250, 900, 900, 1150, 1300, 1346], { size: 17, alignRight: [1, 2, 3, 4, 5, 6, 7, 8] }),
     ...R.correctness().slice(1),
   ];
-  if (has("quality.png")) out.push(...figure(FIG("quality.png"), 6.2, "Fig. 2. Quality against the ground truth."));
+  if (has("quality.png")) out.push(...figure(FIG("quality.png"), 6.2, R.figNo("quality") + ". Quality against the ground truth."));
   const sc = R.scaling();
   if (sc) out.push(P(sc));
-  if (has("scaling.png")) out.push(...figure(FIG("scaling.png"), 6.0, "Fig. 3. Strong scaling with Spark cores."));
-  out.push(...R.partitioning().slice(1));
+  if (has("scaling.png")) out.push(...figure(FIG("scaling.png"), 6.0, R.figNo("scaling") + ". Strong scaling with Spark cores."));
+  out.push(...R.cluster().slice(1), ...R.partitioning().slice(1));
   out.push(H2("Discussion"), ...bullets(discussion()));
   return out;
 }
 
 function discussion() {
-  const o = ev("orkut", MAIN), j = ev("lj", MAIN);
+  const b = R.largestRun();
   const items = [
     "**Correct distribution.** The distributed algorithm computes exactly what LazyFox computes; differences only come " +
       "from the optional triangle estimate and from LazyFox's 32-bit arithmetic.",
-    "**Big data on commodity hardware.** " + (o ? `Orkut (117 M edges) completes in ${secs(o.total_secs)} on an 8 GB laptop` : "Orkut completes on an 8 GB laptop") +
-      (j ? ` and LiveJournal in ${secs(j.total_secs)}` : "") + "; LazyFox's authors used a 512 GB server for their largest graph.",
+    "**Big data on commodity hardware.** " + `${NAMES[b.ds]} (${int(DS(b.ds).m)} edges) completes in ${secs(b.e.total_secs)} on an 8 GB laptop ${b.how}. ` +
+      (b.ds === "orkut" ? "" : "Orkut was preprocessed, partitioned and its triangles estimated, but its community detection has not finished on this hardware."),
     "**Communication is small.** Only boundary nodes whose memberships changed are shuffled, so the Spark shuffle volume " +
-      "is a small fraction of the graph, and LDG partitioning reduces it further than hashing.",
+      "stays small (Table 2), and LDG partitioning cuts far fewer edges than hashing.",
     "**Spark overhead.** Each iteration is 32 Spark supersteps; on small graphs this overhead dominates and the C++ LazyFox " +
-      "is faster, on the large graphs the computation dominates.",
+      "is faster.",
   ];
   return items;
 }

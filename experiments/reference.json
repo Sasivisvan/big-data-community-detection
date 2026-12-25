@@ -1,0 +1,57 @@
+{
+ "eu": {
+  "ldg_P8_fingerprint": "9a70173ebb6455eed26b2705d3c50977180029b2",
+  "hash_P8_fingerprint": "994686a6c7e4918d7b72ebc2e8bb3d1494399ea4",
+  "source": "results/runs/eu/spark_ldg_P8_R16_estimate_c4",
+  "communities": 206,
+  "final_wcc": 1654.4875664664144,
+  "iterations": 21,
+  "cover_sha256": "4d95e54227fe8bce84c4ae0932f799f2c814ee6f6612106e43fc1fb066f15551",
+  "f1": 0.43766631113512555,
+  "onmi_max": 0.16475672523366316,
+  "onmi_lfk": 0.21874786934540813,
+  "secs_on_8gb_m1": 331.0611812920033
+ },
+ "dblp": {
+  "ldg_P8_fingerprint": "aaa86dce3056abde383d769d80dfd4d79eb7e7d9",
+  "hash_P8_fingerprint": "459c825fc56ed2978f7a2047922c477e488adf12",
+  "source": "results/runs/dblp/spark_ldg_P8_R16_estimate_c4",
+  "communities": 76416,
+  "final_wcc": 270260.2137969309,
+  "iterations": 7,
+  "cover_sha256": "3efe8997ea115bc1a16d90efb5ea7edbd44c25adf1911868fd2d86fded2c3016",
+  "f1": 0.5081463011636258,
+  "onmi_max": 0.18444747267562114,
+  "onmi_lfk": 0.3904184430039608,
+  "secs_on_8gb_m1": 171.14829087500402
+ },
+ "amazon": {
+  "ldg_P8_fingerprint": "87eea9b653b798f1bd330fd3aac59f678d130802",
+  "hash_P8_fingerprint": "e8fb3e6240d7440fd3bceacf9e61369c52650b0f",
+  "source": "results/runs/amazon/spark_ldg_P8_R16_estimate_c4",
+  "communities": 82125,
+  "final_wcc": 354997.0389354243,
+  "iterations": 7,
+  "cover_sha256": "3b194a725c58b08ee875f6aef52fa5816c61386da8c1eed45e306c080adcc7f7",
+  "f1": 0.7170686359248828,
+  "onmi_max": 0.3951544516412229,
+  "onmi_lfk": 0.6063122580416604,
+  "secs_on_8gb_m1": 142.23162387499906
+ },
+ "lj": {
+  "ldg_P8_fingerprint": "17a40824424f082bf72b79840ca2cd1029256853",
+  "hash_P8_fingerprint": "bc8877995e579280cdf707b556e3e65dec0ba8b6",
+  "source": "results/runs/lj/local_ldg_P8_R16_estimate",
+  "communities": 912591,
+  "final_wcc": 4683173.517178989,
+  "iterations": 11,
+  "cover_sha256": "4c8a5c89c5787b91e6851f2b5895fcf5cddf2562014d946e2f1a9a2ab877cb28",
+  "f1": 0.5735205689053735,
+  "onmi_max": 0.4058103455535831,
+  "onmi_lfk": 0.5099161317124212,
+  "secs_on_8gb_m1": 720.5598494169972
+ },
+ "orkut": {
+  "ldg_P8_fingerprint": "dbc5c24a98186c4ab5cd497b7b0d41ac4a0b694c"
+ }
+}

@@ -11,6 +11,11 @@ const FIG = (n) => path.join(D.ROOT, "results", "figures", n);
 const fs = require("fs");
 const has = (n) => fs.existsSync(FIG(n));
 
+function largest() {
+  const b = R.largestRun();
+  return { name: D.NAMES[b.ds], m: D.S.datasets[b.ds].m };
+}
+
 function front() {
   return [
     new d.Paragraph({ alignment: d.AlignmentType.CENTER, spacing: { after: 160 }, children: L.runs(
@@ -25,6 +30,7 @@ function front() {
 }
 
 function introduction() {
+  const big = largest();
   return [
     H1("1. Introduction"),
     P("A social network can be drawn as a graph: people are points (nodes) and friendships are lines (edges). A community " +
@@ -50,8 +56,10 @@ function introduction() {
         "whose endpoints are both remote are estimated, so no two-hop halo has to be replicated.",
       "**Parallel exact initialisation.** LazyFox's sequential greedy seeding is shown to be the lexicographically-first " +
         "maximal independent set of the processing order and is computed with a few BSP sweeps.",
-      `**Evaluation on five SNAP graphs up to Orkut (117 M edges, the ~3 GB dataset)** for quality (ONMI, F1), agreement with ` +
-        "LazyFox, runtime, communication, partitioning and strong scaling, with all code and logs released.",
+      `**Evaluation on SNAP graphs.** Community detection on graphs up to ${big.name} (${D.int(big.m)} edges) for quality (ONMI, F1), ` +
+        `agreement with LazyFox, runtime and communication${R.hasScaling() ? ", strong scaling" : ""}` +
+        (R.clusterDs().length ? ", a two-machine cluster run" : "") + ", and partitioning and triangle estimation up to Orkut (117 M " +
+        "edges, the ~3 GB dataset), with all code and logs released.",
     ]),
     P("Section 2 summarises the literature survey, Section 3 compares the base paper with the proposed system, Sections 4-5 " +
       "state the research gap and problem, Section 6 describes the methodology, Section 7 the experimental setup, Section 8 " +
@@ -88,7 +96,7 @@ function comparison() {
       ["Move scoring", "Re-sums WCC-hat over the altered community: O(|C|) per candidate.", "Exact O(deg x) from community sketches (s, 2E, T-1, T0, T+1)."],
       ["Triangle handling", "Exact counts on the whole graph (one machine) for the node order.", "Counted inside each partition; ghost-ghost pairs estimated; no halo replicated."],
       ["Memory limit", "Whole graph and state in one machine's RAM (512 GB used for Friendster).", "Topology split into memory-mapped partition stores; state is a small RDD; capacity grows with executors."],
-      ["Evaluation", "Eu-core, DBLP, LiveJournal, Friendster; ONMI distance, F1, runtime.", "Eu-core, Amazon, DBLP, LiveJournal, Orkut; ONMI, F1, agreement with LazyFox, runtime, shuffle volume, partitioning, scaling."],
+      ["Evaluation", "Eu-core, DBLP, LiveJournal, Friendster; ONMI distance, F1, runtime.", "Eu-core, Amazon, DBLP, LiveJournal, Orkut; ONMI, F1, agreement with LazyFox, runtime, shuffle volume, partitioning."],
       ["Results", "LiveJournal: 262 min single thread on a 512 GB server, ~16 % of that with 256 threads; Friendster 71.6 h.", lfL],
     ], [1700, 3900, 4146], { size: 17 }),
   ];
@@ -105,7 +113,8 @@ function gapAndProblem() {
         "find non-overlapping groups and mostly need supercomputers. *Addressed by* distributing an overlapping, WCC-based " +
         "method on commodity hardware.",
       "**Spark-based studies do not use the triangle-based overlapping approach.** Spark and Hadoop work [11]-[15] uses label " +
-        "propagation, Louvain or k-cliques on smaller graphs. *Addressed by* D-LazyFox itself, evaluated up to 117 M edges.",
+        "propagation, Louvain or k-cliques on smaller graphs. *Addressed by* D-LazyFox itself, evaluated on " +
+        `graphs up to ${D.int(largest().m)} edges.`,
       "**Fast triangle counting is not yet used for overlapping communities.** Distributed triangle counting and partitioning " +
         "[16]-[20] have not been combined with overlapping detection. *Addressed by* partition-aware triangle estimation " +
         "on an LDG-partitioned graph (Section 6.3).",
@@ -114,8 +123,8 @@ function gapAndProblem() {
     P("Overlapping communities matter in social and biological networks, but single-machine tools such as LazyFox hit memory " +
       "limits on large graphs. This project designs and implements a distributed LazyFox-style overlapping community " +
       "detection algorithm on Apache Spark, introduces partition-aware triangle estimation to reduce data exchange between " +
-      "machines, and evaluates quality (overlapping NMI, F1, agreement with LazyFox) and scalability (runtime, communication, " +
-      "strong scaling) on SNAP graphs up to Orkut (3.07 M nodes, 117 M edges)."),
+      "machines, and evaluates quality (overlapping NMI, F1, agreement with LazyFox) and scalability (runtime and " +
+      "communication) on SNAP graphs, with Orkut (3.07 M nodes, 117 M edges) as the target dataset."),
   ];
 }
 
@@ -152,7 +161,7 @@ function methodology() {
       "observed rate:"),
     EQ("t̂(x) = t~k~(x) + (t~k~(x) / p~k~(x)) · C(g~x~, 2)", 1),
     P("(the partition-wide rate is used when p~k~ = 0). An exact count would require replicating every ghost-ghost edge " +
-      "(a halo); we measure that cost and the estimator's accuracy in Section 8.5. The driver collects (x, t̂, d) for all " +
+      "(a halo); we measure that cost and the estimator's accuracy in Section 8.6. The driver collects (x, t̂, d) for all " +
       "nodes - O(n), never O(m) - computes the global order and broadcasts each node's rank position."),
     H2("6.5 Exact parallel initialisation"),
     P("LazyFox initialises by visiting nodes in order; an unassigned node opens a new community and captures all unassigned " +
@@ -197,8 +206,8 @@ function methodology() {
     P("The partition state can travel in two ways with identical results. In *rdd* mode (used on a cluster) the state " +
       "dictionary itself is the RDD record. In *files* mode (used when all executors share one disk, as in Spark local mode) " +
       "each task pickles its new state to the local disk and the RDD carries only the file name, which removes hundreds of " +
-      "megabytes of JVM-Python socket traffic per superstep on LiveJournal and Orkut; the two most recent supersteps are kept " +
-      "so failed tasks can be retried."),
+      "megabytes of JVM-Python socket traffic per superstep on the large graphs; the files of a superstep are deleted only after the " +
+      "next one has finished, so failed tasks can be retried."),
     P("Every decision depends only on the snapshot, so the result is independent of P and of the partitioner; with exact " +
       "triangle counts it equals the single-machine result bit for bit, which our test-suite checks. Per round the " +
       "communication is proportional to the number of moved or changed boundary nodes, not to |E|."),
@@ -211,12 +220,12 @@ function setup() {
   return [
     H1("7. Experimental Setup"),
     H2("7.1 Hardware and software"),
-    P(`All experiments ran on one laptop: ${m.cpu || "Apple M1"} (8 cores: 4 performance + 4 efficiency), ${m.ram_gb ? m.ram_gb.toFixed(0) : 8} GB RAM, ` +
+    P(`Unless stated otherwise, experiments ran on one laptop: ${m.cpu || "Apple M1"} (8 cores: 4 performance + 4 efficiency), ${m.ram_gb ? m.ram_gb.toFixed(0) : 8} GB RAM, ` +
       `${(m.platform || "macOS").replace(/-arm64.*$/, "")}. Software: Apache Spark 4.3.0 (Scala 2.13, Hadoop 3) in ` +
       "standalone *local[k]* mode, Java 17, Python 3.12, PySpark 4.3.0, GraphFrames 0.12.3, numba 0.68, NumPy 2.5, SciPy " +
-      "1.18; LazyFox C++ (commit of the official repository) compiled with clang -O3 and OpenMP. The two-machine " +
-      "configuration (macOS driver + Windows worker) is scripted in the repository but all reported numbers are from the " +
-      "single laptop."),
+      "1.18; LazyFox C++ (commit of the official repository) compiled with clang -O3 and OpenMP. " +
+      (R.clusterDs().length ? "The cluster runs of Section 8.4 used a Windows 11 laptop (15.3 GB RAM; driver, master and a WSL2 worker) " +
+        "and an AWS EC2 m7i-flex.large worker, with the same Spark version." : "")),
     H2("7.2 Datasets"),
     P("We use five SNAP graphs [31] with ground-truth communities (Table 3). For Amazon, DBLP, LiveJournal and Orkut we use the " +
       "top-5000 ground-truth communities; for Eu-core the 42 department labels. Orkut is the ~3 GB dataset of the project " +
@@ -235,14 +244,14 @@ function setup() {
         "ground truth (SNAP top-5000 protocol).",
       "**Agreement:** ONMI between the D-LazyFox and LazyFox covers (1.0 = identical).",
       "**Cost:** wall-clock time per phase, Spark shuffle-write bytes (from the Spark REST API), application-level message " +
-        "bytes, partition cut and replication, strong scaling over `local[k]`, k ∈ {1, 2, 4, 8}.",
+        "bytes, partition cut and replication" + (R.hasScaling() ? ", strong scaling over `local[k]`." : "."),
     ]),
   ];
 }
 
 function results() {
   const out = [H1("8. Results and Discussion")];
-  out.push(...R.correctness(), ...R.quality(), ...R.runtime(), ...R.partitioning(), ...R.triangles(), ...R.rounds(),
+  out.push(...R.correctness(), ...R.quality(), ...R.runtime(), ...R.cluster(), ...R.partitioning(), ...R.triangles(), ...R.rounds(),
     ...R.convergence());
   return out;
 }
@@ -257,7 +266,7 @@ function conclusion() {
     ...R.conclusion().map((t) => P(t)),
     H1("Reproducibility"),
     P(`Code, scripts, logs and this paper's generator: ${D.REPO} (commit \`${D.COMMIT.slice(0, 12)}\`). ` +
-      "`experiments/run_all.sh` reproduces every number; `results/SUMMARY.md` lists all runs."),
+      "`experiments/run_all.sh` reproduces the single-machine numbers, README section 3 describes the cluster setup; `results/SUMMARY.md` lists all runs."),
   ];
 }
 

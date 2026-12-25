@@ -26,7 +26,8 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = Path(os.environ.get("BD34_DATA", ROOT / "data"))
-RESULTS = ROOT / "results"
+# BD34_RESULTS keeps the results of another machine apart from the committed ones (experiments/run_big.sh)
+RESULTS = Path(os.environ.get("BD34_RESULTS", ROOT / "results"))
 
 SNAP = "https://snap.stanford.edu/data/"
 DOWNLOADS = {
@@ -65,6 +66,15 @@ def _jsonable(o):
     return o
 
 
+def file_sha256(path):
+    import hashlib
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        while b := f.read(1 << 22):
+            h.update(b)
+    return h.hexdigest()
+
+
 def store_dir(ds, partitioner, P, halo=False):
     return DATA / "stores" / f"{ds}_{partitioner}_P{P}{'_halo' if halo else ''}"
 
@@ -86,6 +96,11 @@ def machine_info():
         if sys.platform == "darwin":
             info["ram_gb"] = int(subprocess.check_output(["sysctl", "-n", "hw.memsize"])) / 2**30
             info["cpu"] = subprocess.check_output(["sysctl", "-n", "machdep.cpu.brand_string"]).decode().strip()
+        elif sys.platform.startswith("linux"):
+            mem = next(l for l in Path("/proc/meminfo").read_text().splitlines() if l.startswith("MemTotal"))
+            info["ram_gb"] = round(int(mem.split()[1]) / 2**20, 1)
+            info["cpu"] = next((l.split(":", 1)[1].strip() for l in Path("/proc/cpuinfo").read_text().splitlines()
+                                if l.startswith("model name")), None)
     except Exception:
         pass
     return info
@@ -214,6 +229,7 @@ def cmd_run(a):
                 "stage_secs_total": float(sum(s for _, s in stage_times)), "machine": machine_info(),
                 "partition_metrics": json.loads((sdir / "partition_metrics.json").read_text())
                 if (sdir / "partition_metrics.json").exists() else None,
+                "cover_sha256": file_sha256(cover_path),   # equal hashes = identical communities
                 "cover_file": str(cover_path.relative_to(ROOT)) if cover_path.is_relative_to(ROOT) else str(cover_path)})
     (out / "log.json").write_text(json.dumps(_jsonable(log), indent=1))
     ev = {"tag": tag, "dataset": a.dataset, "total_secs": t_total}
@@ -257,12 +273,17 @@ def cmd_lazyfox(a):
            "--thread-count", str(a.threads), "--wcc-threshold", str(a.threshold), "--disable-dumping"]
     if sys.platform == "darwin":
         cmd = ["/usr/bin/time", "-l"] + cmd        # records peak memory (max RSS)
+    elif sys.platform.startswith("linux") and os.path.exists("/usr/bin/time"):
+        cmd = ["/usr/bin/time", "-v"] + cmd
     t0 = time.perf_counter()
     proc = subprocess.run(cmd, capture_output=True, text=True)
     secs = time.perf_counter() - t0
     import re
     mrss = re.search(r"(\d+)\s+maximum resident set size", proc.stderr or "")
     max_rss = int(mrss.group(1)) if mrss else None   # bytes on macOS
+    if max_rss is None:                              # GNU time reports kilobytes
+        mrss = re.search(r"Maximum resident set size \(kbytes\): (\d+)", proc.stderr or "")
+        max_rss = int(mrss.group(1)) * 1024 if mrss else None
     if proc.returncode != 0:
         print(proc.stdout[-2000:], proc.stderr[-2000:])
         raise SystemExit("LazyFox failed")

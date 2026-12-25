@@ -64,7 +64,7 @@ def test_onmi_f1_identity_and_disjoint():
     assert M.onmi(a, b).onmi_max < 0.5
 
 
-@pytest.mark.parametrize("P,partitioner", [(2, "hash"), (3, "ldg")])
+@pytest.mark.parametrize("P,partitioner", [(2, "hash"), (3, "ldg"), (4, "hash"), (4, "ldg"), (8, "hash"), (8, "ldg")])
 def test_distributed_equals_single_partition(tmp_path, P, partitioner):
     """BSP execution on P partitions must give exactly the single-partition result
     (exact triangles => identical node order and decisions)."""
@@ -80,6 +80,28 @@ def test_distributed_equals_single_partition(tmp_path, P, partitioner):
     A = sorted(tuple(c.tolist()) for c in r1.cover)
     B = sorted(tuple(c.tolist()) for c in rP.cover)
     assert A == B and len(A) > 0
+
+
+def test_spark_engine_equals_local_engine(tmp_path):
+    """The Spark engine must return exactly the in-process engine's cover."""
+    pytest.importorskip("pyspark")
+    from bd34.spark_utils import get_spark
+    src, dst, ids, _ = _lfr_like()
+    n = len(ids)
+    ip, ix = G.build_csr(src, dst, n)
+    PT.build_store(tmp_path / "s", ip, ix, PT.make_partition("ldg", ip, ix, 2), 2)
+    cfg = E.Config(rounds=2, verbose=False, max_iter=3)
+    local = E.run_dlazyfox(E.LocalEngine(tmp_path / "s", 2), n, cfg)
+    spark = get_spark("local[2]", app="bd34-test", driver_memory="1g", local_dir=str(tmp_path / "tmp"),
+                      extra={"spark.ui.port": "0"})
+    try:
+        eng = E.SparkEngine(spark, tmp_path / "s", 2)
+        dist = E.run_dlazyfox(eng, n, cfg)
+        eng.close()
+    finally:
+        spark.stop()
+    assert [c.tolist() for c in dist.cover] == [c.tolist() for c in local.cover] and len(dist.cover) > 0
+    assert dist.log["final_wcc"] == local.log["final_wcc"]
 
 
 def test_sketch_matches_bruteforce_wcc():

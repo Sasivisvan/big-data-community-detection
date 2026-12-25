@@ -25,14 +25,14 @@ This folder contains the results, partition metadata, logs, and plots from runni
 
 | Dataset | Tag | Wall Time | Stages | Shuffle | Communities | F1 | F1 (T→D / D→T) | ONMI (max) | ONMI (LFK) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **DBLP** | `cluster_aws_dblp_P8` | **28.4 min** (`1702.2 s`) | 284 | 30.8 MB | 76,416 | **0.5081** | 0.8163 / 0.2000 | **0.1844** | **0.3904** |
-| **Amazon** | `cluster_aws_amazon_P8` | **18.6 min** (`1113.1 s`) | 243 | 29.9 MB | 82,125 | **0.7171** | 0.8770 / 0.5572 | **0.3952** | **0.6063** |
+| **DBLP** | `cluster_aws_dblp_P8` | **28.4 min** (`1702.2 s`) | 284 | 32.3 MB | 76,416 | **0.5081** | 0.8163 / 0.2000 | **0.1844** | **0.3904** |
+| **Amazon** | `cluster_aws_amazon_P8` | **18.6 min** (`1113.1 s`) | 243 | 31.4 MB | 82,125 | **0.7171** | 0.8770 / 0.5572 | **0.3952** | **0.6063** |
 
 - **Result files:**
   - `results/runs/dblp/cluster_aws_dblp_P8/{log.json, eval.json}`
   - `results/runs/amazon/cluster_aws_amazon_P8/{log.json, eval.json}`
-- **Quality parity:** Both runs match the single-machine Spark (`c4`) and official C++ LazyFox baselines.
-- **Why wall time is higher than single-machine Spark:** Each run executes 243–284 BSP Spark stages, so WAN/Tailscale round-trip latency between the laptop and AWS EC2 dominates the ~1–2 s/iteration of pure Numba CPU compute.
+- **Same result as one machine:** `WCC^`, move counts, message bytes and community counts equal the single-machine Spark (`c4`) run in every iteration, and the quality scores are identical. They agree with the official C++ LazyFox baseline to within 0.002.
+- **Why wall time is higher than single-machine Spark:** Each run executes 243–284 BSP Spark stages, so WAN/Tailscale round-trip latency between the laptop and AWS EC2 dominates the ~2–4 s/iteration of pure Numba CPU compute.
 
 ### Partial Run Note — LiveJournal (`lj`, 34.7M edges)
 - Ran cleanly for **2h 33m** across both workers (`triangles`: 29.9 s, `init`: 441 sweeps / 1181 s, and **Iterations 0–3** reaching `912,591` communities and `WCC^ = 3,927,052.01` with `~287–360 MB` boundary messages per iteration).
@@ -55,7 +55,7 @@ Run `python experiments/make_cluster_figures.py` to regenerate all 10 plots:
 4. `04_node_move_dynamics.png` — `copy`, `leave`, and `transfer` moves per iteration
 5. `05_stage_time_vs_compute.png` — Iteration wall time vs. pure Numba CPU compute time
 6. `06_quality_metrics_comparison.png` — `F1`, `ONMI (max)`, `ONMI (LFK)` vs. baselines
-7. `07_f1_precision_recall_breakdown.png` — Recall (`T→D`) vs. Precision (`D→T`) vs. Average F1
+7. `07_f1_precision_recall_breakdown.png` — Best-match F1 in each direction (`T→D`, `D→T`) and their average
 8. `08_runtime_and_shuffle_comparison.png` — Wall time & Spark shuffle volume comparison
 9. `09_phase_time_breakdown.png` — End-to-end time across `Triangles`, `LFMIS Init`, `WCC Iterate`
 10. `10_cover_and_overlap_stats.png` — Node coverage, overlap share, memberships, and mean size

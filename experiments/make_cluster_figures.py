@@ -135,7 +135,8 @@ def main():
 
     # 5. Wall Time vs Pure Compute Time per Iteration
     fig, axes = plt.subplots(1, 2, figsize=(9.5, 3.8), sharey=True)
-    for ax, ds_name, run in ((axes[0], "DBLP (284 stages)", dblp_c), (axes[1], "Amazon (243 stages)", amaz_c)):
+    for ax, ds_name, run in ((axes[0], f"DBLP ({dblp_c['log']['stage_count']} stages)", dblp_c),
+                             (axes[1], f"Amazon ({amaz_c['log']['stage_count']} stages)", amaz_c)):
         its = run["log"]["iterations"]
         xs_i = np.arange(len(its))
         wall = [it["secs"] for it in its]
@@ -155,7 +156,7 @@ def main():
     fig, axes = plt.subplots(1, 3, figsize=(10.5, 3.6))
     metrics = [("f1", "Average F1"), ("onmi_max", "ONMI (max)"), ("onmi_lfk", "ONMI (LFK)")]
     systems = [
-        ("2-Node Cluster (Yours)", C1, dblp_c, amaz_c),
+        ("2-node cluster", C1, dblp_c, amaz_c),
         ("Single Spark (c4)", C3, dblp_s, amaz_s),
         ("LazyFox C++", C2, dblp_lf, amaz_lf),
     ]
@@ -176,9 +177,9 @@ def main():
     fig.suptitle("06 · Community Quality: 2-Node Cluster vs. Baselines", fontsize=11, fontweight="bold", y=1.02)
     save(fig, "06_quality_metrics_comparison.png")
 
-    # 7. F1 Precision / Recall Decomposition
+    # 7. Average F1 (Yang-Leskovec): best-match F1 in each direction, not precision / recall
     fig, ax = plt.subplots(figsize=(6.8, 3.8))
-    cats = ["F1 (Truth→Detected)\n[Recall]", "F1 (Detected→Truth)\n[Precision]", "Average F1\n[Symmetric]"]
+    cats = ["F1\n(truth → detected)", "F1\n(detected → truth)", "Average F1"]
     d_vals = [dblp_c["eval"]["f1_truth_to_detected"], dblp_c["eval"]["f1_detected_to_truth"], dblp_c["eval"]["f1"]]
     a_vals = [amaz_c["eval"]["f1_truth_to_detected"], amaz_c["eval"]["f1_detected_to_truth"], amaz_c["eval"]["f1"]]
     x = np.arange(len(cats))
@@ -192,7 +193,7 @@ def main():
     ax.set_xticks(x, cats)
     ax.set_ylim(0, 1.0)
     ax.set_ylabel("Score")
-    ax.set_title("07 · F1 Decomposition: Recall vs. Precision")
+    ax.set_title("07 · Average F1 by Matching Direction")
     ax.legend(loc="upper right")
     ax.grid(axis="x", visible=False)
     save(fig, "07_f1_precision_recall_breakdown.png")
@@ -233,14 +234,15 @@ def main():
     axes[1].set_xticks(x, ["DBLP", "Amazon"])
     axes[1].set_ylabel("Total Spark Shuffle (MB)")
     axes[1].set_title("Spark Shuffle Volume")
-    axes[1].legend(loc="lower right", fontsize=7.5)
+    axes[1].set_ylim(0, 1.3 * max(sh_spark1 + sh_clus2))
+    axes[1].legend(loc="upper right", fontsize=7.5)
     axes[1].grid(axis="x", visible=False)
     fig.suptitle("08 · Execution Time & Shuffle Overhead", fontsize=11, fontweight="bold", y=1.02)
     save(fig, "08_runtime_and_shuffle_comparison.png")
 
     # 9. Phase Time Breakdown
     fig, ax = plt.subplots(figsize=(6.8, 3.5))
-    ds_labels = ["DBLP\n(1702s total)", "Amazon\n(1113s total)"]
+    ds_labels = [f"{nm}\n({r['log']['total_secs']:.0f}s total)" for nm, r in (("DBLP", dblp_c), ("Amazon", amaz_c))]
     tri_s = np.array([dblp_c["log"]["phases"]["triangles"]["secs"], amaz_c["log"]["phases"]["triangles"]["secs"]]) / 60
     ini_s = np.array([dblp_c["log"]["phases"]["init"]["secs"], amaz_c["log"]["phases"]["init"]["secs"]]) / 60
     itr_s = np.array([dblp_c["log"]["phases"]["iterate"]["secs"], amaz_c["log"]["phases"]["iterate"]["secs"]]) / 60
