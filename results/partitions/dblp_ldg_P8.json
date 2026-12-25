@@ -10,9 +10,9 @@
  "boundary_nodes": 155982,
  "halo_ghost_ghost_entries": 1742362,
  "halo_bytes_int32": 6969448,
- "csr_secs": 0.37681566700484836,
- "partition_secs": 0.03949004199967021,
- "store_secs": 0.21191962499869987,
+ "csr_secs": 2.6513553999975557,
+ "partition_secs": 0.3112554999970598,
+ "store_secs": 2.2910374000057345,
  "store_bytes": 19326784,
  "dataset": "dblp",
  "partitioner": "ldg"

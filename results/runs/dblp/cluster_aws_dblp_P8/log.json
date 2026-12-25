@@ -1,0 +1,172 @@
+{
+ "engine": "spark",
+ "P": 8,
+ "config": {
+  "rounds": 16,
+  "threshold": 0.01,
+  "max_iter": 50,
+  "triangles": "estimate",
+  "rtol": 1e-09,
+  "verbose": true,
+  "queue_size": 0,
+  "lazyfox_compat": false
+ },
+ "phases": {
+  "triangles": {
+   "secs": 22.805614499986405,
+   "global_cc": 0.6229051804688521,
+   "ghost_pair_fraction": 0.20490531860292754
+  },
+  "init": {
+   "secs": 182.07232900000236,
+   "sweeps": 56,
+   "communities": 150404,
+   "wcc": 112893.57859282932,
+   "msg_bytes": 6272160
+  },
+  "iterate": {
+   "secs": 1490.9093670000002,
+   "iterations": 7
+  }
+ },
+ "iterations": [
+  {
+   "iteration": 0,
+   "secs": 356.38793669998995,
+   "wcc": 198781.01142604294,
+   "relative_change": 0.7607822686087563,
+   "msg_bytes": 8953100,
+   "compute_secs_a": 13.661400060000346,
+   "compute_secs_b": 1.3444177469997385,
+   "communities": 76416,
+   "stay": 222726,
+   "copy": 93934,
+   "transfer": 128,
+   "leave": 292
+  },
+  {
+   "iteration": 1,
+   "secs": 160.43048960001033,
+   "wcc": 235367.7644260251,
+   "relative_change": 0.1840555732034514,
+   "msg_bytes": 7121328,
+   "compute_secs_a": 0.7328951910005799,
+   "compute_secs_b": 1.2109420100008492,
+   "communities": 76416,
+   "stay": 264529,
+   "copy": 35833,
+   "transfer": 1203,
+   "leave": 15515
+  },
+  {
+   "iteration": 2,
+   "secs": 174.71332650000113,
+   "wcc": 251959.4097515732,
+   "relative_change": 0.07049242858727485,
+   "msg_bytes": 5050300,
+   "compute_secs_a": 0.795298445000526,
+   "compute_secs_b": 1.2028865190002307,
+   "communities": 76416,
+   "stay": 291212,
+   "copy": 17171,
+   "transfer": 403,
+   "leave": 8294
+  },
+  {
+   "iteration": 3,
+   "secs": 172.9575776999991,
+   "wcc": 260506.8978230008,
+   "relative_change": 0.03392406768953476,
+   "msg_bytes": 3613672,
+   "compute_secs_a": 0.7961688170000798,
+   "compute_secs_b": 1.1228315050004767,
+   "communities": 76416,
+   "stay": 302771,
+   "copy": 9819,
+   "transfer": 151,
+   "leave": 4339
+  },
+  {
+   "iteration": 4,
+   "secs": 172.15515979999327,
+   "wcc": 265354.08936208714,
+   "relative_change": 0.018606768494781763,
+   "msg_bytes": 2630208,
+   "compute_secs_a": 0.7520621390003726,
+   "compute_secs_b": 1.2950400620006803,
+   "communities": 76416,
+   "stay": 308392,
+   "copy": 6021,
+   "transfer": 73,
+   "leave": 2594
+  },
+  {
+   "iteration": 5,
+   "secs": 217.58849870000267,
+   "wcc": 268338.60193226306,
+   "relative_change": 0.011247283120266625,
+   "msg_bytes": 1962456,
+   "compute_secs_a": 0.9388895899996896,
+   "compute_secs_b": 1.4462253999986387,
+   "communities": 76416,
+   "stay": 311394,
+   "copy": 3885,
+   "transfer": 43,
+   "leave": 1758
+  },
+  {
+   "iteration": 6,
+   "secs": 236.672931100009,
+   "wcc": 270260.2137969309,
+   "relative_change": 0.007161145846444134,
+   "msg_bytes": 1473632,
+   "compute_secs_a": 1.0121739060011805,
+   "compute_secs_b": 1.4395235990009496,
+   "communities": 76416,
+   "stay": 313274,
+   "copy": 2677,
+   "transfer": 29,
+   "leave": 1100
+  }
+ ],
+ "rounds_per_iteration": 16,
+ "shuffle_bytes": 32260639,
+ "communities": 76416,
+ "final_wcc": 270260.2137969309,
+ "dataset": "dblp",
+ "n": 317080,
+ "m": 1049866,
+ "tag": "cluster_aws_dblp_P8",
+ "master": "spark://100.109.240.100:7077",
+ "total_secs": 1702.2334214000002,
+ "wall_secs_incl_startup": 1720.819125599999,
+ "stage_count": 284,
+ "spark_state_mode": "rdd",
+ "stage_secs_total": 1697.01096900001,
+ "machine": {
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.0",
+  "cpus": 16,
+  "machine": "AMD64"
+ },
+ "partition_metrics": {
+  "P": 8,
+  "edges": 1049866,
+  "cut_edges": 283301,
+  "cut_fraction": 0.2698449135413472,
+  "node_balance": 1.1199697237290274,
+  "edge_balance": 1.0500692469324657,
+  "ghosts_total": 276484,
+  "replication_factor": 1.8719692191245112,
+  "boundary_nodes": 155982,
+  "halo_ghost_ghost_entries": 1742362,
+  "halo_bytes_int32": 6969448,
+  "csr_secs": 2.6513553999975557,
+  "partition_secs": 0.3112554999970598,
+  "store_secs": 2.2910374000057345,
+  "store_bytes": 19326784,
+  "dataset": "dblp",
+  "partitioner": "ldg"
+ },
+ "cover_file": "data\\outputs\\dblp\\cluster_aws_dblp_P8.cmty.txt"
+}

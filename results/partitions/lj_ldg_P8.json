@@ -10,9 +10,9 @@
  "boundary_nodes": 2716287,
  "halo_ghost_ghost_entries": 169439712,
  "halo_bytes_int32": 677758848,
- "csr_secs": 2.70374725000147,
- "partition_secs": 1.1961983750006766,
- "store_secs": 5.236780749997706,
+ "csr_secs": 4.389082700014114,
+ "partition_secs": 3.386098899994977,
+ "store_secs": 15.573219199999585,
  "store_bytes": 461248828,
  "dataset": "lj",
  "partitioner": "ldg"

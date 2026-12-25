@@ -10,9 +10,9 @@
  "boundary_nodes": 159839,
  "halo_ghost_ghost_entries": 572646,
  "halo_bytes_int32": 2290584,
- "csr_secs": 0.3869783339978312,
- "partition_secs": 0.04754625000350643,
- "store_secs": 0.20699949999834644,
+ "csr_secs": 2.2820855000027223,
+ "partition_secs": 0.24332280000089668,
+ "store_secs": 1.0023390999995172,
  "store_bytes": 18392300,
  "dataset": "amazon",
  "partitioner": "ldg"
