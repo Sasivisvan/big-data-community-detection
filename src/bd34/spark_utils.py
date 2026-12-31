@@ -64,6 +64,8 @@ def get_spark(master: str = "local[*]", app: str = "bd34", driver_memory: str = 
             b = b.config("spark.driver.host", driver_host)
         if os.environ.get("BD34_EXECUTOR_CORES"):
             b = b.config("spark.executor.cores", os.environ["BD34_EXECUTOR_CORES"])
+        if os.environ.get("BD34_MAX_CORES"):
+            b = b.config("spark.cores.max", os.environ["BD34_MAX_CORES"])
     if graphframes:
         b = b.config("spark.jars.packages", GRAPHFRAMES_PKG)
     for k, v in (extra or {}).items():
